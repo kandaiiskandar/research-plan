@@ -1,0 +1,18 @@
+source_or_item,field_or_quantity,count_or_value,group_start,group_end,group_hours,token_or_label,treatment,contract_note
+D01,wind_speed_10m (kn),0,,,,none,,
+D01,wind_direction_10m (°),0,,,,none,,
+D01,wind_gusts_10m (kn),0,,,,none,,
+D01,precipitation (mm),0,,,,none,,
+D01,weather_code (wmo code),0,,,,none,,
+D02,wave_height (m),0,,,,none,,
+D02,wave_period (s),0,,,,none,,
+D03,wave_height (m),11,2021-10-01T00:00,2021-10-01T10:00,11,NaN,dropped from joined population (complete case),UNSAFE under the specified fail-safe contract (wave is a required input)
+D03,wave_period (s),35,2021-10-01T00:00,2021-10-01T10:00,11,NaN,rows already dropped because wave height is missing,no effect (field unused)
+D03,wave_period (s),35,2023-10-31T11:00,2023-11-01T10:00,24,NaN,field not read by the classifier; row kept,no effect (field unused)
+DSC-12,RESOLUTION window,,,,,,,
+DSC-12,complete-case window denominator (P1 computed),5935,,,,,frozen canonical population,
+DSC-12,missing-wave rows inside 05:00-09:00 (P1 computed),5,2021-10-01T05:00,2021-10-01T09:00,5,NaN,,
+DSC-12,window denominator with those rows retained (P1 computed),5940,,,,,contract-conditioned illustration only,
+DSC-12,CAUTION numerator,266,,,,IMPORTED_FROZEN_RESULT,research_audits/A18_1_step4_20261121/04_state_occupancy.csv OCC-RESOLUTION-departure_window n_CAUTION,P0 CHK-05 dep_CAUTION = 266
+DSC-12,complete-case percent (imported numerator / P1 denominator),4.4819,,,,,equals frozen canonical figure,
+DSC-12,contract-conditioned illustration percent,4.4781,,,,,"Arithmetic implication only: assumes the retained missing-wave window rows are UNSAFE under the specified fail-safe contract and every other classification is unchanged. Not a canonical result, not a deployment observation, not recomputed classification.",Not an observed deployment outcome; not a replacement for the frozen figure (D-016)

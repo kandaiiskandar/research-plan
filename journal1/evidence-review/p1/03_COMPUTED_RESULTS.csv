@@ -1,0 +1,74 @@
+result_id,check,config,quantity,value,formula,numerator,denominator,scope,source,evidence_tier,expected,expected_source,comparison
+P1-01-D01,P1-01,,SHA-256 equals P0 identity,True,sha256(file) == P0 hash,,,,data/raw_weather_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),True,P0 Source Register,MATCH
+P1-03-D01-data_rows,P1-03,,data_rows,43848,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_weather_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D01-first,P1-03,,first,2020-01-01T00:00,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_weather_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D01-last,P1-03,,last,2024-12-31T23:00,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_weather_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D01-duplicate_timestamps,P1-03,,duplicate_timestamps,0,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_weather_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D01-missing_hours_in_span,P1-03,,missing_hours_in_span,0,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_weather_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D01-distinct_days,P1-03,,distinct_days,1827,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_weather_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-01-D02,P1-01,,SHA-256 equals P0 identity,True,sha256(file) == P0 hash,,,,data/raw_marine_era5_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),True,P0 Source Register,MATCH
+P1-03-D02-data_rows,P1-03,,data_rows,43848,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_marine_era5_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D02-first,P1-03,,first,2020-01-01T00:00,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_marine_era5_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D02-last,P1-03,,last,2024-12-31T23:00,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_marine_era5_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D02-duplicate_timestamps,P1-03,,duplicate_timestamps,0,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_marine_era5_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D02-missing_hours_in_span,P1-03,,missing_hours_in_span,0,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_marine_era5_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D02-distinct_days,P1-03,,distinct_days,1827,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_marine_era5_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-01-D03,P1-01,,SHA-256 equals P0 identity,True,sha256(file) == P0 hash,,,,data/raw_marine_mfwam.csv,COMPUTED_FROM_DATA (P1 stdlib),True,P0 Source Register,MATCH
+P1-03-D03-data_rows,P1-03,,data_rows,28512,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_marine_mfwam.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D03-first,P1-03,,first,2021-10-01T00:00,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_marine_mfwam.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D03-last,P1-03,,last,2024-12-31T23:00,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_marine_mfwam.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D03-duplicate_timestamps,P1-03,,duplicate_timestamps,0,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_marine_mfwam.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D03-missing_hours_in_span,P1-03,,missing_hours_in_span,0,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_marine_mfwam.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-03-D03-distinct_days,P1-03,,distinct_days,1188,count/inspect over data rows after the 3-line preamble and header,,,,data/raw_marine_mfwam.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-04-PRIMARY-joined,P1-04,PRIMARY,inner-join rows,43848,|keys(weather) intersect keys(wave)|,,,,data/raw_weather_sea.csv + data/raw_marine_era5_sea.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-04-PRIMARY-dropped,P1-04,PRIMARY,"joined rows dropped (missing wave, wind or precip)",0,count of joined rows with any of the three missing,,,,,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-04-PRIMARY-usable,P1-04,PRIMARY,usable (complete-case) rows,43848,joined - dropped,,,,,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-06-PRIMARY-window,P1-06,PRIMARY,departure-window rows (complete case),9135,usable rows with 5 <= hour <= 9,,,complete case,,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-04-RESOLUTION-joined,P1-04,RESOLUTION,inner-join rows,28512,|keys(weather) intersect keys(wave)|,,,,data/raw_weather_sea.csv + data/raw_marine_mfwam.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-04-RESOLUTION-dropped,P1-04,RESOLUTION,"joined rows dropped (missing wave, wind or precip)",11,count of joined rows with any of the three missing,,,,,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-04-RESOLUTION-usable,P1-04,RESOLUTION,usable (complete-case) rows,28501,joined - dropped,,,,,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-06-RESOLUTION-window,P1-06,RESOLUTION,departure-window rows (complete case),5935,usable rows with 5 <= hour <= 9,,,complete case,,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-05-RES-missing-wave,P1-05,RESOLUTION,joined rows with missing wave height,11,count,,,,,COMPUTED_FROM_DATA (P1 stdlib),11,P0 FND-37 / Step 2,MATCH
+P1-05-RES-missing-in-window,P1-05,RESOLUTION,missing-wave rows inside 05:00-09:00,5,count of those with 5 <= hour <= 9,,,,,COMPUTED_FROM_DATA (P1 stdlib),5,J1_P0_REVIEW_CHATGPT_v0.2 s.3,MATCH
+P1-05-RES-cc-denominator,P1-05,RESOLUTION,complete-case window denominator,5935,usable rows in window,,,,,COMPUTED_FROM_DATA (P1 stdlib),5935,P0 FND-02,MATCH
+P1-05-RES-retained-denominator,P1-05,RESOLUTION,window denominator with missing-wave rows retained,5940,complete-case window + missing-wave window rows,,,,,COMPUTED_FROM_DATA (P1 stdlib),5940,D-016,MATCH
+P1-05-RES-caution-imported,P1-05,RESOLUTION,CAUTION numerator,266,read from frozen artefact,,,,research_audits/A18_1_step4_20261121/04_state_occupancy.csv,IMPORTED_FROZEN_RESULT,266,P0 CHK-05,MATCH
+P1-05-RES-illustration,P1-05,RESOLUTION,contract-conditioned illustration (percent),4.4781,IMPORTED 266 / P1 retained denominator,266,5940,"ILLUSTRATION ONLY: not a canonical figure, not a deployment outcome",,DERIVED: imported numerator / P1 denominator,4.4781,D-016,MATCH
+P1-07-35,P1-07,,distance km: requested_site (collect_raw_v2.py LATITUDE/LONGITUDE) | D01 file header grid centre,4.721,haversine,,,,,"COMPUTED_FROM_DATA (P1 stdlib, header and code constants)",,,
+P1-07-36,P1-07,,distance km: requested_site (collect_raw_v2.py LATITUDE/LONGITUDE) | D02 file header grid centre,2.484,haversine,,,,,"COMPUTED_FROM_DATA (P1 stdlib, header and code constants)",,,
+P1-07-37,P1-07,,distance km: requested_site (collect_raw_v2.py LATITUDE/LONGITUDE) | D03 file header grid centre,4.251,haversine,,,,,"COMPUTED_FROM_DATA (P1 stdlib, header and code constants)",,,
+P1-07-38,P1-07,,distance km: requested_site (collect_raw_v2.py LATITUDE/LONGITUDE) | D04 solar artefact columns,0.0,haversine,,,,,"COMPUTED_FROM_DATA (P1 stdlib, header and code constants)",,,
+P1-07-39,P1-07,,distance km: D01 file header grid centre | D02 file header grid centre,7.197,haversine,,,,,"COMPUTED_FROM_DATA (P1 stdlib, header and code constants)",,,
+P1-07-40,P1-07,,distance km: D01 file header grid centre | D03 file header grid centre,2.729,haversine,,,,,"COMPUTED_FROM_DATA (P1 stdlib, header and code constants)",,,
+P1-07-41,P1-07,,distance km: D01 file header grid centre | D04 solar artefact columns,4.721,haversine,,,,,"COMPUTED_FROM_DATA (P1 stdlib, header and code constants)",,,
+P1-07-42,P1-07,,distance km: D02 file header grid centre | D03 file header grid centre,6.534,haversine,,,,,"COMPUTED_FROM_DATA (P1 stdlib, header and code constants)",,,
+P1-07-43,P1-07,,distance km: D02 file header grid centre | D04 solar artefact columns,2.484,haversine,,,,,"COMPUTED_FROM_DATA (P1 stdlib, header and code constants)",,,
+P1-07-44,P1-07,,distance km: D03 file header grid centre | D04 solar artefact columns,4.251,haversine,,,,,"COMPUTED_FROM_DATA (P1 stdlib, header and code constants)",,,
+P1-01-D04,P1-01,,SHA-256 equals P0 identity,True,sha256(file) == P0 hash,,,,data/solar/solar-events-daily.csv,COMPUTED_FROM_DATA (P1 stdlib),True,P0 Source Register,MATCH
+P1-09-rows,P1-09,,solar rows,1827,count,,,,data/solar/solar-events-daily.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-09-duplicate_dates,P1-09,,solar duplicate_dates,0,count,,,,data/solar/solar-events-daily.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-09-missing-days,P1-09,,solar missing calendar days,0,calendar days first..last minus dates present,,,,data/solar/solar-events-daily.csv,COMPUTED_FROM_DATA (P1 stdlib),,,
+P1-11-PRIMARY-weather_source_rows,P1-11,PRIMARY,weather_source_rows vs A18.1 Step 4 POP,43848,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),43848,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-PRIMARY-wave_source_rows,P1-11,PRIMARY,wave_source_rows vs A18.1 Step 4 POP,43848,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),43848,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-PRIMARY-inner_join_rows,P1-11,PRIMARY,inner_join_rows vs A18.1 Step 4 POP,43848,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),43848,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-PRIMARY-rejected_null_wave,P1-11,PRIMARY,rejected_null_wave vs A18.1 Step 4 POP,0,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),0,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-PRIMARY-rejected_null_wind,P1-11,PRIMARY,rejected_null_wind vs A18.1 Step 4 POP,0,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),0,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-PRIMARY-rejected_null_precip,P1-11,PRIMARY,rejected_null_precip vs A18.1 Step 4 POP,0,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),0,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-PRIMARY-usable_rows,P1-11,PRIMARY,usable_rows vs A18.1 Step 4 POP,43848,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),43848,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-PRIMARY-departure_window_rows,P1-11,PRIMARY,departure_window_rows vs A18.1 Step 4 POP,9135,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),9135,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-PRIMARY-first_ts,P1-11,PRIMARY,first_ts vs A18.1 Step 4 POP,2020-01-01T00:00,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),2020-01-01T00:00,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-PRIMARY-last_ts,P1-11,PRIMARY,last_ts vs A18.1 Step 4 POP,2024-12-31T23:00,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),2024-12-31T23:00,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-RESOLUTION-weather_source_rows,P1-11,RESOLUTION,weather_source_rows vs A18.1 Step 4 POP,43848,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),43848,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-RESOLUTION-wave_source_rows,P1-11,RESOLUTION,wave_source_rows vs A18.1 Step 4 POP,28512,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),28512,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-RESOLUTION-inner_join_rows,P1-11,RESOLUTION,inner_join_rows vs A18.1 Step 4 POP,28512,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),28512,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-RESOLUTION-rejected_null_wave,P1-11,RESOLUTION,rejected_null_wave vs A18.1 Step 4 POP,11,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),11,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-RESOLUTION-rejected_null_wind,P1-11,RESOLUTION,rejected_null_wind vs A18.1 Step 4 POP,0,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),0,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-RESOLUTION-rejected_null_precip,P1-11,RESOLUTION,rejected_null_precip vs A18.1 Step 4 POP,0,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),0,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-RESOLUTION-usable_rows,P1-11,RESOLUTION,usable_rows vs A18.1 Step 4 POP,28501,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),28501,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-RESOLUTION-departure_window_rows,P1-11,RESOLUTION,departure_window_rows vs A18.1 Step 4 POP,5935,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),5935,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-RESOLUTION-first_ts,P1-11,RESOLUTION,first_ts vs A18.1 Step 4 POP,2021-10-01T11:00,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),2021-10-01T11:00,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-11-RESOLUTION-last_ts,P1-11,RESOLUTION,last_ts vs A18.1 Step 4 POP,2024-12-31T23:00,P1 stdlib value compared with frozen CSV value,,,,,COMPUTED_FROM_DATA (P1 stdlib),2024-12-31T23:00,research_audits/A18_1_step4_20261121/03_population_reconciliation.csv,MATCH
+P1-06-PRIMARY-expected,P1-06,PRIMARY,window rows vs expectation,9135,complete-case window rows,,,,,COMPUTED_FROM_DATA (P1 stdlib),9135,task v0.2 P1-06,MATCH
+P1-06-RESOLUTION-expected,P1-06,RESOLUTION,window rows vs expectation,5935,complete-case window rows,,,,,COMPUTED_FROM_DATA (P1 stdlib),5935,task v0.2 P1-06,MATCH
+P1-04-PRIMARY-pandas-agree,P1-04,PRIMARY,"pandas semantics agree with stdlib (joined, usable, window, dropped timestamps)",True,10b_PANDAS_SEMANTICS_CHECK.py,,,complete case,10_outputs/p1_pandas_semantics.json,"COMPUTED_FROM_DATA (P1 pandas replica, not canonical import)",True,stdlib result,MATCH
+P1-04-RESOLUTION-pandas-agree,P1-04,RESOLUTION,"pandas semantics agree with stdlib (joined, usable, window, dropped timestamps)",True,10b_PANDAS_SEMANTICS_CHECK.py,,,complete case,10_outputs/p1_pandas_semantics.json,"COMPUTED_FROM_DATA (P1 pandas replica, not canonical import)",True,stdlib result,MATCH

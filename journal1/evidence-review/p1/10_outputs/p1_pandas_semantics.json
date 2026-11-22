@@ -1,0 +1,43 @@
+{
+  "pandas_version": "2.3.3",
+  "configs": {
+    "PRIMARY": {
+      "time_dtype": "datetime64[ns]",
+      "time_tz": "None",
+      "nan_token_parsed_as_missing": 0,
+      "joined_rows": [
+        43848,
+        43848
+      ],
+      "usable_rows": [
+        43848,
+        43848
+      ],
+      "window_rows": [
+        9135,
+        9135
+      ],
+      "dropped_timestamps_identical": true,
+      "agree": true
+    },
+    "RESOLUTION": {
+      "time_dtype": "datetime64[ns]",
+      "time_tz": "None",
+      "nan_token_parsed_as_missing": 11,
+      "joined_rows": [
+        28512,
+        28512
+      ],
+      "usable_rows": [
+        28501,
+        28501
+      ],
+      "window_rows": [
+        5935,
+        5935
+      ],
+      "dropped_timestamps_identical": true,
+      "agree": true
+    }
+  }
+}

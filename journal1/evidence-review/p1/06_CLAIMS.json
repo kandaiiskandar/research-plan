@@ -1,0 +1,138 @@
+{
+  "package": "J1_P1_EVIDENCE_v0.1",
+  "task": "J1_P1_TASK_v0.2",
+  "note": "Population, provenance and methodological statements only. No safety classification and no scientific finding is claimed or approved.",
+  "claims": [
+    {
+      "claim_id": "P1C-01",
+      "type": "identity",
+      "statement": "The four canonical inputs D01 to D04 are byte-identical to the P0 identities, and their git blobs are identical at the baseline bb0dfc9, at HEAD and on disk.",
+      "evidence": [
+        "10_outputs/p1_results.json identity",
+        "02_EXECUTION_LOG.md CHK-P1-03"
+      ],
+      "tier": "COMPUTED_FROM_DATA",
+      "status": "Candidate - Not Yet Approved",
+      "prohibited_extrapolations": [
+        "provider authenticity",
+        "correctness of the data"
+      ]
+    },
+    {
+      "claim_id": "P1C-02",
+      "type": "population",
+      "statement": "PRIMARY: 43,848 weather and 43,848 ERA5 rows join 1:1 on timestamp; no row is dropped; 9,135 rows fall in 05:00-09:00 (1,827 days x 5).",
+      "evidence": [
+        "10_outputs/p1_results.json join.PRIMARY, window.PRIMARY",
+        "03_COMPUTED_RESULTS.csv P1-04-PRIMARY-*, P1-06-PRIMARY-*"
+      ],
+      "tier": "COMPUTED_FROM_DATA (stdlib; agrees with pandas replica and A18.1 Step 4)",
+      "status": "Candidate - Not Yet Approved",
+      "prohibited_extrapolations": [
+        "independent cases (hours are autocorrelated)",
+        "decision-time availability"
+      ]
+    },
+    {
+      "claim_id": "P1C-03",
+      "type": "population",
+      "statement": "RESOLUTION: 28,512 MFWAM rows join 1:1 to weather; 11 rows with NaN wave height (2021-10-01 00:00-10:00) are dropped; 28,501 usable rows; 5,935 rows in 05:00-09:00 (1,187 days x 5).",
+      "evidence": [
+        "10_outputs/p1_results.json join.RESOLUTION, window.RESOLUTION",
+        "08_MISSINGNESS_AND_DSC12.csv"
+      ],
+      "tier": "COMPUTED_FROM_DATA",
+      "status": "Candidate - Not Yet Approved",
+      "prohibited_extrapolations": [
+        "complete-case result equals deployed behaviour"
+      ]
+    },
+    {
+      "claim_id": "P1C-04",
+      "type": "methodological",
+      "statement": "DSC-12: 5 of the 11 dropped rows fall in the window; retaining them gives a window denominator of 5,940. With the CAUTION numerator 266 IMPORTED_FROZEN_RESULT, 266/5,940 = 4.4781% is a contract-conditioned arithmetic illustration; the frozen complete-case figure remains 266/5,935 = 4.4819%.",
+      "evidence": [
+        "08_MISSINGNESS_AND_DSC12.csv",
+        "research_audits/A18_1_step4_20261121/04_state_occupancy.csv"
+      ],
+      "tier": "Denominators COMPUTED_FROM_DATA; numerator IMPORTED_FROZEN_RESULT",
+      "status": "Candidate - Not Yet Approved",
+      "prohibited_extrapolations": [
+        "new canonical figure",
+        "observed deployment outcome",
+        "recomputed classification"
+      ]
+    },
+    {
+      "claim_id": "P1C-05",
+      "type": "provenance",
+      "statement": "Timestamps are naive local times per the files' embedded metadata (Asia/Kuching, offset 28,800 s) and the acquisition request; per project documentation wind and waves are instantaneous and precipitation is a preceding-hour sum.",
+      "evidence": [
+        "raw file headers",
+        "scripts/collect_raw_v2.py",
+        "docs/canonical/data-provenance.md lines 30, 44"
+      ],
+      "tier": "DOCUMENTED_ONLY",
+      "status": "Candidate - Not Yet Approved",
+      "prohibited_extrapolations": [
+        "independently validated observation timing"
+      ]
+    },
+    {
+      "claim_id": "P1C-06",
+      "type": "provenance",
+      "statement": "One requested site (5.98 N, 116.01 E) is served by three provider grid centres: weather 4.721 km, ERA5 2.484 km and MFWAM 4.251 km away; weather-wave offsets are 7.197 km (ERA5) and 2.729 km (MFWAM). The solar artefact uses the requested site.",
+      "evidence": [
+        "10_outputs/p1_results.json geography"
+      ],
+      "tier": "COMPUTED_FROM_DATA (header coordinates and code constants)",
+      "status": "Candidate - Not Yet Approved",
+      "prohibited_extrapolations": [
+        "causal resolution effect",
+        "local conditions at the site"
+      ]
+    },
+    {
+      "claim_id": "P1C-07",
+      "type": "provenance",
+      "statement": "Provider identity (Open-Meteo archive and marine APIs; era5_ocean and meteofrance_wave models) is recorded only in acquisition code and documentation; no acquisition log or timestamp exists beyond git history.",
+      "evidence": [
+        "scripts/collect_raw_v2.py",
+        "04_DISCREPANCIES.csv DSC-P1-08"
+      ],
+      "tier": "DOCUMENTED_ONLY",
+      "status": "Candidate - Not Yet Approved",
+      "prohibited_extrapolations": [
+        "authenticated provider provenance",
+        "issued forecasts existed"
+      ]
+    },
+    {
+      "claim_id": "P1C-08",
+      "type": "methodological",
+      "statement": "The canonical figure scripts read only the sea-cell files; the superseded land and tide files are reachable only behind --v1-historical in three non-canonical scripts. Whether frozen runs used the flag cannot be shown from their logs.",
+      "evidence": [
+        "10_outputs/p1_results.json exclusion"
+      ],
+      "tier": "VERIFIED_FROM_CODE; run-level UNKNOWN",
+      "status": "Candidate - Not Yet Approved",
+      "prohibited_extrapolations": [
+        "every historical figure was produced without the flag"
+      ]
+    },
+    {
+      "claim_id": "P1C-09",
+      "type": "provenance",
+      "statement": "The solar artefact covers 2020-01-01 to 2024-12-31 with one row per day (1,827), no duplicates or gaps, a single location and timezone, and sunrise between 05:59:49 and 06:33:11 local.",
+      "evidence": [
+        "10_outputs/p1_results.json solar"
+      ],
+      "tier": "COMPUTED_FROM_DATA (artefact description; g_t not used)",
+      "status": "Candidate - Not Yet Approved",
+      "prohibited_extrapolations": [
+        "correctness of the solar formulation (Pass 2)",
+        "state classification of window hours"
+      ]
+    }
+  ]
+}
