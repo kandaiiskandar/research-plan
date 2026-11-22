@@ -1,0 +1,98 @@
+{
+  "package": "J1_DSC07_EVIDENCE_v0.1",
+  "status": "CANDIDATE CLAIMS ONLY; NONE APPROVED",
+  "authority": "D-023 (N-030); J1_DSC07_TASK_v0.2",
+  "claims": [
+    {
+      "id": "D7C-01",
+      "type": "AUDIT_COVERAGE",
+      "text": "R2, R3 and R4 were read in full. All 643 numeric tokens on claim-bearing lines are assigned to one of 361 audit units, and no non-structural line is unindexed.",
+      "support": "05_REPORT_COVERAGE_MATRIX.csv; outputs/dsc07_summary.json",
+      "tier": "COMPUTED_FROM_ARTIFACT",
+      "limit": "unit granularity per 11 item 4"
+    },
+    {
+      "id": "D7C-02",
+      "type": "VERIFIED",
+      "text": "The population, state-occupancy, divergence, attribution, daylight-only, vessel-band and sensitivity figures in R2 and R4 match the saved Step 2/4 artefacts. Window populations, window states and binding counts are also corroborated by accepted P1/P2 outputs.",
+      "support": "04 (MATCH units); 08 RC-01..RC-41; 10 X-01, X-04, X-05, X-07, X-09",
+      "tier": "COMPUTED_FROM_ARTIFACT",
+      "limit": "lower bounds; no causal or safety meaning"
+    },
+    {
+      "id": "D7C-03",
+      "type": "RESTRICTED",
+      "text": "Step 3 parity evidence consists of 35 original-code fixture comparisons, 27 expectation-only fixtures and 164 PRIMARY parity records with no wind/rain CAUTION or storm-code cases.",
+      "support": "DSC07-01; RC-18; RC-20",
+      "tier": "COMPUTED_FROM_ARTIFACT",
+      "limit": "corrects R3 headline framing; confirms the D-022 FND-24 correction"
+    },
+    {
+      "id": "D7C-04",
+      "type": "RESTRICTED",
+      "text": "Step 4 Path B is independent of the original code but builds on the Step 3 transcription. 6 of 34 reconciliation rows are single-path, and 14 of 34 parity comparisons use 2-dp Path A percentages.",
+      "support": "DSC07-02, -03, -04",
+      "tier": "VERIFIED_FROM_CODE (text) + COMPUTED_FROM_ARTIFACT",
+      "limit": ""
+    },
+    {
+      "id": "D7C-05",
+      "type": "IMPORTED",
+      "text": "Common-period PRIMARY 383/5,935 = 6.4532% is an imported Step 4 result. Path A's 6.45% is consistent only with 383; the +1.97/-0.64 decomposition is arithmetic over imported values and is descriptive, not causal.",
+      "support": "DSC07-17; RC-08..RC-12",
+      "tier": "IMPORTED_FROZEN_RESULT",
+      "limit": "no classifier run"
+    },
+    {
+      "id": "D7C-06",
+      "type": "VERIFIED",
+      "text": "Daylight-only denominators 5,536 and 3,594 equal 0+55+3x1,827 and 0+33+3x1,187 from the saved P2 per-slot g_t counts, and no window CAUTION occurs at 05:00 or 06:00.",
+      "support": "RC-01..RC-03; P2 05",
+      "tier": "ARITHMETIC_OVER_SAVED_OUTPUT",
+      "limit": "not a classification run (D-023 condition 5)"
+    },
+    {
+      "id": "D7C-07",
+      "type": "INTEGRITY",
+      "text": "77 of 78 manifest entries across Steps 2-4 match the current files; the Step 2 audit_status.json entry mismatches (DSC-06). This is BYTE-STABILITY_ONLY; run provenance is unverified.",
+      "support": "09_MANIFEST_AND_HASH_CHECKS.csv; DSC07-19",
+      "tier": "COMPUTED_FROM_ARTIFACT",
+      "limit": ""
+    },
+    {
+      "id": "D7C-08",
+      "type": "DISCREPANCIES",
+      "text": "21 discrepancies are recorded (3 Medium, 13 Low, 5 Info). Unit outcomes: 269 MATCH, 27 QUALIFY, 8 CONTRADICTED, 1 UNSUPPORTED, 2 INDETERMINATE, 54 NOT_CHECKABLE. None changes a headline figure.",
+      "support": "06; 04",
+      "tier": "COMPUTED_FROM_ARTIFACT",
+      "limit": "wording and scope corrections only"
+    },
+    {
+      "id": "D7C-09",
+      "type": "NEGATIVE",
+      "text": "No audited report claims an implemented wind/rain/wave fail-safe, decision-time availability, outcome labels, recommendation interception, causal calibration or all-vessel transfer. Each is either explicitly absent or disclaimed.",
+      "support": "10 X-12..X-17",
+      "tier": "COMPUTED_FROM_ARTIFACT",
+      "limit": ""
+    }
+  ],
+  "withheld": [
+    {
+      "id": "CLM-08",
+      "reason": "N-017 source-versus-designer inventory review pending (D-022 condition 6)"
+    },
+    {
+      "id": "implemented operational totality / w-r-o fail-safe",
+      "reason": "DSC-P2-01..04 open (F-039)"
+    }
+  ],
+  "prohibited_extrapolations": [
+    "audit MATCH as proof of provider authenticity, method correctness or field safety",
+    "383/5,935 as independently reproduced",
+    "Path A/Path B agreement as two independent re-implementations",
+    "Delta_L2 or divergences as recommendation interception or safety benefit",
+    "the +1.97/-0.64 split as a causal resolution effect",
+    "byte stability as run provenance",
+    "any manuscript claim approved by this audit"
+  ]
+}

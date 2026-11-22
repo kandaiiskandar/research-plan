@@ -1,0 +1,42 @@
+recount_id,quantity,numerator,denominator,expression,value,rounding,source_locator,evidence_tier
+RC-01,PRIMARY daylight-only denominator,,,sum_{h=5..9} g_t_SAFE(h) = 0 + 55 + 1827 + 1827 + 1827,5536,exact,P2 outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.{5..9}.g_t_SAFE,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-02,RESOLUTION daylight-only denominator,,,0 + 33 + 1187 + 1187 + 1187,3594,exact,P2 ... configs.RESOLUTION.slots.{5..9}.g_t_SAFE,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-03,PRIMARY CAUTION at 05:00/06:00 (so all window CAUTION is in daylight),,,final_S CAUTION at 05 + 06,0,exact,"P2 slots 5,6 final_S",ARITHMETIC_OVER_SAVED_OUTPUT
+RC-04,PRIMARY daylight-only rate,531,5536,100*531/5536,9.5918,4 dp,R4 l.102; Step4 SENS-018; P2 RC-01,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-05,RESOLUTION daylight-only rate,266,3594,100*266/3594,7.4012,4 dp,R4 l.103; SENS-058; RC-02,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-06,g_t UNSAFE window hours PRIMARY (cross-check of Step4 DEC-PRIMARY-g_t enters_UNSAFE=3599),,,sum g_t_UNSAFE over 05..09,3599,exact,P2 slots; Step4 05 DEC-PRIMARY-g_t,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-07,g_t UNSAFE window hours RESOLUTION (cf. 2341),,,sum g_t_UNSAFE over 05..09,2341,exact,P2 slots; Step4 05 DEC-RESOLUTION-g_t,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-08,Common-period numerator consistent with Path A 6.45%,,5935,"{n : round(100n/5935,2)=6.45}",[383],2 dp,Step4 SENS-081; pathA_threshold_sensitivity.log 'Delta_L2 6.45%',IMPORTED_FROZEN_RESULT (consistency only)
+RC-09,Common-period PRIMARY rate,383,5935,100*383/5935,6.4532,4 dp,SENS-081,IMPORTED_FROZEN_RESULT
+RC-10,Decomposition product+co-location,,,6.4532 - 4.4819,1.9713,4 dp,"R4 l.143-145; 07 M-31, M-32",ARITHMETIC_OVER_SAVED_OUTPUT
+RC-11,Decomposition record length,,,5.8128 - 6.4532,-0.6404,4 dp,"R4 l.143-145; 07 M-31, M-32",ARITHMETIC_OVER_SAVED_OUTPUT
+RC-12,Decomposition net,,,5.8128 - 4.4819,1.3309,4 dp,"R4 l.143-145; 07 M-31, M-32",ARITHMETIC_OVER_SAVED_OUTPUT
+RC-13,"Sourced envelope PRIMARY (min, max, cells)",,9135,"min/max over SENS-019..038 with wave in {(1.0,1.25),(1.0,1.9)}","(5.6705, 9.5567, 10)",4 dp,Step4 08,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-14,Sourced envelope RESOLUTION,,5935,SENS-059..078 same waves,"(4.2628, 6.6386, 10)",4 dp,Step4 08,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-15,Full grid PRIMARY,,9135,SENS-019..038 all waves,"(1.1056, 9.5567, 20)",4 dp,Step4 08,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-16,Full grid RESOLUTION,,5935,SENS-059..078 all waves,"(0.1516, 6.6386, 20)",4 dp,Step4 08,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-17,Sensitivity CSV composition,,,rows; configuration rows; summary rows; unique configurations,"(82, 78, 4, 56)",exact,Step4 08,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-18,Step 3 fixtures: total; with original_result; expectation-only,,,count over 06,"(62, 35, 27)",exact,Step3 06_boundary_test_cases.csv,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-19,R3 Table C printed category sum,,,"sum of fixture column, R3 lines 87-101",61,exact,R3 lines 87-101 vs Step3 06 (62),ARITHMETIC_OVER_SAVED_OUTPUT
+RC-20,Step 3 parity: sample A (offset % 1000 == 0) / B / A CAUTION,,,timestamp arithmetic,"(44, 120, 3)",exact,Step3 07,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-21,Haversine requested->wind cell km,,,"haversine, R=6371.0088 km, coordinates from Step2 02 metadata",4.72,2 dp,Step2 02_source_data_inventory meta_latitude/meta_longitude; collect_raw_v2.py:51-52,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-22,Haversine requested->ERA5 km,,,"haversine, R=6371.0088 km, coordinates from Step2 02 metadata",2.48,2 dp,Step2 02_source_data_inventory meta_latitude/meta_longitude; collect_raw_v2.py:51-52,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-23,Haversine requested->MFWAM km,,,"haversine, R=6371.0088 km, coordinates from Step2 02 metadata",4.25,2 dp,Step2 02_source_data_inventory meta_latitude/meta_longitude; collect_raw_v2.py:51-52,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-24,Haversine requested->land km,,,"haversine, R=6371.0088 km, coordinates from Step2 02 metadata",10.89,2 dp,Step2 02_source_data_inventory meta_latitude/meta_longitude; collect_raw_v2.py:51-52,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-25,Haversine wind<->ERA5 km,,,"haversine, R=6371.0088 km, coordinates from Step2 02 metadata",7.2,2 dp,Step2 02_source_data_inventory meta_latitude/meta_longitude; collect_raw_v2.py:51-52,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-26,Haversine wind<->MFWAM km,,,"haversine, R=6371.0088 km, coordinates from Step2 02 metadata",2.73,2 dp,Step2 02_source_data_inventory meta_latitude/meta_longitude; collect_raw_v2.py:51-52,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-27,Haversine ERA5<->MFWAM km,,,"haversine, R=6371.0088 km, coordinates from Step2 02 metadata",6.53,2 dp,Step2 02_source_data_inventory meta_latitude/meta_longitude; collect_raw_v2.py:51-52,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-28,PRIMARY window CAUTION,531,9135,100*531/9135,5.8128,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-29,RESOLUTION window CAUTION,266,5935,100*266/5935,4.4819,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-30,PRIMARY C0vsC1,3917,9135,100*3917/9135,42.879,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-31,RESOLUTION C0vsC1,2438,5935,100*2438/5935,41.0783,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-32,PRIMARY C0vsC2,4448,9135,100*4448/9135,48.6918,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-33,RESOLUTION C0vsC2,2704,5935,100*2704/5935,45.5602,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-34,PRIMARY all-hours CAUTION,2091,43848,100*2091/43848,4.7687,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-35,RESOLUTION all-hours CAUTION,1110,28501,100*1110/28501,3.8946,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-36,PRIMARY big,115,9135,100*115/9135,1.2589,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-37,PRIMARY medium,179,9135,100*179/9135,1.9595,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-38,RESOLUTION medium,39,5935,100*39/5935,0.6571,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-39,RESOLUTION big,22,5935,100*22/5935,0.3707,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-40,PRIMARY Yaakob 1.9,842,9135,100*842/9135,9.2173,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
+RC-41,RESOLUTION Yaakob 1.9,361,5935,100*361/5935,6.0826,4 dp,Step4 04/06/08 integer counts,ARITHMETIC_OVER_SAVED_OUTPUT
