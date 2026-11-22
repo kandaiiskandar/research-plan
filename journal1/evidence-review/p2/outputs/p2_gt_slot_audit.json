@@ -1,0 +1,505 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-6.8.0-149-generic-aarch64-with-glibc2.35",
+  "pandas": "2.3.3",
+  "numpy": "2.2.6",
+  "dont_write_bytecode": true,
+  "flags_isolated": 1,
+  "flags_ignore_environment": 1,
+  "canonical_gt_file": "scripts/canonical_gt.py",
+  "canonical_figures_file": "scripts/canonical_figures.py",
+  "canonical_gt_cache": {
+    "pyc_path": "scripts/__pycache__/canonical_gt.cpython-310.pyc",
+    "pyc_exists": true,
+    "magic_matches_interpreter": true,
+    "flags": 0,
+    "pyc_src_mtime": 1788872918,
+    "pyc_src_size": 5760,
+    "src_mtime": 1788872918,
+    "src_size": 5760,
+    "valid_for_source": true
+  },
+  "solar_sha256": "057c46a19d0e8ea7956cdc38ae3d7615cf43cf800e7bc33ab286dfdc20ce1894",
+  "solar_spec": "solar-spec-v1",
+  "solar_impl": "solar-v1",
+  "configs": {
+    "PRIMARY": {
+      "marine_file": "raw_marine_era5_sea.csv",
+      "weather_file": "raw_weather_sea.csv",
+      "marine_sha256": "6754e2c2ee5586ee864e590f1ccf363bbd8840b364763e01e8c9eb05e5d63888",
+      "weather_sha256": "96850d7547189ffa5ccc02a36cf69987bfae742e54b61597c2ca7d251e84c424",
+      "rows_after_load": 43848,
+      "first": "2020-01-01 00:00:00",
+      "last": "2024-12-31 23:00:00",
+      "g_t_component_equals_public_g_t": true,
+      "is_daylight_equals_g_t_SAFE": true,
+      "g_t_codomain": [
+        "SAFE",
+        "UNSAFE"
+      ],
+      "f_equals_max_of_components": true,
+      "window_rows": 9135,
+      "window_days": 1827,
+      "window_caution": 531,
+      "window_caution_pct": 5.8128,
+      "frozen": {
+        "caution": 531,
+        "denominator": 9135
+      },
+      "conformance": "MATCH",
+      "window_state_counts": {
+        "SAFE": 4687,
+        "CAUTION": 531,
+        "UNSAFE": 3917
+      },
+      "window_caution_binding": {
+        "g_w": 0,
+        "g_r": 13,
+        "g_m": 0,
+        "g_o": 518,
+        "g_t": 0
+      },
+      "window_caution_ties": 0,
+      "binding_conformance": "MATCH",
+      "slots": {
+        "5": {
+          "rows": 1827,
+          "g_t_SAFE": 0,
+          "g_t_UNSAFE": 1827,
+          "final_S": {
+            "SAFE": 0,
+            "CAUTION": 0,
+            "UNSAFE": 1827
+          },
+          "S_without_g_t": {
+            "SAFE": 1539,
+            "CAUTION": 184,
+            "UNSAFE": 104
+          },
+          "g_t_raises_S": 1723,
+          "g_t_raises_SAFE_to_UNSAFE": 1539,
+          "g_t_raises_CAUTION_to_UNSAFE": 184,
+          "sunrise_le_h": 0,
+          "sunrise_gt_h": 1827,
+          "sunrise_eq_h": 0,
+          "sunrise_eq_h_string": 0,
+          "h_lt_sunset_all": true,
+          "rule_check_SAFE_iff_sunrise_le_h_and_h_lt_sunset": true,
+          "sunrise_min": 5.997043,
+          "sunrise_max": 6.552977
+        },
+        "6": {
+          "rows": 1827,
+          "g_t_SAFE": 55,
+          "g_t_UNSAFE": 1772,
+          "final_S": {
+            "SAFE": 55,
+            "CAUTION": 0,
+            "UNSAFE": 1772
+          },
+          "S_without_g_t": {
+            "SAFE": 1547,
+            "CAUTION": 174,
+            "UNSAFE": 106
+          },
+          "g_t_raises_S": 1666,
+          "g_t_raises_SAFE_to_UNSAFE": 1492,
+          "g_t_raises_CAUTION_to_UNSAFE": 174,
+          "sunrise_le_h": 55,
+          "sunrise_gt_h": 1772,
+          "sunrise_eq_h": 0,
+          "sunrise_eq_h_string": 0,
+          "h_lt_sunset_all": true,
+          "rule_check_SAFE_iff_sunrise_le_h_and_h_lt_sunset": true,
+          "sunrise_min": 5.997043,
+          "sunrise_max": 6.552977,
+          "g_t_SAFE_dates": [
+            "2020-05-19",
+            "2020-05-20",
+            "2020-05-21",
+            "2020-05-22",
+            "2020-05-23",
+            "2020-05-24",
+            "2020-05-25",
+            "2020-05-26",
+            "2020-05-27",
+            "2020-05-28",
+            "2020-05-29",
+            "2021-05-20",
+            "2021-05-21",
+            "2021-05-22",
+            "2021-05-23",
+            "2021-05-24",
+            "2021-05-25",
+            "2021-05-26",
+            "2021-05-27",
+            "2021-05-28",
+            "2021-05-29",
+            "2021-05-30",
+            "2022-05-20",
+            "2022-05-21",
+            "2022-05-22",
+            "2022-05-23",
+            "2022-05-24",
+            "2022-05-25",
+            "2022-05-26",
+            "2022-05-27",
+            "2022-05-28",
+            "2022-05-29",
+            "2022-05-30",
+            "2023-05-20",
+            "2023-05-21",
+            "2023-05-22",
+            "2023-05-23",
+            "2023-05-24",
+            "2023-05-25",
+            "2023-05-26",
+            "2023-05-27",
+            "2023-05-28",
+            "2023-05-29",
+            "2023-05-30",
+            "2024-05-19",
+            "2024-05-20",
+            "2024-05-21",
+            "2024-05-22",
+            "2024-05-23",
+            "2024-05-24",
+            "2024-05-25",
+            "2024-05-26",
+            "2024-05-27",
+            "2024-05-28",
+            "2024-05-29"
+          ],
+          "closest_sunrise_to_06": [
+            {
+              "date": "2020-05-18",
+              "sunrise_hours": "6.000260"
+            },
+            {
+              "date": "2021-05-19",
+              "sunrise_hours": "6.000260"
+            },
+            {
+              "date": "2022-05-19",
+              "sunrise_hours": "6.000260"
+            },
+            {
+              "date": "2023-05-19",
+              "sunrise_hours": "6.000260"
+            },
+            {
+              "date": "2024-05-18",
+              "sunrise_hours": "6.000260"
+            }
+          ]
+        },
+        "7": {
+          "rows": 1827,
+          "g_t_SAFE": 1827,
+          "g_t_UNSAFE": 0,
+          "final_S": {
+            "SAFE": 1545,
+            "CAUTION": 174,
+            "UNSAFE": 108
+          },
+          "S_without_g_t": {
+            "SAFE": 1545,
+            "CAUTION": 174,
+            "UNSAFE": 108
+          },
+          "g_t_raises_S": 0,
+          "g_t_raises_SAFE_to_UNSAFE": 0,
+          "g_t_raises_CAUTION_to_UNSAFE": 0,
+          "sunrise_le_h": 1827,
+          "sunrise_gt_h": 0,
+          "sunrise_eq_h": 0,
+          "sunrise_eq_h_string": 0,
+          "h_lt_sunset_all": true,
+          "rule_check_SAFE_iff_sunrise_le_h_and_h_lt_sunset": true,
+          "sunrise_min": 5.997043,
+          "sunrise_max": 6.552977
+        },
+        "8": {
+          "rows": 1827,
+          "g_t_SAFE": 1827,
+          "g_t_UNSAFE": 0,
+          "final_S": {
+            "SAFE": 1549,
+            "CAUTION": 174,
+            "UNSAFE": 104
+          },
+          "S_without_g_t": {
+            "SAFE": 1549,
+            "CAUTION": 174,
+            "UNSAFE": 104
+          },
+          "g_t_raises_S": 0,
+          "g_t_raises_SAFE_to_UNSAFE": 0,
+          "g_t_raises_CAUTION_to_UNSAFE": 0,
+          "sunrise_le_h": 1827,
+          "sunrise_gt_h": 0,
+          "sunrise_eq_h": 0,
+          "sunrise_eq_h_string": 0,
+          "h_lt_sunset_all": true,
+          "rule_check_SAFE_iff_sunrise_le_h_and_h_lt_sunset": true,
+          "sunrise_min": 5.997043,
+          "sunrise_max": 6.552977
+        },
+        "9": {
+          "rows": 1827,
+          "g_t_SAFE": 1827,
+          "g_t_UNSAFE": 0,
+          "final_S": {
+            "SAFE": 1538,
+            "CAUTION": 183,
+            "UNSAFE": 106
+          },
+          "S_without_g_t": {
+            "SAFE": 1538,
+            "CAUTION": 183,
+            "UNSAFE": 106
+          },
+          "g_t_raises_S": 0,
+          "g_t_raises_SAFE_to_UNSAFE": 0,
+          "g_t_raises_CAUTION_to_UNSAFE": 0,
+          "sunrise_le_h": 1827,
+          "sunrise_gt_h": 0,
+          "sunrise_eq_h": 0,
+          "sunrise_eq_h_string": 0,
+          "h_lt_sunset_all": true,
+          "rule_check_SAFE_iff_sunrise_le_h_and_h_lt_sunset": true,
+          "sunrise_min": 5.997043,
+          "sunrise_max": 6.552977
+        }
+      }
+    },
+    "RESOLUTION": {
+      "marine_file": "raw_marine_mfwam.csv",
+      "weather_file": "raw_weather_sea.csv",
+      "marine_sha256": "e9f323e086a3e9dddd29129bda6dbbea7590bbdcc9a1500c0460ca18233bf60f",
+      "weather_sha256": "96850d7547189ffa5ccc02a36cf69987bfae742e54b61597c2ca7d251e84c424",
+      "rows_after_load": 28501,
+      "first": "2021-10-01 11:00:00",
+      "last": "2024-12-31 23:00:00",
+      "g_t_component_equals_public_g_t": true,
+      "is_daylight_equals_g_t_SAFE": true,
+      "g_t_codomain": [
+        "SAFE",
+        "UNSAFE"
+      ],
+      "f_equals_max_of_components": true,
+      "window_rows": 5935,
+      "window_days": 1187,
+      "window_caution": 266,
+      "window_caution_pct": 4.4819,
+      "frozen": {
+        "caution": 266,
+        "denominator": 5935
+      },
+      "conformance": "MATCH",
+      "window_state_counts": {
+        "SAFE": 3231,
+        "CAUTION": 266,
+        "UNSAFE": 2438
+      },
+      "window_caution_binding": {
+        "g_w": 0,
+        "g_r": 13,
+        "g_m": 0,
+        "g_o": 253,
+        "g_t": 0
+      },
+      "window_caution_ties": 0,
+      "binding_conformance": "MATCH",
+      "slots": {
+        "5": {
+          "rows": 1187,
+          "g_t_SAFE": 0,
+          "g_t_UNSAFE": 1187,
+          "final_S": {
+            "SAFE": 0,
+            "CAUTION": 0,
+            "UNSAFE": 1187
+          },
+          "S_without_g_t": {
+            "SAFE": 1057,
+            "CAUTION": 95,
+            "UNSAFE": 35
+          },
+          "g_t_raises_S": 1152,
+          "g_t_raises_SAFE_to_UNSAFE": 1057,
+          "g_t_raises_CAUTION_to_UNSAFE": 95,
+          "sunrise_le_h": 0,
+          "sunrise_gt_h": 1187,
+          "sunrise_eq_h": 0,
+          "sunrise_eq_h_string": 0,
+          "h_lt_sunset_all": true,
+          "rule_check_SAFE_iff_sunrise_le_h_and_h_lt_sunset": true,
+          "sunrise_min": 5.997043,
+          "sunrise_max": 6.552977
+        },
+        "6": {
+          "rows": 1187,
+          "g_t_SAFE": 33,
+          "g_t_UNSAFE": 1154,
+          "final_S": {
+            "SAFE": 33,
+            "CAUTION": 0,
+            "UNSAFE": 1154
+          },
+          "S_without_g_t": {
+            "SAFE": 1064,
+            "CAUTION": 89,
+            "UNSAFE": 34
+          },
+          "g_t_raises_S": 1120,
+          "g_t_raises_SAFE_to_UNSAFE": 1031,
+          "g_t_raises_CAUTION_to_UNSAFE": 89,
+          "sunrise_le_h": 33,
+          "sunrise_gt_h": 1154,
+          "sunrise_eq_h": 0,
+          "sunrise_eq_h_string": 0,
+          "h_lt_sunset_all": true,
+          "rule_check_SAFE_iff_sunrise_le_h_and_h_lt_sunset": true,
+          "sunrise_min": 5.997043,
+          "sunrise_max": 6.552977,
+          "g_t_SAFE_dates": [
+            "2022-05-20",
+            "2022-05-21",
+            "2022-05-22",
+            "2022-05-23",
+            "2022-05-24",
+            "2022-05-25",
+            "2022-05-26",
+            "2022-05-27",
+            "2022-05-28",
+            "2022-05-29",
+            "2022-05-30",
+            "2023-05-20",
+            "2023-05-21",
+            "2023-05-22",
+            "2023-05-23",
+            "2023-05-24",
+            "2023-05-25",
+            "2023-05-26",
+            "2023-05-27",
+            "2023-05-28",
+            "2023-05-29",
+            "2023-05-30",
+            "2024-05-19",
+            "2024-05-20",
+            "2024-05-21",
+            "2024-05-22",
+            "2024-05-23",
+            "2024-05-24",
+            "2024-05-25",
+            "2024-05-26",
+            "2024-05-27",
+            "2024-05-28",
+            "2024-05-29"
+          ],
+          "closest_sunrise_to_06": [
+            {
+              "date": "2022-05-19",
+              "sunrise_hours": "6.000260"
+            },
+            {
+              "date": "2023-05-19",
+              "sunrise_hours": "6.000260"
+            },
+            {
+              "date": "2024-05-18",
+              "sunrise_hours": "6.000260"
+            },
+            {
+              "date": "2022-05-31",
+              "sunrise_hours": "6.000460"
+            },
+            {
+              "date": "2023-05-31",
+              "sunrise_hours": "6.000460"
+            }
+          ]
+        },
+        "7": {
+          "rows": 1187,
+          "g_t_SAFE": 1187,
+          "g_t_UNSAFE": 0,
+          "final_S": {
+            "SAFE": 1065,
+            "CAUTION": 89,
+            "UNSAFE": 33
+          },
+          "S_without_g_t": {
+            "SAFE": 1065,
+            "CAUTION": 89,
+            "UNSAFE": 33
+          },
+          "g_t_raises_S": 0,
+          "g_t_raises_SAFE_to_UNSAFE": 0,
+          "g_t_raises_CAUTION_to_UNSAFE": 0,
+          "sunrise_le_h": 1187,
+          "sunrise_gt_h": 0,
+          "sunrise_eq_h": 0,
+          "sunrise_eq_h_string": 0,
+          "h_lt_sunset_all": true,
+          "rule_check_SAFE_iff_sunrise_le_h_and_h_lt_sunset": true,
+          "sunrise_min": 5.997043,
+          "sunrise_max": 6.552977
+        },
+        "8": {
+          "rows": 1187,
+          "g_t_SAFE": 1187,
+          "g_t_UNSAFE": 0,
+          "final_S": {
+            "SAFE": 1073,
+            "CAUTION": 83,
+            "UNSAFE": 31
+          },
+          "S_without_g_t": {
+            "SAFE": 1073,
+            "CAUTION": 83,
+            "UNSAFE": 31
+          },
+          "g_t_raises_S": 0,
+          "g_t_raises_SAFE_to_UNSAFE": 0,
+          "g_t_raises_CAUTION_to_UNSAFE": 0,
+          "sunrise_le_h": 1187,
+          "sunrise_gt_h": 0,
+          "sunrise_eq_h": 0,
+          "sunrise_eq_h_string": 0,
+          "h_lt_sunset_all": true,
+          "rule_check_SAFE_iff_sunrise_le_h_and_h_lt_sunset": true,
+          "sunrise_min": 5.997043,
+          "sunrise_max": 6.552977
+        },
+        "9": {
+          "rows": 1187,
+          "g_t_SAFE": 1187,
+          "g_t_UNSAFE": 0,
+          "final_S": {
+            "SAFE": 1060,
+            "CAUTION": 94,
+            "UNSAFE": 33
+          },
+          "S_without_g_t": {
+            "SAFE": 1060,
+            "CAUTION": 94,
+            "UNSAFE": 33
+          },
+          "g_t_raises_S": 0,
+          "g_t_raises_SAFE_to_UNSAFE": 0,
+          "g_t_raises_CAUTION_to_UNSAFE": 0,
+          "sunrise_le_h": 1187,
+          "sunrise_gt_h": 0,
+          "sunrise_eq_h": 0,
+          "sunrise_eq_h_string": 0,
+          "h_lt_sunset_all": true,
+          "rule_check_SAFE_iff_sunrise_le_h_and_h_lt_sunset": true,
+          "sunrise_min": 5.997043,
+          "sunrise_max": 6.552977
+        }
+      }
+    }
+  }
+}

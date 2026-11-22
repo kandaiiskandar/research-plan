@@ -1,0 +1,140 @@
+{
+  "package": "J1_P2_EVIDENCE_v0.1",
+  "status": "CANDIDATE CLAIMS ONLY; NONE APPROVED",
+  "authority": "D-021",
+  "tiers": {
+    "T3": "computed in P2 by importing canonical code (this package)",
+    "VERIFIED_FROM_CODE": "static reading of source at HEAD 883ce92",
+    "TEST_ASSERTION": "assertion in tests/test_governance_engine.py executed in P2",
+    "FORMAL_PROPERTY": "holds in appendix-c by proof or definition",
+    "IMPORTED_FROZEN_RESULT": "read from an existing frozen artefact, not recomputed"
+  },
+  "claims": [
+    {
+      "id": "P2C-01",
+      "type": "CONFORMANCE",
+      "text": "The canonical classifier at HEAD 883ce92 reproduces the frozen small-vessel CAUTION counts in the complete-case 05:00-09:00 window: 531/9,135 (5.8128%) PRIMARY and 266/5,935 (4.4819%) RESOLUTION.",
+      "category": "COMPUTED_FROM_CODE",
+      "tier": "T3",
+      "source": "05_GT_SLOT_AUDIT.csv; outputs/p2_gt_slot_audit.json",
+      "condition": "complete-case population; D = {m}; lower bound",
+      "rq": [
+        "RQ2"
+      ]
+    },
+    {
+      "id": "P2C-02",
+      "type": "CONFORMANCE",
+      "text": "Within those CAUTION hours the binding components are g_o 518 and g_r 13 (PRIMARY) and g_o 253 and g_r 13 (RESOLUTION), with no ties and no g_w, g_m or g_t binding.",
+      "category": "COMPUTED_FROM_CODE",
+      "tier": "T3",
+      "source": "05_GT_SLOT_AUDIT.csv",
+      "condition": "same as P2C-01",
+      "rq": [
+        "RQ3"
+      ]
+    },
+    {
+      "id": "P2C-03",
+      "type": "BEHAVIOUR",
+      "text": "Canonical g_t classifies the 05:00 slot UNSAFE on every window day (1,827 PRIMARY, 1,187 RESOLUTION); the 06:00 slot is SAFE on 55/1,827 and 33/1,187 days, exactly the days whose stored sunrise_hours <= 6.0. No stored sunrise equals 6.000000; the nearest value 6.000260 is UNSAFE.",
+      "category": "COMPUTED_FROM_CODE",
+      "tier": "T3",
+      "source": "05_GT_SLOT_AUDIT.csv",
+      "condition": "hourly bucket judged at its start instant (FND-33)",
+      "rq": [
+        "RQ1",
+        "RQ2"
+      ]
+    },
+    {
+      "id": "P2C-04",
+      "type": "BEHAVIOUR",
+      "text": "Final S is never CAUTION at 05:00 or 06:00 in either configuration. Night policy raises 1,539 + 1,492 weather-SAFE hours and 184 + 174 weather-CAUTION hours to UNSAFE at 05:00 + 06:00 in PRIMARY (1,057 + 1,031 and 95 + 89 in RESOLUTION). All window CAUTION hours fall at 07:00-09:00.",
+      "category": "COMPUTED_FROM_CODE",
+      "tier": "T3",
+      "source": "05_GT_SLOT_AUDIT.csv (S_without_g_t is an attribution read, not a canonical state)",
+      "condition": "researcher-defined night => UNSAFE policy; not a safety finding",
+      "rq": [
+        "RQ2"
+      ]
+    },
+    {
+      "id": "P2C-05",
+      "type": "STRUCTURAL",
+      "text": "C1 and C3 have identical admissible-set mappings in code, so their divergence is zero on any state trace; C2 differs from C1 only at CAUTION, so Delta_L2 = P(S = CAUTION) for these masks.",
+      "category": "VERIFIED_FROM_CODE",
+      "tier": "VERIFIED_FROM_CODE",
+      "source": "03_POLICY_TRUTH_TABLE.csv; scripts/condition_comparison.py:90-105",
+      "condition": "identity by construction, not a measured benefit",
+      "rq": [
+        "RQ1",
+        "RQ2"
+      ]
+    },
+    {
+      "id": "P2C-06",
+      "type": "STRUCTURAL",
+      "text": "The prototype GOVERNANCE_MAP equals the Appendix C governance pair (G = 1/1/0; A_AI = R / {Go, Delay} / empty), UNSAFE short-circuits before rule selection, and rule sets whose conclusion types fall outside A_AI(S) are rejected at runtime.",
+      "category": "VERIFIED_FROM_CODE + TEST_ASSERTION",
+      "tier": "VERIFIED_FROM_CODE",
+      "source": "governance/rule_set_provider.py:35-48,176,207; reasoning_episode.py:196; 08_TEST_RESULTS.json",
+      "condition": "Layer 3 receives S from the caller",
+      "rq": [
+        "RQ1"
+      ]
+    },
+    {
+      "id": "P2C-07",
+      "type": "NEGATIVE",
+      "text": "The missing-input fail-safe (Corollary C.1b.1), validation and freshness are formally specified but implemented only for g_t clock/date faults; wind, rain and wave missingness is handled by complete-case exclusion in the replay.",
+      "category": "VERIFIED_FROM_CODE",
+      "tier": "VERIFIED_FROM_CODE",
+      "source": "06_FAILSAFE_AND_REPLAY_MATRIX.csv; DSC-P2-01, DSC-P2-02",
+      "condition": "-",
+      "rq": [
+        "RQ1"
+      ]
+    },
+    {
+      "id": "P2C-08",
+      "type": "NEGATIVE",
+      "text": "The canonical rule base generates only Delay (four CAUTION rules) and nothing in SAFE (R-SAFE-001 deferred); DepartureTime and Duration are admissible but never generated.",
+      "category": "VERIFIED_FROM_CODE",
+      "tier": "VERIFIED_FROM_CODE",
+      "source": "governance/canonical_rules.py; 10 CE-13, CE-20",
+      "condition": "admissible != generated",
+      "rq": [
+        "RQ1"
+      ]
+    },
+    {
+      "id": "P2C-09",
+      "type": "ENGINEERING",
+      "text": "All 139 tests in tests/test_governance_engine.py pass (0 failures, 0 errors, 0 skipped) with no detected side effects.",
+      "category": "TEST_ASSERTION",
+      "tier": "T3",
+      "source": "08_TEST_RESULTS.json; logs/unittest.stderr",
+      "condition": "Layer 3 engineering assertions only; Layer 2 not exercised; coverage not measured",
+      "rq": [
+        "RQ1"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "id": "CLM-08",
+      "reason": "Source-versus-designer inventory (N-017) not yet independently reviewed; P2 code matches do not establish source authority."
+    }
+  ],
+  "prohibited_extrapolations": [
+    "Passing tests or formal proofs as evidence of marine safety, risk-boundary validity or improved decisions",
+    "Delta_L2 as a safety improvement or effectiveness measure",
+    "C1 = C3 as an empirical discovery",
+    "an implemented missing-input fail-safe for wind, rain or wave",
+    "generalisation to other vessel classes, sites or advisors",
+    "novelty of gating, shielding, totality or advisory inhibition",
+    "the 292 Batch 5 episodes as site frequencies",
+    "the historical_replay.py dominance printout as verification"
+  ]
+}

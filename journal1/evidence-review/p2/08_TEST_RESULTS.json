@@ -1,0 +1,216 @@
+{
+  "status": "EXECUTED",
+  "authority": "D-021 (N-024), J1_P2_TASK_v0.2 P2-08",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 -I -B -c \"import sys; sys.path.insert(0, '.'); import unittest; unittest.main(module='tests.test_governance_engine', argv=['unittest', '-v'], exit=True)\"",
+  "operative_bytecode_control": "-B (python3 -I implies -E, so PYTHONDONTWRITEBYTECODE is ignored)",
+  "cwd": "repository root",
+  "started_utc": "2026-11-22 11:43:13 +0000",
+  "ended_utc": "2026-11-22 11:43:13 +0000",
+  "exit_status": 0,
+  "framework": "unittest (stdlib), Python 3.10.12",
+  "module": "tests/test_governance_engine.py",
+  "module_sha256": "461f2fa5ec7ed25226ccb177078502935116e01dbb5b6ec8812a89c52a347464",
+  "tests_run": 139,
+  "duration_s": 0.078,
+  "result_line": "OK",
+  "passed": 139,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "expected_failures": 0,
+  "test_classes_in_source": 28,
+  "tests_in_source": 139,
+  "assert_calls_in_source": 242,
+  "assert_call_kinds": {
+    "assertEqual": 99,
+    "assertTrue": 18,
+    "assertFalse": 22,
+    "assertIsNone": 5,
+    "assertIn": 39,
+    "assertNotIn": 27,
+    "assertRaises": 20,
+    "assertIsInstance": 4,
+    "assertNotEqual": 3,
+    "assertIsNotNone": 5
+  },
+  "classes": {
+    "TestGovernanceGateMapping": {
+      "line": 125,
+      "tests_in_source": 7,
+      "assert_calls_in_source": 9,
+      "tests_reported_run": 7
+    },
+    "TestUNSAFEShortCircuit": {
+      "line": 171,
+      "tests_in_source": 2,
+      "assert_calls_in_source": 12,
+      "tests_reported_run": 2
+    },
+    "TestRuleSetSelection": {
+      "line": 201,
+      "tests_in_source": 4,
+      "assert_calls_in_source": 8,
+      "tests_reported_run": 4
+    },
+    "TestA_AIContainmentViolation": {
+      "line": 243,
+      "tests_in_source": 2,
+      "assert_calls_in_source": 7,
+      "tests_reported_run": 2
+    },
+    "TestStructuralValidation": {
+      "line": 276,
+      "tests_in_source": 8,
+      "assert_calls_in_source": 17,
+      "tests_reported_run": 8
+    },
+    "TestRuleFiringSemantics": {
+      "line": 380,
+      "tests_in_source": 4,
+      "assert_calls_in_source": 12,
+      "tests_reported_run": 4
+    },
+    "TestPredicateErrorSemantics": {
+      "line": 445,
+      "tests_in_source": 9,
+      "assert_calls_in_source": 20,
+      "tests_reported_run": 9
+    },
+    "TestFailureDistinction": {
+      "line": 580,
+      "tests_in_source": 4,
+      "assert_calls_in_source": 12,
+      "tests_reported_run": 4
+    },
+    "TestAdvisoryInvariants": {
+      "line": 638,
+      "tests_in_source": 4,
+      "assert_calls_in_source": 7,
+      "tests_reported_run": 4
+    },
+    "TestDeterminism": {
+      "line": 682,
+      "tests_in_source": 2,
+      "assert_calls_in_source": 6,
+      "tests_reported_run": 2
+    },
+    "TestHumanAuthorityBoundary": {
+      "line": 719,
+      "tests_in_source": 4,
+      "assert_calls_in_source": 10,
+      "tests_reported_run": 4
+    },
+    "TestFidelityTraceIntegrity": {
+      "line": 763,
+      "tests_in_source": 5,
+      "assert_calls_in_source": 8,
+      "tests_reported_run": 5
+    },
+    "TestCanonicalRepository": {
+      "line": 821,
+      "tests_in_source": 10,
+      "assert_calls_in_source": 11,
+      "tests_reported_run": 10
+    },
+    "TestOpenL3_3ResolutionB": {
+      "line": 913,
+      "tests_in_source": 3,
+      "assert_calls_in_source": 3,
+      "tests_reported_run": 3
+    },
+    "TestLayer2NotReimplemented": {
+      "line": 952,
+      "tests_in_source": 1,
+      "assert_calls_in_source": 1,
+      "tests_reported_run": 1
+    },
+    "TestCanonicalFilesIntegrity": {
+      "line": 975,
+      "tests_in_source": 2,
+      "assert_calls_in_source": 2,
+      "tests_reported_run": 2
+    },
+    "TestRuleConstructorValidation": {
+      "line": 1001,
+      "tests_in_source": 4,
+      "assert_calls_in_source": 4,
+      "tests_reported_run": 4
+    },
+    "TestSAFEEpisode": {
+      "line": 1028,
+      "tests_in_source": 2,
+      "assert_calls_in_source": 5,
+      "tests_reported_run": 2
+    },
+    "TestNullOperators": {
+      "line": 1057,
+      "tests_in_source": 5,
+      "assert_calls_in_source": 4,
+      "tests_reported_run": 5
+    },
+    "TestComponentStateTraceConstruction": {
+      "line": 1101,
+      "tests_in_source": 6,
+      "assert_calls_in_source": 12,
+      "tests_reported_run": 6
+    },
+    "TestEXCLUDEDSemantics": {
+      "line": 1169,
+      "tests_in_source": 5,
+      "assert_calls_in_source": 4,
+      "tests_reported_run": 5
+    },
+    "TestStateTraceConsistency": {
+      "line": 1234,
+      "tests_in_source": 8,
+      "assert_calls_in_source": 14,
+      "tests_reported_run": 8
+    },
+    "TestComponentStateRuleActivation": {
+      "line": 1309,
+      "tests_in_source": 9,
+      "assert_calls_in_source": 10,
+      "tests_reported_run": 9
+    },
+    "TestConcurrentRuleActivation": {
+      "line": 1402,
+      "tests_in_source": 4,
+      "assert_calls_in_source": 9,
+      "tests_reported_run": 4
+    },
+    "TestComponentStateStructuralValidation": {
+      "line": 1451,
+      "tests_in_source": 8,
+      "assert_calls_in_source": 14,
+      "tests_reported_run": 8
+    },
+    "TestComponentStatePredicateSemantics": {
+      "line": 1531,
+      "tests_in_source": 4,
+      "assert_calls_in_source": 4,
+      "tests_reported_run": 4
+    },
+    "TestComponentStateGovernance": {
+      "line": 1567,
+      "tests_in_source": 4,
+      "assert_calls_in_source": 7,
+      "tests_reported_run": 4
+    },
+    "TestProtectedRulesAndRegistry": {
+      "line": 1606,
+      "tests_in_source": 9,
+      "assert_calls_in_source": 10,
+      "tests_reported_run": 9
+    }
+  },
+  "stdout_bytes": 0,
+  "stderr_locator": "logs/unittest.stderr",
+  "side_effects": "none detected: 755-file hash of data/docs/scripts/governance/tests/research_audits identical before/after; cache inventory identical; no new __pycache__ or .pyc",
+  "not_run": [
+    "tests/test_journal1_e5_benchmark.py (prohibited)",
+    "test discovery",
+    "pytest (not installed)"
+  ],
+  "what_this_establishes": "The 139 engineering assertions in this module hold for the governance/ package at HEAD 883ce92. It exercises Layer 3 (gate, rule-set selection, A_AI containment validation, predicate semantics, trace) with test-only stub rules and the canonical repository. It does not import or exercise the Layer 2 classifier (canonical_figures / canonical_gt), missing-input resolution, freshness, validation, or any historical data. It is not evidence of external safety, threshold validity or novelty.",
+  "coverage": "NOT MEASURED (no coverage tool run or installed); test count is not coverage"
+}

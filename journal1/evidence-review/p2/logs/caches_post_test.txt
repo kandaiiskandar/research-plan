@@ -1,0 +1,12 @@
+./research/non-degeneracy/causal/__pycache__
+./research/non-degeneracy/causal/__pycache__/causal_metrics.cpython-310.pyc
+./research/non-degeneracy/causal/__pycache__/causal_replication.cpython-310.pyc
+./research_audits/A18_1_step3_20261121/__pycache__
+./research_audits/A18_1_step3_20261121/__pycache__/08_reconstruction_reference.cpython-310.pyc
+./research_audits/A18_4_pass3A_r2/__pycache__
+./research_audits/A18_4_pass3A_r2/__pycache__/reproduce_acquisition.cpython-310.pyc
+./scripts/__pycache__
+./scripts/__pycache__/canonical_gt.cpython-310.pyc
+./scripts/sensitivity/__pycache__
+./scripts/sensitivity/__pycache__/solar.cpython-310.pyc
+./scripts/sensitivity/__pycache__/threshold_sensitivity.cpython-310.pyc

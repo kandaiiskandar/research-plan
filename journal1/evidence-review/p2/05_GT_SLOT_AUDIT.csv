@@ -1,0 +1,179 @@
+config,slot,metric,value,denominator,source_locator,evidence_category,note
+PRIMARY,05-09,window_rows,9135,,outputs/p2_gt_slot_audit.json configs.PRIMARY,COMPUTED_FROM_DATA (canonical load),complete-case rows after canonical_figures.load() dropna
+PRIMARY,05-09,window_days,1827,,outputs/p2_gt_slot_audit.json configs.PRIMARY,COMPUTED_FROM_DATA,distinct dates in window
+PRIMARY,05-09,final_S_CAUTION_small,531,9135,outputs/p2_gt_slot_audit.json configs.PRIMARY,COMPUTED_FROM_CODE (canonical components),frozen 531/9135: MATCH
+PRIMARY,05-09,final_S_SAFE_small,4687,9135,outputs/p2_gt_slot_audit.json configs.PRIMARY,COMPUTED_FROM_CODE (canonical components),
+PRIMARY,05-09,final_S_CAUTION_small,531,9135,outputs/p2_gt_slot_audit.json configs.PRIMARY,COMPUTED_FROM_CODE (canonical components),
+PRIMARY,05-09,final_S_UNSAFE_small,3917,9135,outputs/p2_gt_slot_audit.json configs.PRIMARY,COMPUTED_FROM_CODE (canonical components),
+PRIMARY,05-09,CAUTION_binding_g_w,0,531,outputs/p2_gt_slot_audit.json configs.PRIMARY,COMPUTED_FROM_CODE,component at CAUTION within final-CAUTION window hours; side check
+PRIMARY,05-09,CAUTION_binding_g_r,13,531,outputs/p2_gt_slot_audit.json configs.PRIMARY,COMPUTED_FROM_CODE,component at CAUTION within final-CAUTION window hours; side check
+PRIMARY,05-09,CAUTION_binding_g_m,0,531,outputs/p2_gt_slot_audit.json configs.PRIMARY,COMPUTED_FROM_CODE,component at CAUTION within final-CAUTION window hours; side check
+PRIMARY,05-09,CAUTION_binding_g_o,518,531,outputs/p2_gt_slot_audit.json configs.PRIMARY,COMPUTED_FROM_CODE,component at CAUTION within final-CAUTION window hours; side check
+PRIMARY,05-09,CAUTION_binding_g_t,0,531,outputs/p2_gt_slot_audit.json configs.PRIMARY,COMPUTED_FROM_CODE,component at CAUTION within final-CAUTION window hours; side check
+PRIMARY,05-09,CAUTION_ties,0,531,outputs/p2_gt_slot_audit.json configs.PRIMARY,COMPUTED_FROM_CODE,binding vs frozen 518/13 (P) or 253/13 (R): MATCH
+PRIMARY,05:00,rows,1827,,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_DATA,
+PRIMARY,05:00,g_t_SAFE,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_CODE (canonical g_t),
+PRIMARY,05:00,g_t_UNSAFE,1827,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_CODE (canonical g_t),
+PRIMARY,05:00,stored_sunrise_le_slot,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_FILE (solar six-decimal float),
+PRIMARY,05:00,stored_sunrise_gt_slot,1827,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_FILE (solar six-decimal float),
+PRIMARY,05:00,stored_sunrise_eq_slot,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_FILE (solar six-decimal float),string '5.000000' matches: 0
+PRIMARY,05:00,rule_check_SAFE_iff_sunrise_le_slot_lt_sunset,True,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_CODE,"sunrise min 5.997043, max 6.552977; slot < sunset on all rows: True"
+PRIMARY,05:00,final_S_SAFE,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,05:00,final_S_CAUTION,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,05:00,final_S_UNSAFE,1827,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,05:00,S_without_g_t_SAFE,1539,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,05:00,S_without_g_t_CAUTION,184,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,05:00,S_without_g_t_UNSAFE,104,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,05:00,g_t_raises_SAFE_to_UNSAFE,1539,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_CODE,eligible-by-weather hour made UNSAFE by night policy
+PRIMARY,05:00,g_t_raises_CAUTION_to_UNSAFE,184,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.5,COMPUTED_FROM_CODE,would-be CAUTION hour masked by night policy
+PRIMARY,06:00,rows,1827,,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_DATA,
+PRIMARY,06:00,g_t_SAFE,55,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_CODE (canonical g_t),
+PRIMARY,06:00,g_t_UNSAFE,1772,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_CODE (canonical g_t),
+PRIMARY,06:00,stored_sunrise_le_slot,55,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_FILE (solar six-decimal float),
+PRIMARY,06:00,stored_sunrise_gt_slot,1772,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_FILE (solar six-decimal float),
+PRIMARY,06:00,stored_sunrise_eq_slot,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_FILE (solar six-decimal float),string '6.000000' matches: 0
+PRIMARY,06:00,rule_check_SAFE_iff_sunrise_le_slot_lt_sunset,True,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_CODE,"sunrise min 5.997043, max 6.552977; slot < sunset on all rows: True"
+PRIMARY,06:00,final_S_SAFE,55,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,06:00,final_S_CAUTION,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,06:00,final_S_UNSAFE,1772,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,06:00,S_without_g_t_SAFE,1547,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,06:00,S_without_g_t_CAUTION,174,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,06:00,S_without_g_t_UNSAFE,106,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,06:00,g_t_raises_SAFE_to_UNSAFE,1492,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_CODE,eligible-by-weather hour made UNSAFE by night policy
+PRIMARY,06:00,g_t_raises_CAUTION_to_UNSAFE,174,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_CODE,would-be CAUTION hour masked by night policy
+PRIMARY,06:00,g_t_SAFE_dates_count,55,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_CODE,dates: 2020-05-19;2020-05-20;2020-05-21;2020-05-22;2020-05-23;2020-05-24;2020-05-25;2020-05-26;2020-05-27;2020-05-28;2020-05-29;2021-05-20;2021-05-21;2021-05-22;2021-05-23;2021-05-24;2021-05-25;2021-05-26;2021-05-27;2021-05-28;2021-05-29;2021-05-30;2022-05-20;2022-05-21;2022-05-22;2022-05-23;2022-05-24;2022-05-25;2022-05-26;2022-05-27;2022-05-28;2022-05-29;2022-05-30;2023-05-20;2023-05-21;2023-05-22;2023-05-23;2023-05-24;2023-05-25;2023-05-26;2023-05-27;2023-05-28;2023-05-29;2023-05-30;2024-05-19;2024-05-20;2024-05-21;2024-05-22;2024-05-23;2024-05-24;2024-05-25;2024-05-26;2024-05-27;2024-05-28;2024-05-29
+PRIMARY,06:00,closest_stored_sunrise_to_06,6.000260,,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.6,COMPUTED_FROM_FILE,dates at that value: 2020-05-18;2021-05-19;2022-05-19;2023-05-19;2024-05-18 (UNSAFE at 06:00)
+PRIMARY,07:00,rows,1827,,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_DATA,
+PRIMARY,07:00,g_t_SAFE,1827,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_CODE (canonical g_t),
+PRIMARY,07:00,g_t_UNSAFE,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_CODE (canonical g_t),
+PRIMARY,07:00,stored_sunrise_le_slot,1827,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_FILE (solar six-decimal float),
+PRIMARY,07:00,stored_sunrise_gt_slot,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_FILE (solar six-decimal float),
+PRIMARY,07:00,stored_sunrise_eq_slot,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_FILE (solar six-decimal float),string '7.000000' matches: 0
+PRIMARY,07:00,rule_check_SAFE_iff_sunrise_le_slot_lt_sunset,True,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_CODE,"sunrise min 5.997043, max 6.552977; slot < sunset on all rows: True"
+PRIMARY,07:00,final_S_SAFE,1545,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,07:00,final_S_CAUTION,174,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,07:00,final_S_UNSAFE,108,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,07:00,S_without_g_t_SAFE,1545,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,07:00,S_without_g_t_CAUTION,174,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,07:00,S_without_g_t_UNSAFE,108,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,07:00,g_t_raises_SAFE_to_UNSAFE,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_CODE,eligible-by-weather hour made UNSAFE by night policy
+PRIMARY,07:00,g_t_raises_CAUTION_to_UNSAFE,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.7,COMPUTED_FROM_CODE,would-be CAUTION hour masked by night policy
+PRIMARY,08:00,rows,1827,,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_DATA,
+PRIMARY,08:00,g_t_SAFE,1827,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_CODE (canonical g_t),
+PRIMARY,08:00,g_t_UNSAFE,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_CODE (canonical g_t),
+PRIMARY,08:00,stored_sunrise_le_slot,1827,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_FILE (solar six-decimal float),
+PRIMARY,08:00,stored_sunrise_gt_slot,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_FILE (solar six-decimal float),
+PRIMARY,08:00,stored_sunrise_eq_slot,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_FILE (solar six-decimal float),string '8.000000' matches: 0
+PRIMARY,08:00,rule_check_SAFE_iff_sunrise_le_slot_lt_sunset,True,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_CODE,"sunrise min 5.997043, max 6.552977; slot < sunset on all rows: True"
+PRIMARY,08:00,final_S_SAFE,1549,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,08:00,final_S_CAUTION,174,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,08:00,final_S_UNSAFE,104,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,08:00,S_without_g_t_SAFE,1549,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,08:00,S_without_g_t_CAUTION,174,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,08:00,S_without_g_t_UNSAFE,104,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,08:00,g_t_raises_SAFE_to_UNSAFE,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_CODE,eligible-by-weather hour made UNSAFE by night policy
+PRIMARY,08:00,g_t_raises_CAUTION_to_UNSAFE,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.8,COMPUTED_FROM_CODE,would-be CAUTION hour masked by night policy
+PRIMARY,09:00,rows,1827,,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_DATA,
+PRIMARY,09:00,g_t_SAFE,1827,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_CODE (canonical g_t),
+PRIMARY,09:00,g_t_UNSAFE,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_CODE (canonical g_t),
+PRIMARY,09:00,stored_sunrise_le_slot,1827,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_FILE (solar six-decimal float),
+PRIMARY,09:00,stored_sunrise_gt_slot,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_FILE (solar six-decimal float),
+PRIMARY,09:00,stored_sunrise_eq_slot,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_FILE (solar six-decimal float),string '9.000000' matches: 0
+PRIMARY,09:00,rule_check_SAFE_iff_sunrise_le_slot_lt_sunset,True,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_CODE,"sunrise min 5.997043, max 6.552977; slot < sunset on all rows: True"
+PRIMARY,09:00,final_S_SAFE,1538,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,09:00,final_S_CAUTION,183,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,09:00,final_S_UNSAFE,106,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+PRIMARY,09:00,S_without_g_t_SAFE,1538,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,09:00,S_without_g_t_CAUTION,183,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,09:00,S_without_g_t_UNSAFE,106,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+PRIMARY,09:00,g_t_raises_SAFE_to_UNSAFE,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_CODE,eligible-by-weather hour made UNSAFE by night policy
+PRIMARY,09:00,g_t_raises_CAUTION_to_UNSAFE,0,1827,outputs/p2_gt_slot_audit.json configs.PRIMARY.slots.9,COMPUTED_FROM_CODE,would-be CAUTION hour masked by night policy
+RESOLUTION,05-09,window_rows,5935,,outputs/p2_gt_slot_audit.json configs.RESOLUTION,COMPUTED_FROM_DATA (canonical load),complete-case rows after canonical_figures.load() dropna
+RESOLUTION,05-09,window_days,1187,,outputs/p2_gt_slot_audit.json configs.RESOLUTION,COMPUTED_FROM_DATA,distinct dates in window
+RESOLUTION,05-09,final_S_CAUTION_small,266,5935,outputs/p2_gt_slot_audit.json configs.RESOLUTION,COMPUTED_FROM_CODE (canonical components),frozen 266/5935: MATCH
+RESOLUTION,05-09,final_S_SAFE_small,3231,5935,outputs/p2_gt_slot_audit.json configs.RESOLUTION,COMPUTED_FROM_CODE (canonical components),
+RESOLUTION,05-09,final_S_CAUTION_small,266,5935,outputs/p2_gt_slot_audit.json configs.RESOLUTION,COMPUTED_FROM_CODE (canonical components),
+RESOLUTION,05-09,final_S_UNSAFE_small,2438,5935,outputs/p2_gt_slot_audit.json configs.RESOLUTION,COMPUTED_FROM_CODE (canonical components),
+RESOLUTION,05-09,CAUTION_binding_g_w,0,266,outputs/p2_gt_slot_audit.json configs.RESOLUTION,COMPUTED_FROM_CODE,component at CAUTION within final-CAUTION window hours; side check
+RESOLUTION,05-09,CAUTION_binding_g_r,13,266,outputs/p2_gt_slot_audit.json configs.RESOLUTION,COMPUTED_FROM_CODE,component at CAUTION within final-CAUTION window hours; side check
+RESOLUTION,05-09,CAUTION_binding_g_m,0,266,outputs/p2_gt_slot_audit.json configs.RESOLUTION,COMPUTED_FROM_CODE,component at CAUTION within final-CAUTION window hours; side check
+RESOLUTION,05-09,CAUTION_binding_g_o,253,266,outputs/p2_gt_slot_audit.json configs.RESOLUTION,COMPUTED_FROM_CODE,component at CAUTION within final-CAUTION window hours; side check
+RESOLUTION,05-09,CAUTION_binding_g_t,0,266,outputs/p2_gt_slot_audit.json configs.RESOLUTION,COMPUTED_FROM_CODE,component at CAUTION within final-CAUTION window hours; side check
+RESOLUTION,05-09,CAUTION_ties,0,266,outputs/p2_gt_slot_audit.json configs.RESOLUTION,COMPUTED_FROM_CODE,binding vs frozen 518/13 (P) or 253/13 (R): MATCH
+RESOLUTION,05:00,rows,1187,,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_DATA,
+RESOLUTION,05:00,g_t_SAFE,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_CODE (canonical g_t),
+RESOLUTION,05:00,g_t_UNSAFE,1187,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_CODE (canonical g_t),
+RESOLUTION,05:00,stored_sunrise_le_slot,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_FILE (solar six-decimal float),
+RESOLUTION,05:00,stored_sunrise_gt_slot,1187,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_FILE (solar six-decimal float),
+RESOLUTION,05:00,stored_sunrise_eq_slot,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_FILE (solar six-decimal float),string '5.000000' matches: 0
+RESOLUTION,05:00,rule_check_SAFE_iff_sunrise_le_slot_lt_sunset,True,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_CODE,"sunrise min 5.997043, max 6.552977; slot < sunset on all rows: True"
+RESOLUTION,05:00,final_S_SAFE,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,05:00,final_S_CAUTION,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,05:00,final_S_UNSAFE,1187,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,05:00,S_without_g_t_SAFE,1057,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,05:00,S_without_g_t_CAUTION,95,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,05:00,S_without_g_t_UNSAFE,35,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,05:00,g_t_raises_SAFE_to_UNSAFE,1057,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_CODE,eligible-by-weather hour made UNSAFE by night policy
+RESOLUTION,05:00,g_t_raises_CAUTION_to_UNSAFE,95,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.5,COMPUTED_FROM_CODE,would-be CAUTION hour masked by night policy
+RESOLUTION,06:00,rows,1187,,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_DATA,
+RESOLUTION,06:00,g_t_SAFE,33,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_CODE (canonical g_t),
+RESOLUTION,06:00,g_t_UNSAFE,1154,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_CODE (canonical g_t),
+RESOLUTION,06:00,stored_sunrise_le_slot,33,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_FILE (solar six-decimal float),
+RESOLUTION,06:00,stored_sunrise_gt_slot,1154,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_FILE (solar six-decimal float),
+RESOLUTION,06:00,stored_sunrise_eq_slot,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_FILE (solar six-decimal float),string '6.000000' matches: 0
+RESOLUTION,06:00,rule_check_SAFE_iff_sunrise_le_slot_lt_sunset,True,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_CODE,"sunrise min 5.997043, max 6.552977; slot < sunset on all rows: True"
+RESOLUTION,06:00,final_S_SAFE,33,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,06:00,final_S_CAUTION,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,06:00,final_S_UNSAFE,1154,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,06:00,S_without_g_t_SAFE,1064,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,06:00,S_without_g_t_CAUTION,89,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,06:00,S_without_g_t_UNSAFE,34,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,06:00,g_t_raises_SAFE_to_UNSAFE,1031,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_CODE,eligible-by-weather hour made UNSAFE by night policy
+RESOLUTION,06:00,g_t_raises_CAUTION_to_UNSAFE,89,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_CODE,would-be CAUTION hour masked by night policy
+RESOLUTION,06:00,g_t_SAFE_dates_count,33,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_CODE,dates: 2022-05-20;2022-05-21;2022-05-22;2022-05-23;2022-05-24;2022-05-25;2022-05-26;2022-05-27;2022-05-28;2022-05-29;2022-05-30;2023-05-20;2023-05-21;2023-05-22;2023-05-23;2023-05-24;2023-05-25;2023-05-26;2023-05-27;2023-05-28;2023-05-29;2023-05-30;2024-05-19;2024-05-20;2024-05-21;2024-05-22;2024-05-23;2024-05-24;2024-05-25;2024-05-26;2024-05-27;2024-05-28;2024-05-29
+RESOLUTION,06:00,closest_stored_sunrise_to_06,6.000260,,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.6,COMPUTED_FROM_FILE,dates at that value: 2022-05-19;2023-05-19;2024-05-18 (UNSAFE at 06:00)
+RESOLUTION,07:00,rows,1187,,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_DATA,
+RESOLUTION,07:00,g_t_SAFE,1187,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_CODE (canonical g_t),
+RESOLUTION,07:00,g_t_UNSAFE,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_CODE (canonical g_t),
+RESOLUTION,07:00,stored_sunrise_le_slot,1187,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_FILE (solar six-decimal float),
+RESOLUTION,07:00,stored_sunrise_gt_slot,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_FILE (solar six-decimal float),
+RESOLUTION,07:00,stored_sunrise_eq_slot,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_FILE (solar six-decimal float),string '7.000000' matches: 0
+RESOLUTION,07:00,rule_check_SAFE_iff_sunrise_le_slot_lt_sunset,True,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_CODE,"sunrise min 5.997043, max 6.552977; slot < sunset on all rows: True"
+RESOLUTION,07:00,final_S_SAFE,1065,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,07:00,final_S_CAUTION,89,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,07:00,final_S_UNSAFE,33,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,07:00,S_without_g_t_SAFE,1065,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,07:00,S_without_g_t_CAUTION,89,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,07:00,S_without_g_t_UNSAFE,33,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,07:00,g_t_raises_SAFE_to_UNSAFE,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_CODE,eligible-by-weather hour made UNSAFE by night policy
+RESOLUTION,07:00,g_t_raises_CAUTION_to_UNSAFE,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.7,COMPUTED_FROM_CODE,would-be CAUTION hour masked by night policy
+RESOLUTION,08:00,rows,1187,,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_DATA,
+RESOLUTION,08:00,g_t_SAFE,1187,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_CODE (canonical g_t),
+RESOLUTION,08:00,g_t_UNSAFE,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_CODE (canonical g_t),
+RESOLUTION,08:00,stored_sunrise_le_slot,1187,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_FILE (solar six-decimal float),
+RESOLUTION,08:00,stored_sunrise_gt_slot,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_FILE (solar six-decimal float),
+RESOLUTION,08:00,stored_sunrise_eq_slot,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_FILE (solar six-decimal float),string '8.000000' matches: 0
+RESOLUTION,08:00,rule_check_SAFE_iff_sunrise_le_slot_lt_sunset,True,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_CODE,"sunrise min 5.997043, max 6.552977; slot < sunset on all rows: True"
+RESOLUTION,08:00,final_S_SAFE,1073,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,08:00,final_S_CAUTION,83,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,08:00,final_S_UNSAFE,31,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,08:00,S_without_g_t_SAFE,1073,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,08:00,S_without_g_t_CAUTION,83,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,08:00,S_without_g_t_UNSAFE,31,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,08:00,g_t_raises_SAFE_to_UNSAFE,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_CODE,eligible-by-weather hour made UNSAFE by night policy
+RESOLUTION,08:00,g_t_raises_CAUTION_to_UNSAFE,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.8,COMPUTED_FROM_CODE,would-be CAUTION hour masked by night policy
+RESOLUTION,09:00,rows,1187,,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_DATA,
+RESOLUTION,09:00,g_t_SAFE,1187,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_CODE (canonical g_t),
+RESOLUTION,09:00,g_t_UNSAFE,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_CODE (canonical g_t),
+RESOLUTION,09:00,stored_sunrise_le_slot,1187,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_FILE (solar six-decimal float),
+RESOLUTION,09:00,stored_sunrise_gt_slot,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_FILE (solar six-decimal float),
+RESOLUTION,09:00,stored_sunrise_eq_slot,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_FILE (solar six-decimal float),string '9.000000' matches: 0
+RESOLUTION,09:00,rule_check_SAFE_iff_sunrise_le_slot_lt_sunset,True,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_CODE,"sunrise min 5.997043, max 6.552977; slot < sunset on all rows: True"
+RESOLUTION,09:00,final_S_SAFE,1060,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,09:00,final_S_CAUTION,94,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,09:00,final_S_UNSAFE,33,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_CODE (canonical components),"aggregated S, small vessel"
+RESOLUTION,09:00,S_without_g_t_SAFE,1060,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,09:00,S_without_g_t_CAUTION,94,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,09:00,S_without_g_t_UNSAFE,33,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_CODE (max of components() outputs excluding g_t),attribution only; not a canonical state
+RESOLUTION,09:00,g_t_raises_SAFE_to_UNSAFE,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_CODE,eligible-by-weather hour made UNSAFE by night policy
+RESOLUTION,09:00,g_t_raises_CAUTION_to_UNSAFE,0,1187,outputs/p2_gt_slot_audit.json configs.RESOLUTION.slots.9,COMPUTED_FROM_CODE,would-be CAUTION hour masked by night policy

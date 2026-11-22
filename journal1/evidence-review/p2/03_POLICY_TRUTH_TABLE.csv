@@ -1,0 +1,19 @@
+condition,state,G(S),A_AI(S),code_locator,identity_or_property,assumption
+C2 (proposed) / GOVERNANCE_MAP,SAFE,1,"{Go, Delay, DepartureTime, Duration}",condition_comparison.py:104; rule_set_provider.py:36-39,A_AI(SAFE) = R,researcher-defined state semantics (C.2 Definition C.1)
+C2 (proposed) / GOVERNANCE_MAP,CAUTION,1,"{Go, Delay}","condition_comparison.py:82,104; rule_set_provider.py:40-43",A_AI(CAUTION) strict subset of A_AI(SAFE),"{Go, Delay} RESEARCHER_DEFINED (lock s.G)"
+C2 (proposed) / GOVERNANCE_MAP,UNSAFE,0,{},"condition_comparison.py:83,104; rule_set_provider.py:44-47",A_AI(UNSAFE) = empty; RS(UNSAFE) = [],gate-off implemented reasoning_episode.py:196
+C1 (binary),SAFE,1 (implied),"{Go, Delay, DepartureTime, Duration}",condition_comparison.py:95,,
+C1 (binary),CAUTION,1 (implied),"{Go, Delay, DepartureTime, Duration}",condition_comparison.py:95,,
+C1 (binary),UNSAFE,0 (implied),{},condition_comparison.py:95,,
+C3 (Flehmig-style port),SAFE,1 (implied),"{Go, Delay, DepartureTime, Duration}",condition_comparison.py:101,C3 dict values identical to C1 in all three states,"C3 ports topology only, not Flehmig's degradation variable (docstring 22-28)"
+C3 (Flehmig-style port),CAUTION,1 (implied),"{Go, Delay, DepartureTime, Duration}",condition_comparison.py:101,,
+C3 (Flehmig-style port),UNSAFE,0 (implied),{},condition_comparison.py:101,,
+C0 (ungated),SAFE,1 (implied),"{Go, Delay, DepartureTime, Duration}",condition_comparison.py:92,,
+C0 (ungated),CAUTION,1 (implied),"{Go, Delay, DepartureTime, Duration}",condition_comparison.py:92,,
+C0 (ungated),UNSAFE,1 (implied),"{Go, Delay, DepartureTime, Duration}",condition_comparison.py:92,,
+IDENTITY,C1 vs C3,-,equal in every state,"condition_comparison.py:95,101","divergence(C1,C3) = 0 on any state trace",structural: entailed by definitions; 0.00% is harness consistency (lock s.N)
+IDENTITY,C2 vs C1,-,"differ only at CAUTION (FULL vs {Go, Delay})","condition_comparison.py:95,104",Delta_L2 = P(S = CAUTION) over the evaluated population,"holds for these masks only; invariant to the content of any strict subset at CAUTION; P2 value 531/9,135 = 5.8128% (P), 266/5,935 = 4.4819% (R)"
+IDENTITY,C0 vs C1,-,differ only at UNSAFE,"condition_comparison.py:92,95","divergence(C0,C1) = P(S = UNSAFE)","P2 window UNSAFE 3,917/9,135 (P), 2,438/5,935 (R)"
+IDENTITY,C0 vs C2,-,differ at CAUTION and UNSAFE,"condition_comparison.py:92,104","divergence(C0,C2) = P(CAUTION) + P(UNSAFE)","P2: 4,448/9,135 (P), 2,704/5,935 (R)"
+PROPERTY,nesting,-,A_AI(UNSAFE) strict subset A_AI(CAUTION) strict subset A_AI(SAFE),rule_set_provider.py:35-48,Theorem C.2 / Corollary C.2,true by definition of the sets (lock s.N: design property)
+PROPERTY,admissible vs generated (prototype),-,SAFE generates nothing; CAUTION generates only Delay; UNSAFE nothing,canonical_rules.py:61-213,"generated subset of admissible, strictly","generation depends on the rule base, not on A_AI (CLM-11)"
