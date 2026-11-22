@@ -1,0 +1,443 @@
+{
+ "package": "J1_P5_EVIDENCE_v0.1",
+ "authority": "D-029 (N-051); J1_P5_TASK_v0.2 + Q1-Q13 + L1-L6; Option B",
+ "approvals_granted": false,
+ "claims": [
+  {
+   "claim_id": "CLM-01",
+   "p4_verdict": "QUALIFY",
+   "required_assumptions": [
+    "A5-001",
+    "A5-003",
+    "A5-005",
+    "A5-009",
+    "A5-019",
+    "A5-022",
+    "A5-030",
+    "A5-032",
+    "A5-033",
+    "A5-047",
+    "A5-053"
+   ],
+   "weakest_link": "A5-032/A5-003 (hindsight data; transferred thresholds)",
+   "permitted": "occupancy of eligible window hours under stated thresholds",
+   "prohibited": "safety, risk, effectiveness, Sabah-wide rate",
+   "scientific_approval": false
+  },
+  {
+   "claim_id": "CLM-02",
+   "p4_verdict": "QUALIFY",
+   "required_assumptions": [
+    "A5-003",
+    "A5-005",
+    "A5-011",
+    "A5-014",
+    "A5-015",
+    "A5-055"
+   ],
+   "weakest_link": "A5-005 (1.25 m placement)",
+   "permitted": "deterministic configuration range",
+   "prohibited": "confidence interval; universal slope",
+   "scientific_approval": false
+  },
+  {
+   "claim_id": "CLM-03",
+   "p4_verdict": "QUALIFY",
+   "required_assumptions": [
+    "A5-034",
+    "A5-036",
+    "A5-037"
+   ],
+   "weakest_link": "A5-037 (confounded contrast)",
+   "permitted": "descriptive configuration sensitivity",
+   "prohibited": "causal resolution effect",
+   "scientific_approval": false
+  },
+  {
+   "claim_id": "CLM-04",
+   "p4_verdict": "QUALIFY",
+   "required_assumptions": [
+    "A5-002",
+    "A5-007",
+    "A5-008"
+   ],
+   "weakest_link": "A5-007 (2.8 m ungrounded)",
+   "permitted": "vessel-class scope limit",
+   "prohibited": "medium-vessel rate as sourced",
+   "scientific_approval": false
+  },
+  {
+   "claim_id": "CLM-05",
+   "p4_verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "required_assumptions": [
+    "A5-027",
+    "A5-028",
+    "A5-029",
+    "A5-031"
+   ],
+   "weakest_link": "A5-029 (policy)",
+   "permitted": "conditional on night policy",
+   "prohibited": "night is unsafe",
+   "scientific_approval": false
+  },
+  {
+   "claim_id": "CLM-06",
+   "p4_verdict": "QUALIFY",
+   "required_assumptions": [
+    "A5-021",
+    "A5-061",
+    "A5-062"
+   ],
+   "weakest_link": "A5-062 (site-specific)",
+   "permitted": "site binding profile",
+   "prohibited": "components unnecessary elsewhere",
+   "scientific_approval": false
+  },
+  {
+   "claim_id": "CLM-07",
+   "p4_verdict": "QUALIFY",
+   "required_assumptions": [
+    "A5-023",
+    "A5-024",
+    "A5-025",
+    "A5-058",
+    "A5-059"
+   ],
+   "weakest_link": "A5-058 (no end-to-end)",
+   "permitted": "formal properties; isolated Layer 3 tests",
+   "prohibited": "implemented operational safety",
+   "scientific_approval": false
+  },
+  {
+   "claim_id": "CLM-08",
+   "p4_verdict": "WITHHOLD",
+   "required_assumptions": [
+    "A5-002",
+    "A5-003",
+    "A5-005",
+    "A5-014",
+    "A5-020"
+   ],
+   "weakest_link": "N-017",
+   "permitted": "withheld",
+   "prohibited": "source/designer counts",
+   "scientific_approval": false
+  },
+  {
+   "claim_id": "CLM-09",
+   "p4_verdict": "IDENTITY_ONLY",
+   "required_assumptions": [
+    "A5-038",
+    "A5-039",
+    "A5-040",
+    "A5-041",
+    "A5-047"
+   ],
+   "weakest_link": "A5-039/A5-040 (CONFLICTING rationale)",
+   "permitted": "formal mask invariance only",
+   "prohibited": "{Go, Delay} validated or safer",
+   "scientific_approval": false
+  },
+  {
+   "claim_id": "CLM-10",
+   "p4_verdict": "WITHHOLD",
+   "required_assumptions": [
+    "A5-057"
+   ],
+   "weakest_link": "D-009",
+   "permitted": "withheld",
+   "prohibited": "real advice exclusion",
+   "scientific_approval": false
+  },
+  {
+   "claim_id": "CLM-11",
+   "p4_verdict": "QUALIFY",
+   "required_assumptions": [
+    "A5-043",
+    "A5-059"
+   ],
+   "weakest_link": "A5-059 (synthetic)",
+   "permitted": "prototype limitation",
+   "prohibited": "real episodes",
+   "scientific_approval": false
+  },
+  {
+   "claim_id": "CLM-12",
+   "p4_verdict": "NOT_SUPPORTED",
+   "required_assumptions": [
+    "A5-010",
+    "A5-019",
+    "A5-060"
+   ],
+   "weakest_link": "no data",
+   "permitted": "not supported",
+   "prohibited": "any outcome claim",
+   "scientific_approval": false
+  },
+  {
+   "claim_id": "CLM-13",
+   "p4_verdict": "NOT_SUPPORTED",
+   "required_assumptions": [
+    "A5-063"
+   ],
+   "weakest_link": "excluded",
+   "permitted": "not supported",
+   "prohibited": "hysteresis mitigation",
+   "scientific_approval": false
+  }
+ ],
+ "assumptions": {
+  "A5-001": {
+   "status": "RESEARCHER_DEFINED",
+   "priority": "MEDIUM"
+  },
+  "A5-002": {
+   "status": "DOCUMENTED_SOURCE",
+   "priority": "HIGH"
+  },
+  "A5-003": {
+   "status": "TRANSFER_EXTRAPOLATED",
+   "priority": "CRITICAL"
+  },
+  "A5-004": {
+   "status": "TRANSFER_EXTRAPOLATED",
+   "priority": "MEDIUM"
+  },
+  "A5-005": {
+   "status": "TRANSFER_EXTRAPOLATED",
+   "priority": "CRITICAL"
+  },
+  "A5-006": {
+   "status": "UNVERIFIED",
+   "priority": "LOW"
+  },
+  "A5-007": {
+   "status": "RESEARCHER_DEFINED",
+   "priority": "MEDIUM"
+  },
+  "A5-008": {
+   "status": "DOCUMENTED_SOURCE",
+   "priority": "LOW"
+  },
+  "A5-009": {
+   "status": "TRANSFER_EXTRAPOLATED",
+   "priority": "HIGH"
+  },
+  "A5-010": {
+   "status": "UNVERIFIED",
+   "priority": "CRITICAL"
+  },
+  "A5-011": {
+   "status": "DOCUMENTED_SOURCE",
+   "priority": "LOW"
+  },
+  "A5-012": {
+   "status": "DOCUMENTED_SOURCE",
+   "priority": "LOW"
+  },
+  "A5-013": {
+   "status": "RESEARCHER_DEFINED",
+   "priority": "LOW"
+  },
+  "A5-014": {
+   "status": "DOCUMENTED_SOURCE",
+   "priority": "MEDIUM"
+  },
+  "A5-015": {
+   "status": "CONFLICTING",
+   "priority": "LOW"
+  },
+  "A5-016": {
+   "status": "RESEARCHER_DEFINED",
+   "priority": "LOW"
+  },
+  "A5-017": {
+   "status": "RESEARCHER_DEFINED",
+   "priority": "LOW"
+  },
+  "A5-018": {
+   "status": "RESEARCHER_DEFINED",
+   "priority": "LOW"
+  },
+  "A5-019": {
+   "status": "UNVERIFIED",
+   "priority": "CRITICAL"
+  },
+  "A5-020": {
+   "status": "DOCUMENTED_SOURCE",
+   "priority": "LOW"
+  },
+  "A5-021": {
+   "status": "RESEARCHER_DEFINED",
+   "priority": "HIGH"
+  },
+  "A5-022": {
+   "status": "DIRECTLY_VERIFIED_WITHIN_RECORD",
+   "priority": "MEDIUM"
+  },
+  "A5-023": {
+   "status": "NOT_IMPLEMENTED",
+   "priority": "HIGH"
+  },
+  "A5-024": {
+   "status": "NOT_IMPLEMENTED",
+   "priority": "HIGH"
+  },
+  "A5-025": {
+   "status": "NOT_IMPLEMENTED",
+   "priority": "MEDIUM"
+  },
+  "A5-026": {
+   "status": "UNVERIFIED",
+   "priority": "MEDIUM"
+  },
+  "A5-027": {
+   "status": "DIRECTLY_VERIFIED_WITHIN_RECORD",
+   "priority": "LOW"
+  },
+  "A5-028": {
+   "status": "RESEARCHER_DEFINED",
+   "priority": "LOW"
+  },
+  "A5-029": {
+   "status": "RESEARCHER_DEFINED",
+   "priority": "HIGH"
+  },
+  "A5-030": {
+   "status": "RESEARCHER_DEFINED",
+   "priority": "MEDIUM"
+  },
+  "A5-031": {
+   "status": "NOT_APPLICABLE",
+   "priority": "LOW"
+  },
+  "A5-032": {
+   "status": "UNVERIFIED",
+   "priority": "CRITICAL"
+  },
+  "A5-033": {
+   "status": "UNVERIFIED",
+   "priority": "HIGH"
+  },
+  "A5-034": {
+   "status": "DIRECTLY_VERIFIED_WITHIN_RECORD",
+   "priority": "MEDIUM"
+  },
+  "A5-035": {
+   "status": "DIRECTLY_VERIFIED_WITHIN_RECORD",
+   "priority": "LOW"
+  },
+  "A5-036": {
+   "status": "DIRECTLY_VERIFIED_WITHIN_RECORD",
+   "priority": "LOW"
+  },
+  "A5-037": {
+   "status": "CONFLICTING",
+   "priority": "HIGH"
+  },
+  "A5-038": {
+   "status": "RESEARCHER_DEFINED",
+   "priority": "HIGH"
+  },
+  "A5-039": {
+   "status": "CONFLICTING",
+   "priority": "HIGH"
+  },
+  "A5-040": {
+   "status": "CONFLICTING",
+   "priority": "HIGH"
+  },
+  "A5-041": {
+   "status": "DOCUMENTED_SOURCE",
+   "priority": "HIGH"
+  },
+  "A5-042": {
+   "status": "RESEARCHER_DEFINED",
+   "priority": "HIGH"
+  },
+  "A5-043": {
+   "status": "NOT_IMPLEMENTED",
+   "priority": "MEDIUM"
+  },
+  "A5-044": {
+   "status": "UNVERIFIED",
+   "priority": "MEDIUM"
+  },
+  "A5-045": {
+   "status": "DOCUMENTED_SOURCE",
+   "priority": "LOW"
+  },
+  "A5-046": {
+   "status": "DOCUMENTED_SOURCE",
+   "priority": "MEDIUM"
+  },
+  "A5-047": {
+   "status": "CONFLICTING",
+   "priority": "CRITICAL"
+  },
+  "A5-048": {
+   "status": "DOCUMENTED_SOURCE",
+   "priority": "LOW"
+  },
+  "A5-049": {
+   "status": "DOCUMENTED_SOURCE",
+   "priority": "LOW"
+  },
+  "A5-050": {
+   "status": "CONFLICTING",
+   "priority": "LOW"
+  },
+  "A5-051": {
+   "status": "TRANSFER_EXTRAPOLATED",
+   "priority": "MEDIUM"
+  },
+  "A5-052": {
+   "status": "UNVERIFIED",
+   "priority": "MEDIUM"
+  },
+  "A5-053": {
+   "status": "CONFLICTING",
+   "priority": "HIGH"
+  },
+  "A5-054": {
+   "status": "UNVERIFIED",
+   "priority": "LOW"
+  },
+  "A5-055": {
+   "status": "CONFLICTING",
+   "priority": "MEDIUM"
+  },
+  "A5-056": {
+   "status": "CONFLICTING",
+   "priority": "MEDIUM"
+  },
+  "A5-057": {
+   "status": "UNVERIFIED",
+   "priority": "MEDIUM"
+  },
+  "A5-058": {
+   "status": "NOT_IMPLEMENTED",
+   "priority": "CRITICAL"
+  },
+  "A5-059": {
+   "status": "CONFLICTING",
+   "priority": "HIGH"
+  },
+  "A5-060": {
+   "status": "UNVERIFIED",
+   "priority": "CRITICAL"
+  },
+  "A5-061": {
+   "status": "DIRECTLY_VERIFIED_WITHIN_RECORD",
+   "priority": "MEDIUM"
+  },
+  "A5-062": {
+   "status": "CONFLICTING",
+   "priority": "MEDIUM"
+  },
+  "A5-063": {
+   "status": "NOT_APPLICABLE",
+   "priority": "LOW"
+  }
+ }
+}

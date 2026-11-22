@@ -1,0 +1,15 @@
+element,mask_or_rule,meaning,evidence_or_gap,evaluation_limit,expert_question
+C0,FULL everywhere,no governance,identity baseline,,
+C1,FULL / FULL / EMPTY,participation-only,identity baseline,,
+C2,"FULL / {Go, Delay} / EMPTY",proposed graduated scope,"RESEARCHER_DEFINED (SD-29); rationale partly CONFLICTING with examined Gao/Rahim passages (P5D-03, P5D-04)",Delta_L2 cannot test it (P3D-09),"EQ-01, EQ-02"
+C3,= C1,simplified Flehmig-style port,not a replication,,
+Go,available in SAFE and CAUTION,read as conditional possibility under CAUTION,RESEARCHER_DEFINED; qualifier not implemented in prototype,no user evidence,EQ-03
+Delay,available in SAFE and CAUTION,no forecast of improvement,NOT_IMPLEMENTED (forecast input),prototype generates Delay only,
+DepartureTime,SAFE only,precision guidance,"rationale cites Ryu & Han, Schrills (CITATION_PRESENT_ONLY)",unreachable in prototype,
+Duration,SAFE only,precision guidance,"examined Gao p. 31 and Rahim p. 6, 9 document trip shortening under adverse weather -> OPEN tension",unreachable in prototype,EQ-02
+Human authority,unconditional,AI restriction does not transfer authority,DOCUMENTED_SOURCE (design),,
+EQ-01,,"Under conditions classified CAUTION at Kota Kinabalu, which decisions do small-scale fishers still make (go, delay, timing, duration, location)?",expert-elicitation question (no expert consulted),,A5-039
+EQ-02,,"Is shortening a trip a protective adaptation that Duration advice should support at CAUTION, or should it be withheld?",expert-elicitation question (no expert consulted),,A5-040; A5-041
+EQ-03,,"How do fishers interpret a 'Go' advisory under CAUTION, and does a qualifier change behaviour?",expert-elicitation question (no expert consulted),,A5-042
+EQ-04,,Are 1.0 m / 1.25 m significant-wave thresholds appropriate for Sabah <10 GRT hulls?,expert-elicitation question (no expert consulted),,A5-003; A5-005
+EQ-05,,What medium-vessel UNSAFE boundary is defensible?,expert-elicitation question (no expert consulted),,A5-007

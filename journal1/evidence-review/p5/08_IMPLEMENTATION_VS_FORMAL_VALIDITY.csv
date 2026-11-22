@@ -1,0 +1,11 @@
+property,status,evidence_tier,links
+Ideal totality C.1,SPECIFIED; executed over complete-case valid rows,T-FORMAL + T-P2,A5-022
+Operational totality / fail-safe C.1b,SPECIFIED; NOT_IMPLEMENTED for w/r/o,T-FORMAL + T-P2,A5-023; DSC-P2-01
+Range / freshness,SPECIFIED; NOT_IMPLEMENTED; age_i unspecified,T-P2,A5-024; DSC-P2-02
+Startup refusal,SPECIFIED; NOT_IMPLEMENTED,T-P2,A5-025; DSC-P2-03
+Nesting C.2,true by definition,IDENTITY_BY_CONSTRUCTION,FND-27
+Safety Dominance C.3,caller-supplied S only; not connected,T-FORMAL + T-P2 + SYNTHETIC,A5-058; P3D-10; DSC-P2-04
+Layer 3 tests,139/139 engine/rule; no coverage,T-P2,A5-059
+Batch 5,292 synthetic episodes; Delay only,SYNTHETIC_OR_SIMULATED,FND-34; A5-043
+Reasons annotations,SPECIFIED; NOT_IMPLEMENTED,T-DOC,appendix-c C.2.0.8
+Go caution qualifier,designed; not in prototype output,T-DOC,A5-042

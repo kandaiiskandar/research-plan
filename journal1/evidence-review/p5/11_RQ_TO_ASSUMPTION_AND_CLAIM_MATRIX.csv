@@ -1,0 +1,14 @@
+claim_id,rq,p4_claim_verdict_verbatim,linked_findings,required_assumptions,weakest_link,permitted_statement_scope,prohibited_extrapolation,leading_discrepancy,scientific_approval
+CLM-01,RQ2,QUALIFY,FND-01;FND-02;FND-03;FND-04;FND-05;FND-17;FND-35;FND-36;FND-37,A5-001;A5-003;A5-005;A5-009;A5-019;A5-022;A5-030;A5-032;A5-033;A5-047;A5-053,A5-032/A5-003 (hindsight data; transferred thresholds),occupancy of eligible window hours under stated thresholds,"safety, risk, effectiveness, Sabah-wide rate",P3D-09,FALSE
+CLM-02,RQ2,QUALIFY,FND-06;FND-07;FND-08;FND-09;FND-10;FND-11,A5-003;A5-005;A5-011;A5-014;A5-015;A5-055,A5-005 (1.25 m placement),deterministic configuration range,confidence interval; universal slope,P3D-07,FALSE
+CLM-03,RQ2,QUALIFY,FND-12,A5-034;A5-036;A5-037,A5-037 (confounded contrast),descriptive configuration sensitivity,causal resolution effect,DSC07-17,FALSE
+CLM-04,RQ2,QUALIFY,FND-13;FND-32,A5-002;A5-007;A5-008,A5-007 (2.8 m ungrounded),vessel-class scope limit,medium-vessel rate as sourced,N-018,FALSE
+CLM-05,RQ2,VERIFIED_WITHIN_SAVED_SCOPE,FND-14;FND-33,A5-027;A5-028;A5-029;A5-031,A5-029 (policy),conditional on night policy,night is unsafe,,FALSE
+CLM-06,RQ3,QUALIFY,FND-18;FND-19;FND-20;FND-21;FND-22;FND-23,A5-021;A5-061;A5-062,A5-062 (site-specific),site binding profile,components unnecessary elsewhere,P3D-01; P3D-02; P3D-13,FALSE
+CLM-07,RQ1,QUALIFY,FND-21;FND-24;FND-25;FND-26;FND-27;FND-28;FND-30,A5-023;A5-024;A5-025;A5-058;A5-059,A5-058 (no end-to-end),formal properties; isolated Layer 3 tests,implemented operational safety,P3D-10; DSC-P2-01..04,FALSE
+CLM-08,RQ1,WITHHOLD,FND-29;FND-31;FND-32,A5-002;A5-003;A5-005;A5-014;A5-020,N-017,withheld,source/designer counts,N-017,FALSE
+CLM-09,RQ1;RQ2,IDENTITY_ONLY,FND-04;FND-16,A5-038;A5-039;A5-040;A5-041;A5-047,A5-039/A5-040 (CONFLICTING rationale),formal mask invariance only,"{Go, Delay} validated or safer",P3D-09; F-053,FALSE
+CLM-10,separate,WITHHOLD,FND-15,A5-057,D-009,withheld,real advice exclusion,D-009,FALSE
+CLM-11,RQ1,QUALIFY,FND-34,A5-043;A5-059,A5-059 (synthetic),prototype limitation,real episodes,DSC-P2-07,FALSE
+CLM-12,none,NOT_SUPPORTED,,A5-010;A5-019;A5-060,no data,not supported,any outcome claim,,FALSE
+CLM-13,none,NOT_SUPPORTED,,A5-063,excluded,not supported,hysteresis mitigation,,FALSE

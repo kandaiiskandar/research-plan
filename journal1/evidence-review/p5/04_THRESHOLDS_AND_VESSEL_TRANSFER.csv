@@ -1,0 +1,13 @@
+parameter,value_and_operator,attributed_source,frozen_locator,original_read_status,sd_inventory_row (N-017 decides),transfer_limits,p5_status
+g_w CAUTION,w > 21.6 kn (strict),MET Malaysia Cat 1 onset 40 km/h,appendix-c 463,ORIGINAL_NOT_REVIEWED,SD-01,n/a,PROVISIONAL (documented)
+g_w UNSAFE,w > 27.0 kn (strict),MET Malaysia Cat 2 onset 50 km/h,appendix-c 465,ORIGINAL_NOT_REVIEWED,SD-02,n/a,PROVISIONAL (documented)
+g_r CAUTION,r > 10.0 mm/hr (strict),JPS/DID Infobanjir Light upper limit,"finding-met-lower-boundary-gap.md 53, 70",ORIGINAL_NOT_REVIEWED (quoted 'Light 1-10 mm'),SD-04,n/a,PROVISIONAL; intensity class as hazard onset
+g_r UNSAFE,r > 20.0 mm/hr (strict) or kappa = 1,MET Ribut Petir trigger,"finding-met-lower-boundary-gap.md 23, 37",ORIGINAL_NOT_REVIEWED (quoted with 'persisting beyond one hour'),SD-05; SD-06,n/a,PROVISIONAL; persistence condition not applied (P5D-06)
+g_o small CAUTION,o >= 1.0 m (inclusive),Jeong & Im Table 12 (LOA < 10 m: restrictions or cautions at Hs >= 1 m),appendix-c 607,ORIGINAL_EXCERPT_REVIEWED (Jeong p. 15),SD-08,LOA criterion applied to <10 GRT; Korean hulls,PROVISIONAL (transfer)
+g_o small UNSAFE,o > 1.25 m (strict),"Yaakob Boat A, WMO SS3 band ceiling","appendix-c 568, 609",ORIGINAL_EXCERPT_REVIEWED (Yaakob pp. 7-8),SD-09,"one 6.54 m Johor hull, no GRT; tested 0.875 pass / 1.875 fail",PROVISIONAL (designer placement; P5D-01)
+g_o medium CAUTION,o >= 1.4 m,Hs_KIMO 10-15 m LOA (1.13-1.48 m),appendix-c 611,"ORIGINAL_EXCERPT_REVIEWED (Jeong Eq. 6, Table 11)",SD-10,Korean geometry,PROVISIONAL
+g_o medium UNSAFE,o > 2.8 m,interpolation (no source),appendix-c 611,NOT_LOCATED,SD-11,n/a,UNGROUNDED (N-018)
+g_o big CAUTION,o >= 1.5 m,Hs_KIMO 14-16 m (1.43-1.58 m),appendix-c 607,ORIGINAL_EXCERPT_REVIEWED (14 m -> 1.43 m seen; 16 m by formula),SD-12,Korean geometry,PROVISIONAL
+g_o big UNSAFE,o > 3.5 m,MET Cat 1 maximum wave height,appendix-c 607,ORIGINAL_NOT_REVIEWED,SD-13,n/a,PROVISIONAL
+v classes,"small < 10, medium 10-25, big > 25 GRT",Yunus (2007) via Yaakob Table 1,appendix-c 21-27,ORIGINAL_EXCERPT_REVIEWED (Yaakob p. 2); Yunus NOT_LOCATED,SD-14,nominal LOA 5.5-10 / 7.5-15 / 11-25 m overlapping; tested hulls lack GRT,PROVISIONAL
+g_t,SAFE iff sunrise <= t < sunset (hour start),COLREGs Rule 20(b) boundary (lights),appendix-c C.2; CLAUDE.md,ORIGINAL_NOT_REVIEWED,SD-16; SD-17; SD-19,"policy, not physical",RESEARCHER_DEFINED policy

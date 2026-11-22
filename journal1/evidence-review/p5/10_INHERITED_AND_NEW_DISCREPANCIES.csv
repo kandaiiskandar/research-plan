@@ -1,0 +1,47 @@
+origin,id,severity,status_verbatim,summary,handling_or_links
+INHERITED_P4_09,P3D-01,Medium,OPEN,EXP-07 / FND-19 rest on one agent computation with canonical code; no P1/P2/DSC-07 verification; 98.71% numerator unsaved,INHERITED_P3
+INHERITED_P4_09,P3D-02,Low,OPEN,two different populations; all-hours figures P0-only,INHERITED_P3
+INHERITED_P4_09,P3D-03,Low,CORRECTED_IN_P3_RECORDS,rows are not executions,INHERITED_P3
+INHERITED_P4_09,P3D-04,Low,CORRECTED_IN_P3_RECORDS,overstates original-code comparison,INHERITED_P3
+INHERITED_P4_09,P3D-05,Low,CORRECTED_IN_P3_RECORDS,superseded,INHERITED_P3
+INHERITED_P4_09,P3D-06,Low,CORRECTED_IN_P3_RECORDS,"a saved documentary trace exists; it is a consistency record, not a computation",INHERITED_P3
+INHERITED_P4_09,P3D-07,Info,OPEN,slope (i) source located; slope (ii) P0-only,INHERITED_P3
+INHERITED_P4_09,P3D-08,Medium,OPEN (carries DSC07-02),window state numerators have no fully independent recount; only denominators are independent (P1),INHERITED_P3
+INHERITED_P4_09,P3D-09,Medium,OPEN (evaluation design),the comparison cannot discriminate the chosen CAUTION vocabulary; C3 zero divergence is a structural identity,INHERITED_P3
+INHERITED_P4_09,P3D-10,Medium,OPEN (carries DSC-P2-01..04),no empirical demonstration of the safety contract end to end; operational fail-safe not implemented,INHERITED_P3
+INHERITED_P4_09,P3D-11,Low,OPEN,documentary only,INHERITED_P3
+INHERITED_P4_09,P3D-12,Info,NOTED,internal correction inside an excluded experiment,INHERITED_P3
+INHERITED_P4_09,P3D-13,Low,OPEN,rounding to 1 dp,INHERITED_P3
+INHERITED_P4_09,P3D-14,Info,CORRECTED_BY_R1,superseded by R1,INHERITED_P3
+INHERITED_P4_09,P3D-15,Info,OPEN,no evidence,INHERITED_P3
+INHERITED_P4_09,P3D-16,Info,NOTED,no data,INHERITED_P3
+INHERITED_P4_09,P3D-17,Low,OPEN,holds only for caller-supplied S in Layer 3,INHERITED_P3
+INHERITED_P4_09,DSC07-01,Medium,OPEN,'Parity is exact' and 'parity exact over all tested fixtures' overstate what was executed against original code. Only 35 of 62 fixtures carry an original-code result; 27 are checke,INHERITED_DSC07
+INHERITED_P4_09,DSC07-02,Medium,OPEN,"Path B imports no original module, but it loads Step 3's 08_reconstruction_reference.py through importlib. The 'two independent paths' are therefore the original code and the audit",INHERITED_DSC07
+INHERITED_P4_09,DSC07-17,Medium,OPEN,"The common-period numerator 383 exists only in Path B output. Path A printed 6.45% at 2 dp; 383 is the unique integer over 5,935 that rounds to 6.45%, so the paths are consistent, ",INHERITED_DSC07
+INHERITED_P4_09,DSC-P2-01,High,OPEN per D-022 (P2 11 has no status column),"The missing-input fail-safe for wind, rain rate and wave height is formally specified but not implemented. The replay removes null rows before classification, and the vectorised co",INHERITED_P2
+INHERITED_P4_09,DSC-P2-02,Medium,OPEN per D-022 (P2 11 has no status column),"Physical-range validation and freshness resolution are specified, but not implemented anywhere; age_i is deliberately unspecified.",INHERITED_P2
+INHERITED_P4_09,DSC-P2-03,Medium,OPEN per D-022 (P2 11 has no status column),The startup refusal for an unconfigured vessel is not implemented. The failure code is documented but never raised.,INHERITED_P2
+INHERITED_P4_09,DSC-P2-04,Medium,OPEN per D-022 (P2 11 has no status column),"The Layer 3 interface accepts EXCLUDED for w, r, o and t and treats it as inactive. It does not enforce D = {m} or D1, and it cannot distinguish a declared exclusion from a faulted",INHERITED_P2
+INHERITED_P4_09,F-053,Low,Open: carry forward (D-026),CLM rows not standalone proof; CLM-09 literature rationale not assessed,INHERITED_LEDGER
+INHERITED_P4_09,P4D-01,Info,OPEN,"P3 03 EXP-08 row lists no p3_check_ids, although P3 A05-*-g_w-* (tagged EXP-06) verify its window figures",NEW_P4
+INHERITED_P4_09,P4D-02,Low,OPEN,"Lock line 113 calls the wind result a 'Structural zero', but the W_C null is data-specific (g_w enters window CAUTION once in PRIMARY); the term collides with g_m's structural excl",NEW_P4
+INHERITED_P4_09,P4D-03,Info,OPEN,"'201 days' and '85-123 independent events' occur in P0/P3 documents only; a search of the saved Step 2-4, P1, P2, DSC-07 and P3 artefacts finds them only in P3 09/10/12 (restatemen",NEW_P4
+INHERITED_P4_09,P4D-04,Low,OPEN,"P0 FND-23 registers PRIMARY activation/binding only; RESOLUTION values (g_o 436/253/183, g_r 14/13/1) are saved in Step 4 05 but not registered",NEW_P4
+LINKED_LEDGER,F-053,Low,Open: carry forward (D-026),CLM rows not standalone proof; CLM-09 literature rationale unassessed,separate; not counted in 29
+LINKED_LEDGER,F-058,Low,Open: carry forward (D-028),07 matrix index only; FND-32 corpus-limited; negative register not all empirical,separate; not counted in 29
+LINKED_P0_V0.2,DSC-03,Low,Open (ledger F-002),"Wording ""structural zero"" for wind",separate; not counted in 29
+LINKED_P0_V0.2,DSC-04,Medium,"**Addressed in v0.2: itemised in 08_Source_vs_Designer_Inventory.csv (34 elements, no predetermined count); CLM-08 withheld pending review**",Counts of sourced and researcher-defined elements (RQ1 second clause),separate; not counted in 29
+LINKED_P0_V0.2,DSC-05,Medium,Open (carried),Medium-vessel 2.8 m UNSAFE boundary,separate; not counted in 29
+LINKED_P0_V0.2,DSC-09,Medium,Open,A18.3 reference design not in the repository,separate; not counted in 29
+LINKED_P0_V0.2,DSC-11,Low,Open,`g_w` activation count stated without configuration,separate; not counted in 29
+LINKED_P0_V0.2,DSC-12,Medium,Open (new in v0.2),Replay drop rule versus the fail-safe contract,separate; not counted in 29
+NEW_P5,P5D-01,Medium,OPEN,"appendix-c 58 ('operational limit Hs ~ 1.25 m') and 609 ('1.25 m is the highest value the evidence supports as safe') vs Yaakob Tables 4, 7, 8: Boat A was run at 0.875 m (pass) and 1.875 m (fail); 1.25 m is the WMO SS3 band ceiling, not a tested value. appendix-c 568/609 also state the true limit lies between 0.875 and 1.875 m",A5-005; SD-09
+NEW_P5,P5D-02,Low,OPEN,appendix-c 60 and 615 pair 38% with 'Hs <= 3 m'; Jeong p. 10 gives 38% (25/66) below 3 m and 58% (38/66) at 3 m or less,L-04
+NEW_P5,P5D-03,Medium,OPEN,"architecture-illustration 195-197, 203 attribute to Gao a favourable/marginal/adverse decision collapse; the examined Gao passages list seven decisions including 'when to terminate a trip' and report adverse weather may end excursions prematurely; the collapse structure was not found in the examined passages",A5-038; A5-039; L-14; L-15
+NEW_P5,P5D-04,Medium,OPEN,"architecture-illustration 203 and lock 81 state that Rahim's fishers do not attempt to optimise departure timing or trip duration; the examined Rahim passages document short near-shore operations and fewer trips but do not state this; tension with excluding Duration at CAUTION (OPEN, not decided)",A5-040; A5-041; L-16
+NEW_P5,P5D-05,Low,OPEN,Gao (2024) is an unpublished M.Sc. thesis (certification page); frozen documents cite it without noting its status,A5-050; L-13
+NEW_P5,P5D-06,Low,OPEN,The quoted Ribut Petir trigger is '> 20 mm/hr persisting beyond one hour'; g_r applies > 20.0 to a single hourly value with no persistence condition; SD-05 records the value as SOURCED_OFFICIAL without this operationalisation (record only; N-017),A5-015
+NEW_P5,P5D-07,Info,OPEN,"Yaakob p. 1 defines Zone A as < 5 nm for 0-19.9 GRT, while Table 1 gives < 10 nm for small boats (< 10 GRT); the task's 'KK Zone A' should not be read as Yaakob's Zone A",L-12
+NEW_P5,P5D-08,Info,OPEN,Yaakob Table 2 reports no GRT for the tested boats; Boat B (5.03 m) is below the Table 1 small-boat length range (5.5-10.0 m),A5-006; L-11
+NEW_P5,P5D-09,Info,OPEN,Jeong Table 12 text applies to LOA 'less than 10 m' as 'restrictions or cautions'; appendix-c 607 says '<= 10 m' and calls it a restriction,A5-003; L-01
