@@ -1,0 +1,79 @@
+file,change_id,description
+J1_RQ1_Evidence_Dossier_v0.1.md,HDR,version in title
+J1_RQ1_Evidence_Dossier_v0.1.md,HDR,v0.2 note; SD register added
+J1_RQ1_Evidence_Dossier_v0.1.md,C-02,FND-29 points to the itemised inventory
+J1_RQ1_Evidence_Dossier_v0.1.md,NEW,FND-38 added
+J1_RQ1_Evidence_Dossier_v0.1.md,C-06,limits carried; DSC-12 noted
+J1_RQ1_Evidence_Dossier_v0.1.md,C-02/C-10,contradictions updated
+J1_RQ1_Evidence_Dossier_v0.1.md,C-02,"candidate answer uses the inventory, no forced count"
+J1_RQ1_Evidence_Dossier_v0.1.md,C-02,CLM-08 withheld
+J1_RQ1_Evidence_Dossier_v0.1.md,C-02,gap row updated
+J1_RQ2_Evidence_Dossier_v0.1.md,HDR,version in title
+J1_RQ2_Evidence_Dossier_v0.1.md,HDR,v0.2 note
+J1_RQ2_Evidence_Dossier_v0.1.md,C-01,explicit tiers
+J1_RQ2_Evidence_Dossier_v0.1.md,C-01,explicit tiers
+J1_RQ2_Evidence_Dossier_v0.1.md,C-01,explicit tiers
+J1_RQ2_Evidence_Dossier_v0.1.md,C-04,decomposition requalified
+J1_RQ2_Evidence_Dossier_v0.1.md,C-06,limits carried
+J1_RQ2_Evidence_Dossier_v0.1.md,C-03,both sweeps preserved with definitions
+J1_RQ2_Evidence_Dossier_v0.1.md,C-03/C-04,candidate answer leads with the range; decomposition descriptive
+J1_RQ2_Evidence_Dossier_v0.1.md,C-03/C-04,claims line
+J1_RQ2_Evidence_Dossier_v0.1.md,C-07,decision reference
+J1_RQ2_Evidence_Dossier_v0.1.md,C-03,gap closed
+J1_RQ3_Evidence_Dossier_v0.1.md,HDR,version in title
+J1_RQ3_Evidence_Dossier_v0.1.md,HDR,v0.2 note
+J1_RQ3_Evidence_Dossier_v0.1.md,C-01,explicit tiers
+J1_RQ3_Evidence_Dossier_v0.1.md,C-05/C-06,transferability restated as not evaluated
+J1_RQ3_Evidence_Dossier_v0.1.md,C-05,candidate answer
+J1_RQ3_Evidence_Dossier_v0.1.md,C-05,candidate claim
+03_Experiment_to_RQ_Matrix.csv,C-04,EXP-03 purpose requalified
+04_Findings_Register.csv,C-01,FND-01 vague label replaced
+04_Findings_Register.csv,C-01,FND-02 vague label replaced
+04_Findings_Register.csv,C-01,FND-03 vague label replaced
+04_Findings_Register.csv,C-01,FND-14 vague label replaced
+04_Findings_Register.csv,C-01,FND-18 vague label replaced
+04_Findings_Register.csv,C-01,verification_tier column added to all rows
+04_Findings_Register.csv,C-03,FND-09.statement: both sweeps with definitions
+04_Findings_Register.csv,C-03,FND-09.verification_status: status
+04_Findings_Register.csv,C-01,FND-09.verification_tier: tier
+04_Findings_Register.csv,C-04,FND-12.statement: requalified as descriptive
+04_Findings_Register.csv,C-05,FND-18.assumptions_and_limitations: transferability not evaluated
+04_Findings_Register.csv,C-02,FND-29.assumptions_and_limitations: points to inventory
+04_Findings_Register.csv,C-06,FND-35.assumptions_and_limitations: carried with claims
+04_Findings_Register.csv,C-06,FND-36.assumptions_and_limitations: carried with claims
+04_Findings_Register.csv,NEW,FND-38 added
+06_Claims_Register.csv,C-06,CLM-01.scope_limits_that_must_accompany_it: replay limits carried
+06_Claims_Register.csv,C-06,CLM-02.scope_limits_that_must_accompany_it: replay limits carried
+06_Claims_Register.csv,C-06,CLM-03.scope_limits_that_must_accompany_it: replay limits carried
+06_Claims_Register.csv,C-06,CLM-04.scope_limits_that_must_accompany_it: replay limits carried
+06_Claims_Register.csv,C-06,CLM-05.scope_limits_that_must_accompany_it: replay limits carried
+06_Claims_Register.csv,C-06,CLM-06.scope_limits_that_must_accompany_it: replay limits carried
+06_Claims_Register.csv,C-03,CLM-02.scope_limits_that_must_accompany_it: slope rule
+06_Claims_Register.csv,C-03,CLM-02.readiness: slope block lifted by D-008
+06_Claims_Register.csv,C-03,CLM-02.blocking_items: blocking
+06_Claims_Register.csv,C-04,CLM-03.candidate_claim: descriptive wording
+06_Claims_Register.csv,C-04,CLM-03.scope_limits_that_must_accompany_it: scope
+06_Claims_Register.csv,C-05,CLM-06.candidate_claim: transferability sentence removed
+06_Claims_Register.csv,C-02,CLM-08.candidate_claim: rewritten on the inventory
+06_Claims_Register.csv,C-02,CLM-08.readiness: withheld
+06_Claims_Register.csv,C-02,CLM-08.blocking_items: blocking
+06_Claims_Register.csv,C-02,CLM-08.supporting_findings: inventory linked
+06_Claims_Register.csv,C-07,CLM-10.blocking_items: decision reference
+05_Discrepancies_and_Limitations.md,C-03,DSC-02 status
+05_Discrepancies_and_Limitations.md,C-02,DSC-04 status
+05_Discrepancies_and_Limitations.md,NEW,DSC-12 added
+05_Discrepancies_and_Limitations.md,HDR,version
+05_Discrepancies_and_Limitations.md,C-01..C-10,sections E and F added
+01_RQ_Authority_Matrix.md,COPY,unchanged from v0.1
+02_Research_Evidence_Inventory.csv,COPY,unchanged from v0.1
+checks/cited_file_hashes.csv,COPY,unchanged from v0.1
+checks/git_status.log,COPY,unchanged from v0.1
+checks/icf_recount.log,COPY,unchanged from v0.1
+checks/manifest_check.log,COPY,unchanged from v0.1
+checks/p0_icf_recount.py,COPY,unchanged from v0.1
+checks/p0_rq_text_compare.py,COPY,unchanged from v0.1
+checks/p0_small_checks.py,COPY,unchanged from v0.1
+checks/p0_small_checks_output.json,COPY,unchanged from v0.1
+checks/p0_verify_manifests.py,COPY,unchanged from v0.1
+checks/rq_compare.log,COPY,unchanged from v0.1
+07_Execution_Log.md,COPY,v0.1 log kept; v0.2 section appended

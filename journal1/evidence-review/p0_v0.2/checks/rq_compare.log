@@ -1,0 +1,7 @@
+docs/analysis/rq-finalisation.md {'RQ1': 'MATCH', 'RQ2': 'MATCH', 'RQ3': 'MATCH'}
+docs/analysis/experiment-report-delta-l2.md {'RQ1': 'MATCH', 'RQ2': 'MATCH', 'RQ3': 'MATCH'}
+docs/analysis/SESSION-HANDOVER-2026-09-21.md {'RQ1': 'MATCH', 'RQ2': 'MATCH', 'RQ3': 'MATCH'}
+research/path-b-rq-evidence-map.md {'RQ1': 'MATCH', 'RQ2': 'MATCH', 'RQ3': 'MATCH'}
+docs/analysis/research-chain-lock.md {'RQ1': 'MISSING', 'RQ2': 'MISSING', 'RQ3': 'MISSING'}
+CLAUDE.md {'RQ1': 'MISSING', 'RQ2': 'MISSING', 'RQ3': 'MISSING'}
+<scratch>/rqfinal_altered.md (copy of docs/analysis/rq-finalisation.md with 'actually determine' -> 'really determine') {'RQ1': 'MATCH', 'RQ2': 'MATCH', 'RQ3': 'DIFFERS'}

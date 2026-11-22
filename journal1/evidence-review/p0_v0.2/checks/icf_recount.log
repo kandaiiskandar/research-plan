@@ -1,0 +1,6 @@
+B0-UNRESTRICTED,cases=9135,C1_admitted_C2_excluded=0,pct=0.0000
+B1-CONST-Delay,cases=9135,C1_admitted_C2_excluded=0,pct=0.0000
+B1-CONST-DepartureTime,cases=9135,C1_admitted_C2_excluded=531,pct=5.8128
+B1-CONST-Duration,cases=9135,C1_admitted_C2_excluded=531,pct=5.8128
+B1-CONST-Go,cases=9135,C1_admitted_C2_excluded=0,pct=0.0000
+B2-FROZEN-VARYING,cases=9135,C1_admitted_C2_excluded=227,pct=2.4849
