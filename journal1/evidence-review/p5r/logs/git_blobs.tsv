@@ -1,0 +1,1583 @@
+100644 98874cd4df482dcb814a9911e462b195b3aa0cfa 0	.claude/commands/batch-extract.md
+100644 4d192ccab2f42814167dacaa66b710b3071a41e0 0	.claude/commands/extract-paper.md
+100644 ba1577710a0b3ae20cd8c0268a02269dc0b2018b 0	.claude/commands/plan-review.md
+100644 0b667f3ed87e58130113eed796c6db76707da457 0	.claude/commands/quick-summary.md
+100644 bc124b461f4496c5662520d566bd654c4764a360 0	.claude/commands/review-notes.md
+100644 53fca3e93ae51abcd1c30871ccde345a0ec3f49f 0	.claude/commands/study-paper.md
+100644 9d3c92411cafceabcbab795fee9ee0e5c87001e3 0	.claude/prompts/extraction_production_rule_systems.md
+100644 ca8ab91cc06442d8d32ec350873b4157de88c86e 0	.claude/prompts/paper_extraction_prompt.md
+100644 9d762cfb189239ca2b7999ed8d721050829b7000 0	.claude/settings.local.json
+100644 272f46ea9f396413b2ee9db79ba2285d0ae013ba 0	.claude/skills/humanizer/SKILL.md
+100644 f407ed59c223a526131aedb9c6e51d330e4068d9 0	.claude/skills/humanizer/ai-detection.md
+100644 67be9b00bb678d6dcb059ad708b2130499bca1e9 0	.github/workflows/jekyll-gh-pages.yml
+100644 2348c91f7a198200e6bba5fdbb4386917bbb542b 0	.gitignore
+100644 f9797201fa60f6d8ba5c75feb25614dad79ef4e2 0	CLAUDE.md
+100644 d6764b59705897111980e9ef163ac4bd5d0ed2dc 0	Claude outputs/09_A18_4_PASS3A_EXECUTION_REPORT.md
+100644 f80665b83795f5395ac9f0d4ff3c51ca67bbf6cb 0	Claude outputs/A18_4_PASS3A_R2_AUDIT_RESPONSE.md
+100644 e641e27df60cd97302165e326a67fd4c1a129353 0	Claude outputs/A18_4_PASS3A_R3_REVIEW_RESPONSE.md
+100644 64a5526ed632a5e328e5e0fd76d98a10f466b110 0	Claude outputs/A18_4_pass3A.tar.gz
+100644 fc390a8e950fda102d6bb5c52df9624575203631 0	Claude outputs/A18_4_pass3A/01_source_acquisition_register.csv
+100644 6645fbb0b8252298dd02964512869cdb257a8fa8 0	Claude outputs/A18_4_pass3A/02_raw_file_manifest.csv
+100644 c8f536b9d36c8893648a44b79bf623f6372bc38d 0	Claude outputs/A18_4_pass3A/03_environmental_metadata.csv
+100644 7a203a3a6c50e09410ad0fc75cf10bfcd3958584 0	Claude outputs/A18_4_pass3A/04_issued_source_provenance.csv
+100644 44db9879e1abd93f6b8e2d4eb87af87e7b7015fd 0	Claude outputs/A18_4_pass3A/05_dataset_quality_report.md
+100644 cf4547c0e885934afb9efae2d15ddc2a5967cab5 0	Claude outputs/A18_4_pass3A/06_evidence_eligibility_matrix.csv
+100644 59d0e1bda11ff7e28705008e5b8c0f08c7aedf18 0	Claude outputs/A18_4_pass3A/07_cross_region_compatibility.md
+100644 c36699d216c1b8f759cb3c26244ae9016a31e281 0	Claude outputs/A18_4_pass3A/08_discrepancy_and_limitation_register.csv
+100644 d6764b59705897111980e9ef163ac4bd5d0ed2dc 0	Claude outputs/A18_4_pass3A/09_A18_4_PASS3A_EXECUTION_REPORT.md
+100644 cffde2cc4853dffa81b588c7a18df29ac18a9fd4 0	Claude outputs/A18_4_pass3A/README.md
+100644 b8fab56be75493d4fb024f69e604e2aaeca44998 0	Claude outputs/A18_4_pass3A/SHA256SUMS.txt
+100644 62d9df67d0440879d99bdc7c5a6b278e7ff20aee 0	Claude outputs/A18_4_pass3A/audit_report_against_artifacts.py
+100644 6413bcbef4e6499766709d3f74857206e819f97c 0	Claude outputs/A18_4_pass3A/logs/connectivity_probe_container.json
+100644 6c5de6632045c3cde2e082fc873cec174e78a827 0	Claude outputs/A18_4_pass3A/logs/report_audit.json
+100644 78b859218a925a4f2ac6a50389418072c350c76b 0	Claude outputs/A18_4_pass3A/logs/report_metrics.json
+100644 3b63a75cc097b915d500dd2e611e19b1da3e5f12 0	Claude outputs/A18_4_pass3A/raw/README.md
+100644 bb516465adbd87bbf439f09414d4f2e95e094182 0	Claude outputs/A18_4_pass3A/reproduce_acquisition.py
+100644 c264513215d9572505c360bec05738f0873a3b80 0	Claude outputs/A18_4_pass3A/requirements.txt
+100644 2b80656a1654b9e06e1454de9c20163e861d8f49 0	Claude outputs/A18_4_pass3A_r2.tar.gz
+100644 3b8c7c9e7c4980ccb8f406715d3762a502c3cb23 0	Claude outputs/A18_4_pass3A_r3.tar.gz
+100644 b8fab56be75493d4fb024f69e604e2aaeca44998 0	Claude outputs/SHA256SUMS.txt
+100644 e05c793945789522509952a20faf4f3972445d90 0	Claude outputs/aai-2026-manuscript-v1-ieee-layout.pdf
+100644 0a4c365fff50703c39eae149c2fceab87eb0d01e 0	Claude outputs/candidate-research-gaps.md
+100644 3cd8cc9cf39761d725489955e3ce236e918dcd04 0	Claude outputs/d4-reference-validity-and-non-degeneracy.md
+100644 bb4fc9618b1e33dbd21b277424d238a439f1c60e 0	Claude outputs/evaluation-feasibility.md
+100644 adf26ad71aed9dff4c279b5edb26a02b310a6772 0	Claude outputs/novelty-go-no-go-decision.md
+100644 bac94243d7792c7550862d4830bf9b6fe6ed3b7e 0	Claude outputs/novelty-literature-matrix.md
+100644 32757539bd8731f64233772bef9698ea8846e576 0	PUBLICATION-THESIS-SYNC.md
+100644 332d1e306f9b68fd15c1af863674632b46b39fdb 0	PhD-ORGANIZATION-SYSTEM.md
+100644 cfc1d56c7d04d8cbed596618dec59d3884292e8f 0	README.md
+100644 22716fc83fd0bcd4256550798e32cd6035b6799f 0	_config.yml
+100644 69fad78eb95868ab4681f105cb1e6fe87aca70de 0	_includes/toc.html
+100644 30e174d92d6b70221d4d8e6d4ea85c8a4f7c695e 0	_layouts/default.html
+100644 3cc1d4ddd21cb68c9984428738b23365cffc19f0 0	_layouts/document.html
+100644 14cea186dcf265a12d6cb072834706726c48a25d 0	assets/css/document.css
+100644 90640f1c3594dd34d680875ad66cdd11d6080b6e 0	data/amict-conference-rebuild/contribution-claim-matrix.csv
+100644 b62708f7f1be42e818b65cb33bade8c99b968715 0	data/amict-conference-rebuild/contribution-freeze-v2.md
+100644 b615eccb397f77aa807ea9dcad43271f00181395 0	data/amict-conference-rebuild/novelty-audit-addendum-001.md
+100644 cdfa09d9943389dfee97851a12c404f5c3299430 0	data/amict-conference-rebuild/novelty-audit-report.md
+100644 55e4e40d7ecdd23a83638cf5c4c3e4f419adc6b5 0	data/amict-conference-rebuild/novelty-defence-matrix.md
+100644 1a72977866b5cd794703670148b4287b02b8051a 0	data/amict-conference-rebuild/rq-evidence-map.csv
+100644 512519ab27654e124ca24afd4184dacf915124b8 0	data/amict-conference-rebuild/rq-narrative-freeze.md
+100644 de740e2202b36326d85ca76fd370e283a29462f6 0	data/amict-conference-rebuild/source-validation-report.md
+100644 619fab9693ee631c2b7a616248fe1e2701dd3ab5 0	data/appendix-c-gt-closure-repair/build.py
+100644 d6e54e9eaf73da39c47683a52f052e40e99bbcb4 0	data/appendix-c-gt-closure-repair/closure-verification.json
+100644 73e7dce0d36d6a489a3905e3be12cb47f1edbc2b 0	data/appendix-c-gt-closure-repair/integrity-after.json
+100644 f174586d2eec74ef4c5b803a603b918a2342107c 0	data/appendix-c-gt-closure-repair/integrity-before.json
+100644 65c56282c87b05b16e9438d1f45e3595d33864a9 0	data/appendix-c-gt-closure-repair/parser-test.json
+100644 7d364591d84e16562724df020bfb297b3215f8f0 0	data/appendix-c-gt-closure-repair/residue-occurrence-audit.csv
+100644 b4f9fc6f58b8b925e8de5002841d579526f576f2 0	data/appendix-c-gt-sync/build.py
+100644 40f56f0a306528c9bc6e77ae52cc41859820d956 0	data/appendix-c-gt-sync/closure.json
+100644 a3b80b385acdd4ad4178f94931f1bcc54e2ad421 0	data/appendix-c-gt-sync/gt-boundary-verification.json
+100644 52f489d0a2885f58778ad26c7d16afeaac887b59 0	data/appendix-c-gt-sync/gt-canonical-consistency.json
+100644 710af269bbd9bdf107485ad6309991e034326ad1 0	data/appendix-c-gt-sync/gt-formal-change-map.csv
+100644 9983bdfad44cc88a7773fc410b16bdc592837897 0	data/appendix-c-gt-sync/gt-occurrence-audit.csv
+100644 bfc10d8d6ef0aa1a1240ed76ec02c364f09c7626 0	data/appendix-c-gt-sync/integrity-after.json
+100644 96fd6a2144506f713c5f6474f3deaa6b4025e9dd 0	data/appendix-c-gt-sync/integrity-before.json
+100644 84849c96eb1ce7dc08b7a5aa0eb1d9a1c7207189 0	data/appendix-c-gt-sync/parser-test.json
+100644 8c07d8b51385a921460075f8812a71cb2927716b 0	data/appendix-c-rainfall-sync/build.py
+100644 f4e05cbb1f7d9cc9c5d5a49173c7cffa4d147188 0	data/appendix-c-rainfall-sync/closure.json
+100644 62b594b95e50a593faf7d2d7b93d78af937d16f5 0	data/appendix-c-rainfall-sync/formal-change-map.csv
+100644 46cb2a73336248ec810955d04b010a30acd12b40 0	data/appendix-c-rainfall-sync/gr-implementation-audit.csv
+100644 dcef03b7640ee69a7abd2a7bab559434468feeb8 0	data/appendix-c-rainfall-sync/gr-occurrence-audit.csv
+100644 78896bb2bc2f03cbe0742292f87eb2ad5bfbc320 0	data/appendix-c-rainfall-sync/integrity-after.json
+100644 2af38ec5b51bf5bfe666b2fdeb6b886394e51940 0	data/appendix-c-rainfall-sync/integrity-before.json
+100644 5ed435d2af5878e2959062d143758fd7bd0de423 0	data/appendix-c-rainfall-sync/kappa-data-audit.json
+100644 9f3a5b29a0f6ee183893667fff9c861fa301cc56 0	data/appendix-c-rainfall-sync/parser-test.json
+100644 90eff491f5b1bfbbbe961f2418d4229b81bc03a3 0	data/appendix-c-rainfall-sync/verification.json
+100644 c18f91d82a6ab61924ec25678ca6c6234e96a95a 0	data/c5/c5-run-manifest.json
+100644 b5c61bc56ffff940db30852b12447ceab67e4147 0	data/c5/c5-three-stage-deltas.json
+100644 f1c33f530288454100ab61d8a4fd9c6025613efc 0	data/c5/c5-three-stage-metrics.csv
+100644 b027f039ec3ebc047169aec55860e91b04b96b52 0	data/c6/c6-candidate-actuals.json
+100644 7e2eae52dd0c1253465a1856a6ab9aac10071000 0	data/c6/prediction-register.pre-c6.csv
+100644 25860057b62a5444f04bb90899ce36cff1f00e9f 0	data/c6/prediction-reresolution.csv
+100644 d72602bf290ca5842241976163b2fda9b25ee264 0	data/c7/baseline-provenance.csv
+100644 8755924f8ef3ae27736b6e5684298656fecf0fc8 0	data/c8/aai-2026-reproducibility-manifest.json
+100644 4fde939aa373fa00d52c4962eff97565030ad47d 0	data/c8/canonical-results-post-migration.txt
+100644 c8e1d4acaa9f6fde774bb95e0d512891d617c73c 0	data/c8/pre-migration-anchors.txt
+100644 aada7d9e06d0d8d5e0a299204d3a37837a74f0c1 0	data/c8/pre-migration-scripts/canonical_figures.py
+100644 76d146fd2d604218f12b1a00e02ec577b2e3cf56 0	data/c8/pre-migration-scripts/compare_v1_v2.py
+100644 c7cdcd8c4d79cebdd3331383253c2aa6b69f3179 0	data/c8/pre-migration-scripts/condition_comparison.py
+100644 abea64015fa235bd20263d5a36920f09ad7de145 0	data/c8/pre-migration-scripts/diagnostic_binding.py
+100644 ff4dcfdd7c3f39eb70e8950498224d94c60c45f4 0	data/c8/pre-migration-scripts/historical_replay.py
+100644 fa1e9a13246763e86813c283ef4f2858fb77986b 0	data/c8/pre-migration-scripts/hysteresis_analysis.py
+100644 024b54e4463c89e0b9188845b17056298aac162a 0	data/c8/pre-migration-scripts/threshold_comparison.py
+100644 65b2c4d95e95dbf1069208cd3b0166543e87820c 0	data/c8/pre-migration-scripts/threshold_decision.py
+100644 9f42a175359428b594d00e728167e7e369dd5841 0	data/c8/prediction-register.pre-c8.csv
+100644 52da425b7689c676ddd834c8fcbf13aca4e86040 0	data/c8/reproducibility-verification/threshold-sensitivity-20261008-sens_out.txt
+100644 e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 0	data/c8/reproducibility-verification/threshold-sensitivity-20261008-stderr.txt
+100644 3c2c1dafd9efb816ffdf9357670d3801fd9c39bd 0	data/c8/reproducibility-verification/threshold-sensitivity-20261008-stdout.txt
+100644 c7d95d1697956d96479733b716205c2e4e84b3d8 0	data/c8/reproducibility-verification/threshold-sensitivity-run-manifest.json
+100644 eb1428902b9c8bd284a21c85a7cbc0ca506b25f5 0	data/canonical-repository-drift-sync/build.py
+100644 f5b33881f708f2bf0123cfe937858566f259cbac 0	data/canonical-repository-drift-sync/build_dataconfig.py
+100644 01ee180ee53374792c46e9b7dbbdc65068e8d348 0	data/canonical-repository-drift-sync/build_empassert.py
+100644 b5150d06fbbf16f15ff9f7e5b94f4e2a6c539fdf 0	data/canonical-repository-drift-sync/build_prediction_repair.py
+100644 734261a02bbff0beda75dc29c836e28ed5bdfb12 0	data/canonical-repository-drift-sync/build_reportfig.py
+100644 228c7229461bfd09507fe7c555dabcce19a71677 0	data/canonical-repository-drift-sync/build_wind_repair.py
+100644 8ff26074f71364b7dd84ea55c57dc49cddf23707 0	data/canonical-repository-drift-sync/canonical-change-map.csv
+100644 21ee67a061accce2430f5ef7abb531f4a65b8c6d 0	data/canonical-repository-drift-sync/closure-repair-verification.json
+100644 90d010b880263fffc5d2b878bdb87324648ee5a0 0	data/canonical-repository-drift-sync/closure.json
+100644 a5b7c9df0e8387249cf2f2fff6984f1e0d05f82a 0	data/canonical-repository-drift-sync/consistency-verification.json
+100644 7b83a5057c277a2869be8de2490ebfdef8c99766 0	data/canonical-repository-drift-sync/data-configuration-residue-audit.csv
+100644 0a7656aed9b243109b73ae2e2cdc6ba73d38780a 0	data/canonical-repository-drift-sync/data-configuration-verification.json
+100644 8f8a00b86b439311fc4f1049b1672fb53a6eb970 0	data/canonical-repository-drift-sync/empirical-assertion-closure-verification.json
+100644 a55e0b7b24f5bcc734962637571735919c188ba2 0	data/canonical-repository-drift-sync/empirical-assertion-residue-audit.csv
+100644 83c26068e0441472c2c69fe362f7b91e72af1d5b 0	data/canonical-repository-drift-sync/integrity-after-dataconfig.json
+100644 8c7ebc22829626522adc4adefac657a3659c9542 0	data/canonical-repository-drift-sync/integrity-after-empassert.json
+100644 7cd3373038dd5d14c977611bbc04ace93f04425c 0	data/canonical-repository-drift-sync/integrity-after-prediction-repair.json
+100644 27b518e2141d6ce5f4b52c595970c1cdde30ba52 0	data/canonical-repository-drift-sync/integrity-after-reportfig.json
+100644 b07bcd94b5245449ca93d6451f817dfcb3cf77d5 0	data/canonical-repository-drift-sync/integrity-after-wind-repair.json
+100644 576db39dc442966e3fb103fc294a144afa592253 0	data/canonical-repository-drift-sync/integrity-after.json
+100644 42a444a0077db2505d0ddcb10d4f65e4bdf9b016 0	data/canonical-repository-drift-sync/integrity-before-dataconfig.json
+100644 dafc2d4cea504e002d9147aa22b43a369f4378ba 0	data/canonical-repository-drift-sync/integrity-before-empassert.json
+100644 6fae58afc64599a3e4b40fd9fc2c379e3f547097 0	data/canonical-repository-drift-sync/integrity-before-prediction-repair.json
+100644 71aa211927e9e4fd0de27c089122d7d78abb95af 0	data/canonical-repository-drift-sync/integrity-before-reportfig.json
+100644 e0b8b557de6e3a78527cf4cc9caebd2e67fc0263 0	data/canonical-repository-drift-sync/integrity-before-wind-repair.json
+100644 843670472d3ce93e39b144109a3703f83850db22 0	data/canonical-repository-drift-sync/integrity-before.json
+100644 375e8fd5bdb9a5d2b6abb2f6484fecbf9060b951 0	data/canonical-repository-drift-sync/parser-test.json
+100644 ff9c763e6705302eacc6fdc8d92563f24aba18c5 0	data/canonical-repository-drift-sync/prediction-state-closure-verification.json
+100644 0f2e60ba33418ad1c529bc052b5980489b203187 0	data/canonical-repository-drift-sync/prediction-state-residue-audit.csv
+100644 a31dce4c61d24d23518b83171cd3433c0bfc321b 0	data/canonical-repository-drift-sync/reportable-figure-closure-verification.json
+100644 8cccc22203962bd8fccd83cbc7177a5d1547ad7d 0	data/canonical-repository-drift-sync/reportable-figure-residue-audit.csv
+100644 030c59b73abfd713f38425b17c315e53a27458ca 0	data/canonical-repository-drift-sync/repository-drift-audit.csv
+100644 9ca8ba85da272a7026237d8fe9518ba80ae690c6 0	data/canonical-repository-drift-sync/wind-assertion-residue-audit.csv
+100644 fa6d68f05c99fe12ae3172704d8374f05697cd08 0	data/cause-taxonomy-cleanup/active-document-sweep.csv
+100644 3d968c0f3a632d44dd22bd2869fa10c39264a7f6 0	data/cause-taxonomy-cleanup/check_integrity.py
+100644 6c35908059906a16a055266e30a9e0f64ae2d299 0	data/cause-taxonomy-cleanup/integrity-after.json
+100644 910458428e06198539f8553e0cb1e4364a40df05 0	data/cause-taxonomy-cleanup/integrity-before.json
+100644 643241795b20e8d60747733dc7f278eac330c5f1 0	data/cause-taxonomy-cleanup/verification.json
+100644 76ed3ec3a0159d8b5cc9053920efd69c1de5a2cd 0	data/cause-taxonomy-cleanup/verify_semantics.py
+100644 f16369635d01fffcb1cdaf4f48e8ec4b6e242adb 0	data/conference-reviewer-audit/binary-premise-classification.csv
+100644 6f906f0f7461bdb11a8d71b8ba0e30e4a77263bf 0	data/conference-reviewer-audit/build_artefacts.py
+100644 41cddb172b6aa543715744d2833f830e876b3870 0	data/conference-reviewer-audit/build_closure_artefacts.py
+100644 11ff67b8d8db6e1b3986945fbf8b643e0a08a221 0	data/conference-reviewer-audit/closure-rev-items.csv
+100644 fe5b9819606d741b648070da040c9b757586f8a7 0	data/conference-reviewer-audit/dimension-scores.csv
+100644 d5ff2cd5483253a1293b80bae79e24dc3006111e 0	data/conference-reviewer-audit/edits-applied.csv
+100644 7674319ca283192401774eaf320c9ef7b650b68c 0	data/conference-reviewer-audit/findings.csv
+100644 0372225e457ec722bc1d1a7a08785d835ee3bbc6 0	data/conference-reviewer-audit/integrity-after.json
+100644 30df122735a2da9c24aa9fcd1498f603c5848bb8 0	data/conference-reviewer-audit/integrity-before.json
+100644 28ffb41489764106e34ff4307934062b66211f91 0	data/conference-reviewer-audit/parser-test-closure.json
+100644 f8d1540481e73e1541a75874858d081ebe6c2193 0	data/conference-reviewer-audit/parser-test.json
+100644 d90b7ec259a28f82defefd0ede6438bf6e7aebf1 0	data/conference-reviewer-audit/repository-drift.csv
+100644 d21f5bb3ba769c99c30ba53eef54364d36fdbc21 0	data/conference-reviewer-audit/reviewer-attacks.csv
+100644 167cbb72f3bd3e0ab3c330f3a3ea7c91894a2f5a 0	data/conference-reviewer-audit/submission-packaging-checklist.csv
+100644 1aa51586d38c2e48106d8830b3c585db9a346a37 0	data/hardware-cost-provenance/git-provenance.json
+100644 1f83018f38af5a3656f9ebfe761b6c59269c594c 0	data/hardware-cost-provenance/integrity-after.json
+100644 43180d4b440bc1fc7969c7f29661efef82ca5f08 0	data/hardware-cost-provenance/integrity-before.json
+100644 5ecbc326a62c77c9e61727b09792215e0875efe3 0	data/hardware-cost-provenance/repository-search.json
+100644 2fbbb405c8dd653d9caa94669a605afe52693187 0	data/hardware-cost-provenance/resolution.json
+100644 7a84dc7f1e3ab89a2bf5211dfb7242896a82c450 0	data/journal1-algorithm-specification/algorithm-contracts-batch2.csv
+100644 9c264641ae63a28578d8ae044f156c9f99f54344 0	data/journal1-algorithm-specification/algorithm-contracts-batch3.csv
+100644 ef18f54f2157bf8cd409c5ffd61d1faa9707007a 0	data/journal1-algorithm-specification/algorithm-traceability-batch2.csv
+100644 76dead0fca207caea097a36f2a2384048a47adde 0	data/journal1-algorithm-specification/algorithm-traceability-batch3.csv
+100644 128d5070cfdec15d5bbaa6bd932a863af8a7d948 0	data/journal1-algorithm-specification/authority-map.csv
+100644 b62c388b2d743bce39075acfb3eba35299f00180 0	data/journal1-algorithm-specification/boundary-cases-batch2.csv
+100644 a5961d66163c248f6b2a3d3ba485c3cba44d6a44 0	data/journal1-algorithm-specification/build.py
+100644 1c155bab8ed5dec29ae326a3f21ad54e0a56696f 0	data/journal1-algorithm-specification/change-map-batch1.csv
+100644 75be4abb7281f10b0e742cb2aad96da4630aba83 0	data/journal1-algorithm-specification/change-map-batch2.csv
+100644 3ccf442b485e853ac719b45fd99d62d42b4d1f7d 0	data/journal1-algorithm-specification/change-map-batch3.csv
+100644 04df18ccdb9dd051b12ecf543091c2f37fbc0411 0	data/journal1-algorithm-specification/change-map-batch4.csv
+100644 541c663ca459753028649d5d6534329de209b89d 0	data/journal1-algorithm-specification/closure-batch1.json
+100644 ae2b0cc49908e51bcf3b435614653f47570b0c2d 0	data/journal1-algorithm-specification/closure-batch2.json
+100644 9e7bb512fd42dc0125823040c11e62d64abaf527 0	data/journal1-algorithm-specification/closure-batch3.json
+100644 3e06da1e9a01eb6e2c219cf7f0b1500f04b67353 0	data/journal1-algorithm-specification/closure-batch4.json
+100644 227c3067ed3ef8c5e4c1c69ed19e7657e53ebf51 0	data/journal1-algorithm-specification/complexity-analysis-batch4.csv
+100644 49ec6cb3027faecf45d6d9027bfdd2bac70257dc 0	data/journal1-algorithm-specification/complexity-traceability-batch4.csv
+100644 70e2f2cc56b93a766ea49c0b71a48b18427fc63d 0	data/journal1-algorithm-specification/integrity-after.json
+100644 724fb393f3e4bce0af89e56ff754e1dd7e9b8e46 0	data/journal1-algorithm-specification/integrity-before.json
+100644 a536228f3ed221fb4d067a549b226ef71280de22 0	data/journal1-algorithm-specification/manuscript-integration-batch4.csv
+100644 f3831c4e87510dc88c6d63c6afb8e0ddf4458ad5 0	data/journal1-algorithm-specification/open-decisions-batch3.csv
+100644 40ece0dd6e190325877dd4c19ba27843f2e601a5 0	data/journal1-algorithm-specification/open-decisions.csv
+100644 759dabd5330fd5e0af5b20652055c4061eac8393 0	data/journal1-algorithm-specification/operational-contract.csv
+100644 323a3e28ba97d2466f5cfeaff2c40a75178b0a3d 0	data/journal1-algorithm-specification/parser-test-batch1.json
+100644 90d277c94b3bf16392055490f66732bd81671275 0	data/journal1-algorithm-specification/parser-test-batch2.json
+100644 517c346d2e1428c84005b8816495ec3334a06e50 0	data/journal1-algorithm-specification/parser-test-batch3.json
+100644 d8257e767708ba56dd4c07cc837bc1911b076cc5 0	data/journal1-algorithm-specification/parser-test-batch4.json
+100644 78c577516d65eb248e166b154e39d6885a3387e4 0	data/journal1-algorithm-specification/report-batch1-repair.md
+100644 791c8572044a99fd779fb81d41cedffa72d66b2f 0	data/journal1-algorithm-specification/report-batch1.md
+100644 3c20fa8a8bdcacf23bb2ebfe75a8a65fbbb72214 0	data/journal1-algorithm-specification/report-batch2.md
+100644 12258103d908ca405ad54869ef491115d38c24db 0	data/journal1-algorithm-specification/report-batch3.md
+100644 00e87286ae789de71febaa70e75f419d8b2eff31 0	data/journal1-algorithm-specification/report-batch4.md
+100644 a02b7bba0de848a502be0c95a7e42087f53d322e 0	data/journal1-algorithm-specification/safety-dominance-trace-batch3.csv
+100644 ff315c81a220a248fc3723f1dffb3e1f0a7d5982 0	data/journal1-algorithm-specification/semantic-verification-batch1.json
+100644 d92593748164f62323e5de9eeb5afab8f2ecdd55 0	data/journal1-algorithm-specification/semantic-verification-batch2.json
+100644 2d73172a05f5ef563458a6a54200e32ddb4cd6ea 0	data/journal1-algorithm-specification/semantic-verification-batch3.json
+100644 598d7a934727f94e849bdbe1ada8fed7f0c51cdc 0	data/journal1-algorithm-specification/semantic-verification-batch4.json
+100644 f290e1e190dd1528c09536f377da10ff5cf516e0 0	data/journal1-algorithm-specification/state-cases-batch3.csv
+100644 6017b8f51c1659310c1de99683ec2ebfb3a2786a 0	data/journal1-algorithm-specification/transition-cases-batch3.csv
+100644 017af73ce60350eeca5b4e6fef1cd9553506aa22 0	data/journal1-canonical-consistency-sync/assertion-residue-verification.json
+100644 dcabd80bf93412d43e876ae2295ef942f0aadbb3 0	data/journal1-canonical-consistency-sync/build.py
+100644 234cb0440b2500089f882dace9bd80c7909e9e11 0	data/journal1-canonical-consistency-sync/build_semantic.py
+100644 a22a4acb8eef051fd4db170aec96edd1777d64b7 0	data/journal1-canonical-consistency-sync/closure.json
+100644 dd8bd8891ac88dcdb94ea30a61ad8f9dcf2a8ab3 0	data/journal1-canonical-consistency-sync/data-provenance-verification.json
+100644 80dafbe1d933f9b315bc2cc7c98f49b122bac525 0	data/journal1-canonical-consistency-sync/empirical-verification.json
+100644 8a3faa762335eba79e55c8c703f55edeac36a99d 0	data/journal1-canonical-consistency-sync/formal-model-verification.json
+100644 a3f7123d1ee86d88eb5dccdb808c248df9087f31 0	data/journal1-canonical-consistency-sync/integrity-after.json
+100644 0b33bebe90af4e15d33b83551d0ae744cedc75a6 0	data/journal1-canonical-consistency-sync/integrity-before.json
+100644 0bce2cfa09c5f1e9913c5ed38d3ee291d9b5259e 0	data/journal1-canonical-consistency-sync/journal1-canonical-audit.csv
+100644 f4bd3a4b92fa4b01cf8bbbd3d19540efe5288f2c 0	data/journal1-canonical-consistency-sync/journal1-change-map.csv
+100644 e4ba4ea51364f7e810df58e47c2456cdd476666f 0	data/journal1-canonical-consistency-sync/journal1-file-classification.csv
+100644 ff49a03580929c0f364303d32332f78dd4dc9310 0	data/journal1-canonical-consistency-sync/parser-test.json
+100644 0ac740101b69a2d77cfb3f9095a116b840c6d0d8 0	data/journal1-canonical-consistency-sync/prediction-verification.json
+100644 feb5a6f7185ebeb409ebb8c2072eab782f61213a 0	data/journal1-canonical-consistency-sync/semantic-closure-audit.csv
+100644 661c1de9d1798684e62bd24d59089f272dd186e5 0	data/journal1-canonical-consistency-sync/semantic-closure-verification.json
+100644 552dae2da97ddc4d1050bb7e78f5d0b9c0c1214e 0	data/journal1-e3-e4-authority-repair/authority-after.md
+100644 8d70201b55e804cc8b5bd8a266089b33d7a2a77e 0	data/journal1-e3-e4-authority-repair/authority-before.md
+100644 19416e972de4743205759ca782e816906d4ce9aa 0	data/journal1-e3-e4-authority-repair/build.py
+100644 c15598ea4cfbaf20a03cdf7d6ad65e864dfb8570 0	data/journal1-e3-e4-authority-repair/historical-supersession-record.csv
+100644 ba146b26ed1f8d53f2e2fcf8f2da2b3e334db090 0	data/journal1-e3-e4-authority-repair/integrity.json
+100644 3c40ad5588405b59cdd8326d568abba9ea50d88e 0	data/journal1-e3-e4-authority-repair/parser-test.json
+100644 64939c8891ec37fc198db9873de1ed7768e94ad4 0	data/journal1-e3-e4-authority-repair/report.md
+100644 9c74c2cdc105c1936b8481fa112c8f0f90810812 0	data/journal1-e3-e4-authority-repair/scope-rationale.md
+100644 60ce3a7ccc155db4f2fb069c2afebd01531c80af 0	data/journal1-e3-e4-authority-repair/verification.json
+100644 5fd73e091fe1bbd41a54b5972ee16afff573f07d 0	data/journal1-e5-benchmark/benchmark-protocol.md
+100644 0354a9efa0a2f523ff7822f3100677c217890a87 0	data/journal1-e5-benchmark/execution-path-audit.md
+100644 31256cdb55de7038e1937b602124d85898dcc075 0	data/journal1-e5-benchmark/hardware-profile.json
+100644 0ac46d40e8354339561d19cac9fdb48e94d6ad5b 0	data/journal1-e5-benchmark/integrity.json
+100644 7e98caa9d6bc9f36f221b98e65e026087a61646b 0	data/journal1-e5-benchmark/latency-raw.csv
+100644 c555d685ba93e0874f28932c91dd56fd002960b0 0	data/journal1-e5-benchmark/latency-results.json
+100644 5ecb70011896d62b47919bca2bff1e9e4b23b034 0	data/journal1-e5-benchmark/latency-summary.csv
+100644 cfbe479ff579c725f244bf1b10ae701abe1ba008 0	data/journal1-e5-benchmark/reference-run.json
+100644 1ff221374c64409db2d5a99e43aa884380e221e1 0	data/journal1-e5-benchmark/report.md
+100644 b42797e44f2b2f1f5885ccb0663932e311565d0c 0	data/journal1-e5-benchmark/resource-summary.json
+100644 fd801f28d47cbc89e84cd9762805fd1d21c2f5a2 0	data/journal1-e5-benchmark/target-hardware-readiness.md
+100644 834d9b5812c377004f046f9456c7a55eb3d43385 0	data/journal1-e5-benchmark/verification.json
+100644 2917209d1430cc65c0a15dc9a7208403afb0ecae 0	data/journal1-e5-benchmark/workload-manifest.json
+100644 ac80fa838443b5a8cbc02db4d8981294ee8a4457 0	data/journal1-evaluation-specification/build.py
+100644 2345e98818604aae2e0a265fb09bda53ad18f4f1 0	data/journal1-evaluation-specification/change-map.csv
+100644 47264ddaebee23784842d6550571b0cfbc805813 0	data/journal1-evaluation-specification/closure-residue-repair.json
+100644 3f42f9090030b32f58c44f0a2d9c1b073af347b8 0	data/journal1-evaluation-specification/closure.json
+100644 2149c568f6eed0239896c64c6cf54e12d1a15277 0	data/journal1-evaluation-specification/condition-label-audit.csv
+100644 51a29d451f0706e86dee86372fc0dcb3019990b3 0	data/journal1-evaluation-specification/condition-mapping-verification.json
+100644 b79602288040d71b5d9609a12b0a2cb0c4df106f 0	data/journal1-evaluation-specification/downstream-residue-sweep.csv
+100644 6b004611d0a2b83d1410fabd0987090450b721af 0	data/journal1-evaluation-specification/evaluation-specification.csv
+100644 02ac4075a3bfca2b293c25732ad28895cbdc6958 0	data/journal1-evaluation-specification/formal-vs-empirical-verification.json
+100644 cdb7d35f4f8817881c6e1aa5579bb5ad8c18b2b8 0	data/journal1-evaluation-specification/hypothesis-audit.csv
+100644 882b1df1e43ca1c78a680af680308bceab4bb910 0	data/journal1-evaluation-specification/integrity-after.json
+100644 ec5fa8c6727e4c6a65355fc06b4b3daa385f585c 0	data/journal1-evaluation-specification/integrity-before.json
+100644 91c3288d787380e70f057a10c962320c3d944835 0	data/journal1-evaluation-specification/metric-audit.csv
+100644 d6ebfc5ed5aae717510e3d5367489747bd549903 0	data/journal1-evaluation-specification/parser-test.json
+100644 6766633230d1ed68f40e685194fdd3a158994539 0	data/journal1-evaluation-specification/rq-audit.csv
+100644 a6822a71278db75f7810650eaeb88946de863970 0	data/journal1-f1-f3-e5-status-repair/baseline-hashes.json
+100644 09084b42996250de91f9b1036c356f6dbac6bfbb 0	data/journal1-f1-f3-e5-status-repair/build_inventory.py
+100644 f1a3e2aae43bffcff1cfa8a5edc003337e8ef585 0	data/journal1-f1-f3-e5-status-repair/diff-audit.md
+100644 4780b47f55d2abbdafa85204dfe42b8c84321a18 0	data/journal1-f1-f3-e5-status-repair/integrity.json
+100644 e3523179d7fd91eddb45bb36583ec726ab349a51 0	data/journal1-f1-f3-e5-status-repair/parser-test.json
+100644 c6acc76f1be64b01675d7948e8df9cbfa2a349d8 0	data/journal1-f1-f3-e5-status-repair/report.md
+100644 70be4ce4c46e61a942584e256e1123de74aa6abf 0	data/journal1-f1-f3-e5-status-repair/status-occurrence-inventory.csv
+100644 c0c48002d1b473a363734742aefde887ce4db01c 0	data/journal1-f1-f3-e5-status-repair/verification.json
+100644 d787e8077a7e53311066f634af7032f99a68b294 0	data/journal1-f1-f3-e5-status-repair/verify_repair.py
+100644 21d0e6ffc59fb30bc137669252b59cad11225f74 0	data/journal1-layer3-prototype/batch3-core-engine/contract-verification.json
+100644 4b0adc9c0984586a1f3381cfa20ceb5e940d18d5 0	data/journal1-layer3-prototype/batch3-core-engine/implementation-manifest.json
+100644 7031fc93e082ae519d0587d05e27083dd8e204c3 0	data/journal1-layer3-prototype/batch3-core-engine/report.md
+100644 381600812d136d501a72eaa3f3b395988ec636dd 0	data/journal1-layer3-prototype/batch3-core-engine/test-results.json
+100644 40433b9823fb3cb4d7998a81950361e3fbcca68c 0	data/journal1-layer3-prototype/batch4a-executable-rule-authority/interface-candidate-matrix.csv
+100644 66d3031a0f6063268231b5cc22222898b78f2c42 0	data/journal1-layer3-prototype/batch4a-executable-rule-authority/layer2-layer3-interface-analysis.md
+100644 8580aa32114946b5022e416b3b554828dafa0265 0	data/journal1-layer3-prototype/batch4a-executable-rule-authority/report.md
+100644 795c7b6ec512eaed04d25cd4cd96f9958f4da441 0	data/journal1-layer3-prototype/batch4a-executable-rule-authority/resolution.json
+100644 b9f155b7d4f940c1b11af8513f912e1adbfc52d7 0	data/journal1-layer3-prototype/batch4a-executable-rule-authority/rule-executability-matrix.csv
+100644 0169c831f63191cc7e4094dbc7ba0a9ef9f2880d 0	data/journal1-layer3-prototype/batch4a-executable-rule-authority/verification.json
+100644 7542f13975ba1804c54bcb4694a23c439eeb7162 0	data/journal1-layer3-prototype/batch4b1-interface-amendment/canonical-change-record.json
+100644 d7c22399a902250a19a42d4c5dbb97be95613d07 0	data/journal1-layer3-prototype/batch4b1-interface-amendment/component-state-interface-contract.md
+100644 569f759ec62e137641793925e7c63da275de0b85 0	data/journal1-layer3-prototype/batch4b1-interface-amendment/integrity.json
+100644 5f6747571b70f4765a817ba23604ab2cc05d39af 0	data/journal1-layer3-prototype/batch4b1-interface-amendment/interface-impact-matrix.csv
+100644 7f245af9c81d017119b4d6f7568108fd540550fb 0	data/journal1-layer3-prototype/batch4b1-interface-amendment/report.md
+100644 1a31379ad26999a413411b9491603343535c6c04 0	data/journal1-layer3-prototype/batch4b1-interface-amendment/verification.json
+100644 040f1d4e5cd8676c54cebc20c5b80118aaae3472 0	data/journal1-layer3-prototype/batch4b2-component-state-rules/canonical-rule-activation-analysis.md
+100644 02697e13cdd34f12198b76b58229c64d63ce0a13 0	data/journal1-layer3-prototype/batch4b2-component-state-rules/component-state-rule-verification.json
+100644 9186e23331a7c47442dc666d1d8006f8b5a04398 0	data/journal1-layer3-prototype/batch4b2-component-state-rules/implementation-change-record.json
+100644 86423b2bd1c10c8f37fdfe3e0418ea747c9ab0d3 0	data/journal1-layer3-prototype/batch4b2-component-state-rules/implementation-integrity.json
+100644 9830d700426367e6a6b0629d2271daac201e63af 0	data/journal1-layer3-prototype/batch4b2-component-state-rules/report.md
+100644 0f8e401885709981bb821e344366b557c7212f8b 0	data/journal1-layer3-prototype/batch4b2-component-state-rules/test-coverage-matrix.csv
+100644 cccfa58961567d0b28fdeb0496cfb56273619847 0	data/journal1-layer3-prototype/batch5-fidelity-evaluation/boundary-checks.json
+100644 4a3f299a103e61374a326621762de783a94ba419 0	data/journal1-layer3-prototype/batch5-fidelity-evaluation/evaluation-design.json
+100644 ff53e106231467c47df9313f046951b5b0499ce1 0	data/journal1-layer3-prototype/batch5-fidelity-evaluation/fidelity-results.json
+100644 97ee59e0da8f34d00fc0cf86dd284422c8551fbd 0	data/journal1-layer3-prototype/batch5-fidelity-evaluation/fidelity-traces.csv
+100644 4be326398212af7eea9c5ca06db1bb4981bd65d6 0	data/journal1-layer3-prototype/batch5-fidelity-evaluation/integrity.json
+100644 a733ebcc5cd22892567386c33053e26346e6bce9 0	data/journal1-layer3-prototype/batch5-fidelity-evaluation/report.md
+100644 3d2c85710dd3ca836d39373fbb22da4c33bc9012 0	data/journal1-layer3-prototype/batch5-fidelity-evaluation/reporting-repair.json
+100644 e760583b2632bc9df76ee90b51395566762bbd08 0	data/journal1-layer3-prototype/batch5-fidelity-evaluation/rule-activation-summary.csv
+100644 9693e95ce5698e93194d99dbb1f883f55d8e22ff 0	data/journal1-layer3-prototype/batch5-fidelity-evaluation/state-space-manifest.json
+100644 c386ab455ca748b5384925c63d657f77bc59ad4e 0	data/journal1-layer3-prototype/batch5-fidelity-evaluation/verification.json
+100644 c2550bb4e74268e71051bcd2cc47048ea7f49722 0	data/journal1-layer3-prototype/build.py
+100644 4d866fae00e22d194a87fd92b006d5703e6c97b9 0	data/journal1-layer3-prototype/change-map-batch1.csv
+100644 37c6aa48e7bbba70db20fe970dc4ed753d0285f0 0	data/journal1-layer3-prototype/change-map-batch2.csv
+100644 e55513c2c5012004c034cae56fea82bc8711e288 0	data/journal1-layer3-prototype/closure-batch1.json
+100644 8086ec6dacac005d2fdf450675e5a4b6a27cff23 0	data/journal1-layer3-prototype/closure-batch2.json
+100644 6d1a885c9be2a5173354b1c3fdee26cad2782bae 0	data/journal1-layer3-prototype/fidelity-instrumentation-batch1.csv
+100644 6f84c7e766661223f5ce08fe35cbe73a18357108 0	data/journal1-layer3-prototype/integrity-after.json
+100644 7c2711e3930e96dc06bcd949e4480f632123e691 0	data/journal1-layer3-prototype/integrity-before.json
+100644 12e888c5b35eb67c3ec0461b045190f8af0e19df 0	data/journal1-layer3-prototype/module-map-batch1.csv
+100644 1e03fef3e80d2400ceb65d1c268577cee2783c6d 0	data/journal1-layer3-prototype/open-decisions-batch1.csv
+100644 82fb0523ffe474a489cb588eff60d3043ab53264 0	data/journal1-layer3-prototype/open-l3-2-resolution/algorithm-boundary-analysis.md
+100644 2f219b4abb3aac81fbf9745ce1a7f50b9b6f1b6b 0	data/journal1-layer3-prototype/open-l3-2-resolution/failure-taxonomy.csv
+100644 93b98372707738e07b1ebe615db41f95f0079650 0	data/journal1-layer3-prototype/open-l3-2-resolution/policy-candidate-matrix.csv
+100644 d73d693a3e1ab1e896af2d8bb81f072df6861dce 0	data/journal1-layer3-prototype/open-l3-2-resolution/report.md
+100644 7002e24c561ecbdd8bd10ac6f52aedbe3f1b29e2 0	data/journal1-layer3-prototype/open-l3-2-resolution/resolution.json
+100644 7b76dc9cdfb2531dab0592a4b61c528cb5b041bb 0	data/journal1-layer3-prototype/open-l3-2-resolution/verification.json
+100644 b79dadf63b5dc47c36492342c3f915e6d5ea9582 0	data/journal1-layer3-prototype/open-l3-3-resolution/authority-trace.csv
+100644 811631a6d5c95b9d0584aa103afcac28ec3bc209 0	data/journal1-layer3-prototype/open-l3-3-resolution/decision-matrix.csv
+100644 3071055eda4081f85b15811d5f440e5aeb5c9b4f 0	data/journal1-layer3-prototype/open-l3-3-resolution/report.md
+100644 fae799c7e564bc653becfe696cad823f0ea1ab56 0	data/journal1-layer3-prototype/open-l3-3-resolution/resolution.json
+100644 a47cd758208eaf6d6ddd2116ce07790bb1d75795 0	data/journal1-layer3-prototype/open-l3-3-resolution/semantic-decomposition.md
+100644 791fc57e5b830d335dc081cf0a44f566c7f6e3fe 0	data/journal1-layer3-prototype/open-l3-3-resolution/verification.json
+100644 816a01aae9a431aa953417f60f783db7ea4faef9 0	data/journal1-layer3-prototype/parser-test-batch1.json
+100644 3d8605a41635bfa4159b4c7013f424b6044ac39c 0	data/journal1-layer3-prototype/prototype-contract-batch1.csv
+100644 1bf97b6d7864520cf1c3f5992e76396a99b4cf4f 0	data/journal1-layer3-prototype/recommendation-semantics-batch2.csv
+100644 631cf0734558018a06e40584ebfe0c19a324e360 0	data/journal1-layer3-prototype/report-batch1.md
+100644 a7d705199331ef926c91aa68137d6958e49089e9 0	data/journal1-layer3-prototype/report-batch2.md
+100644 779051a7c498302ab295901db2b81d5335ff5d37 0	data/journal1-layer3-prototype/rule-candidate-register-batch2.csv
+100644 527accfbe9c31f6d459475adcc748dc7ba20f3cb 0	data/journal1-layer3-prototype/rule-conflict-analysis-batch2.csv
+100644 f3f7b902049d3ca10186d93fe508e1c35f4dc30d 0	data/journal1-layer3-prototype/rule-evidence-matrix-batch2.csv
+100644 6b76305c12a3ab841882f1e11fd887211f760cb5 0	data/journal1-layer3-prototype/rule-schema-batch1.json
+100644 756fee78a3dfca3663cb73fbfb1f50b8d9f19b3d 0	data/journal1-layer3-prototype/scientific-gap-register-batch2.csv
+100644 bef032781059e840487d450512bf3889894b5bad 0	data/journal1-layer3-prototype/semantic-verification-batch1.json
+100644 6a2f798fdd1926a7c037fc07a5d05e8675ca3941 0	data/journal1-layer3-prototype/semantic-verification-batch2.json
+100644 c03bf4a2d17a68d57f389bfda3ebb631f921ee16 0	data/journal1-layer3-prototype/test-plan-batch1.csv
+100644 de607714bf0cbc07563497fe15080245d0e1970a 0	data/journal1-manuscript-authoring/build_8b1_artefacts.py
+100644 1049c6eebc88faebab23e2b11cbe22971d5c7761 0	data/journal1-manuscript-authoring/claim-evidence-audit.csv
+100644 f7ea29291f3b4ba7a498fcc00c6296167916de82 0	data/journal1-manuscript-authoring/e5-boundary-audit.md
+100644 234baa83b3b92dca6a86a5c968bf1258f9be02e5 0	data/journal1-manuscript-authoring/integrity.json
+100644 5322f2d87eab16ea78ffd20d21d47b7a76e5e594 0	data/journal1-manuscript-authoring/new-prose-audit.md
+100644 3a27e6ff24c66397ad05ceafdbac6ba01fbbc884 0	data/journal1-manuscript-authoring/parser-test.json
+100644 e7b50d8ceaceaa4d112332a5dd9ad7d672da815b 0	data/journal1-manuscript-authoring/quantitative-provenance.csv
+100644 63ede23936643786242f8d1c19c41c69bb5e992e 0	data/journal1-manuscript-authoring/report.md
+100644 7eda7b3271165e40daa2a7a7af73f9547906ea76 0	data/journal1-manuscript-authoring/sections5_8.before.txt
+100644 b9bd12ec6910358382d46410aa2f1087db227a1f 0	data/journal1-manuscript-authoring/verification.json
+100644 96d0bba391d3879abc624664669b8227db98f968 0	data/journal1-manuscript-authoring/verify_8b1.py
+100644 f791c0256ae0bda951bae240de1b56fe7329fc2d 0	data/journal1-manuscript-evidence-sync/blocker-e3-e4-resolution-gap.json
+100644 562c86fed7bf9441fec8ee4298fac1971d8e864a 0	data/journal1-manuscript-evidence-sync/build_artefacts.py
+100644 ac7b18e8f7435133fdd4f93c2a00286ab7672f06 0	data/journal1-manuscript-evidence-sync/build_inventory.py
+100644 7c2ef0879974bc4f772578683111b064215a83a8 0	data/journal1-manuscript-evidence-sync/claim-change-log.csv
+100644 b41cdbe87882563bd671121914d0ff70fea83dba 0	data/journal1-manuscript-evidence-sync/claim-evidence-matrix.csv
+100644 eb449d612279281bf7bdf6c0ae76f44c888ddb74 0	data/journal1-manuscript-evidence-sync/e5-status-audit.md
+100644 7905c3314622870da7ffc229174e28cdf6678225 0	data/journal1-manuscript-evidence-sync/integrity-before.json
+100644 567a7e63afe93f4bb29e00261c9dd904f7f2c89a 0	data/journal1-manuscript-evidence-sync/integrity.json
+100644 3bb4a03f7ff4b97c6a4c74b32e5cf4056dda8c99 0	data/journal1-manuscript-evidence-sync/manuscript-claim-inventory.csv
+100644 c2f4133dda7cc2f7e8e059b0ac52c43c58dec1d1 0	data/journal1-manuscript-evidence-sync/manuscript-diff-audit.md
+100644 8647561e20f8d3f7191f730bc998d783b67f29f2 0	data/journal1-manuscript-evidence-sync/parser-test.json
+100644 f1fecbf320cca1d0c2e33b9060e13b76a6084d31 0	data/journal1-manuscript-evidence-sync/quantitative-provenance.csv
+100644 ba42ff18ad6bc3d920e3d1ac9cc8df8cdafb033c 0	data/journal1-manuscript-evidence-sync/report.md
+100644 79d18839078a1025cd741037c9538d9e63c0e53c 0	data/journal1-manuscript-evidence-sync/verification.json
+100644 e61f9748ed9770b4754cbcbd33fffc34618b87e5 0	data/journal1-manuscript-framing/baseline-hashes.json
+100644 0d7fea7c6cf950d77b2b4539f44ced6f0d118b5c 0	data/journal1-manuscript-framing/citation-audit.csv
+100644 137481633db773468718e55e1335ad8f2ee64c40 0	data/journal1-manuscript-framing/citation-audit.md
+100644 64be877fcb1c8f2d28ee18a769c6a2af2a7c29fe 0	data/journal1-manuscript-framing/compile_references.py
+100644 2549d3ed13d851a71602d6a6ff2c069b63486003 0	data/journal1-manuscript-framing/cross-section-audit.md
+100644 aed3e6de025f14c4cbdb39343f65779ae18571c8 0	data/journal1-manuscript-framing/integrity.json
+100644 c1c8f73e8bd98d3075a19dec9941c9d2fa3ca2ac 0	data/journal1-manuscript-framing/reference-compilation.json
+100644 d6cc0556fa15b72e1d36e973dba7902640ed52c8 0	data/journal1-manuscript-framing/report.md
+100644 36f127cf125ef818cc30f75f2b79c0bdb9618a92 0	data/journal1-manuscript-framing/sections5_12.before.txt
+100644 b6368bbee0f8f9ba80f5720a105b112aacbd0ee2 0	data/journal1-manuscript-framing/verification.json
+100644 929f7e68dd508b1eaf47367bc5126e536359c360 0	data/journal1-manuscript-framing/verify_8b2.py
+100644 fb061cbbd244224e62ce57c088b37e55a5b88f39 0	data/journal1-post-fidelity-plan/claim-status-matrix.csv
+100644 331b70ab3d9e1c62fdd1a50e1dad68cfa5db9390 0	data/journal1-post-fidelity-plan/e5-authority-assessment.md
+100644 c43ba8ec501ba03f75ea02e5fb8ca8c2615166ef 0	data/journal1-post-fidelity-plan/evaluation-dependency-graph.md
+100644 efdc5dd09accdf4a606b4f3d23dbe521bfefb2d3 0	data/journal1-post-fidelity-plan/integrity.json
+100644 5d8072247e3195ac957e893461adcabfb49a8bc2 0	data/journal1-post-fidelity-plan/manuscript-coverage-audit.csv
+100644 2cc93f46ac16795b3817a16b3784ad6a6c784545 0	data/journal1-post-fidelity-plan/next-evaluation-decision.json
+100644 2507cb64383650cf02fc1b24f0b07c16e3434c09 0	data/journal1-post-fidelity-plan/replay-requirement-assessment.md
+100644 3808882dc819200b65f19dd7520d5ddfc794b298 0	data/journal1-post-fidelity-plan/report.md
+100644 b9bbd9e0961977906f6febdc65a1896ec6b47ae1 0	data/journal1-post-fidelity-plan/utility-construct-assessment.md
+100644 746bd3fa2cdea4993e654a46ea982436e38144a2 0	data/journal1-post-fidelity-plan/verification.json
+100644 5d7f2a54502244c2a3594279782eb7129cef2e89 0	data/journal1-reference-standards-closure/baseline-hashes.json
+100644 0b2301af2f1ac8a21ddccee89a750dd520c989f5 0	data/journal1-reference-standards-closure/build_artefacts.py
+100644 497d738d7d17e0906b0c751ec50c9debe9823dd6 0	data/journal1-reference-standards-closure/census-after.json
+100644 5860719f074b39d9a111d24a27c0a405643b6a24 0	data/journal1-reference-standards-closure/census-before.json
+100644 aac0cb22c35ed64c04826c27196c91b9a006d47c 0	data/journal1-reference-standards-closure/census.py
+100644 71c81324be5b03be2233dcec60dec9fdf57ab080 0	data/journal1-reference-standards-closure/citation-support-matrix.csv
+100644 c077848a59378f6a68027f0bf0c05656a276a404 0	data/journal1-reference-standards-closure/diff-audit.md
+100644 473d1594eb7a8fc02ee61ccf5bd0c7ffd1b45589 0	data/journal1-reference-standards-closure/external-source-log.csv
+100644 c77644ec1ff0960d3c7d9fa886c88ae123832a43 0	data/journal1-reference-standards-closure/integrity.json
+100644 fc9f5f3e30603ae0ba78a31c48dff6d2c8b22e09 0	data/journal1-reference-standards-closure/manuscript.before.md
+100644 dcff74aa1414d2cf64d42edce042f9e4de2ad9ef 0	data/journal1-reference-standards-closure/metadata-provenance.csv
+100644 ff4538d91b2f06088c634c60fe168d529b88864f 0	data/journal1-reference-standards-closure/negative-controls.json
+100644 996710c49f38be89c649fb2791b3e20b1ba2d47f 0	data/journal1-reference-standards-closure/negative_controls.py
+100644 eae0dc30f183c7f3d68b74b29cfbf8437ba9e2ff 0	data/journal1-reference-standards-closure/parser-test.json
+100644 104dbc65a2267fff536a445be05d2576a2a020d3 0	data/journal1-reference-standards-closure/reference-metadata-after.csv
+100644 6eca19162602d341ac70d6f3924cbab75313c986 0	data/journal1-reference-standards-closure/reference-metadata-before.csv
+100644 7f18f68c5e6c19e6b87aecdb2eb67e9a12a7cc71 0	data/journal1-reference-standards-closure/report.md
+100644 e45d8f4e957b038740380cc3c38c37431e380abd 0	data/journal1-reference-standards-closure/standards-claim-audit.md
+100644 16479cca307ffa82852e92e2dde7b3003791fc1d 0	data/journal1-reference-standards-closure/verification.json
+100644 70eede7cf217cd8898d6449df03a916663c37b9b 0	data/journal1-reference-standards-closure/verify_closure.py
+100644 c28f02875a01b1a24d2e0c831b7e57244741996e 0	data/journal1-theorem-numbering-repair/baseline-hashes.json
+100644 82893e7d626814e6cd2b13978c0eb088bd886d6b 0	data/journal1-theorem-numbering-repair/build_artefacts.py
+100644 bdbd3d4cadfaca83cab67726b30ec8a62a5cc87f 0	data/journal1-theorem-numbering-repair/census-after.json
+100644 d9b6d96ada899768987d64163679d748fc82de67 0	data/journal1-theorem-numbering-repair/census-before.json
+100644 7cfe1475ae4813f14c435e4a294e669ab2fc040e 0	data/journal1-theorem-numbering-repair/census.py
+100644 b903f392616852828f2726f758c5c3225a0ee3d0 0	data/journal1-theorem-numbering-repair/cross-reference-audit.csv
+100644 78e556aea7d6201315ba4540d2d45a2dd4e16451 0	data/journal1-theorem-numbering-repair/diff-audit.md
+100644 45ab7fa70f43fe4be5f303db8a9706d741913d77 0	data/journal1-theorem-numbering-repair/duplicate-result-audit.md
+100644 6e92c51e56e0d89a76a85fb9b370774d958e795d 0	data/journal1-theorem-numbering-repair/formal-object-inventory.csv
+100644 7ebba892fd5b4d8a1b30e05efaf81a275e823d9b 0	data/journal1-theorem-numbering-repair/integrity.json
+100644 09e7696d02e6400181147683e060ff34b0fedcd8 0	data/journal1-theorem-numbering-repair/manuscript.before.md
+100644 491555c116086d3359ba035d9af8b6410f50d32e 0	data/journal1-theorem-numbering-repair/negative-controls.json
+100644 bb5a22c29274791c0d0e1c257b4655c604a4ba76 0	data/journal1-theorem-numbering-repair/negative_controls.py
+100644 18d450b4489e3acea2b0afb55a05808f555a5145 0	data/journal1-theorem-numbering-repair/parser-test.json
+100644 9c0be28ada24195208f60303e66cee6006f36fc3 0	data/journal1-theorem-numbering-repair/report.md
+100644 220f3a0a9d6545a4fa771085ef8d70950b763808 0	data/journal1-theorem-numbering-repair/verification.json
+100644 5244ff9f137a1eb6321b1ab0d7bd4de602882fab 0	data/journal1-theorem-numbering-repair/verify_repair.py
+100644 46486e2d1ac9e03a104d7b04f5851df5d2b10b5c 0	data/prediction-register.csv
+100644 719711900556f4f6c42d26a2a4b7787b7892bde6 0	data/publication-consistency-audit/audit-table.csv
+100644 7307eb9e0eaf535772828011e44744a992056189 0	data/publication-consistency-audit/build_stop_evidence.py
+100644 6b2a5f4877fdca44397f5f0611e249c33138593e 0	data/publication-consistency-audit/file-inventory.csv
+100644 58137783cd81dedf31ded1723b6f8a42f73fd3dd 0	data/publication-consistency-audit/integrity-after.json
+100644 58137783cd81dedf31ded1723b6f8a42f73fd3dd 0	data/publication-consistency-audit/integrity-before.json
+100644 8437e778f43674d277cd2598026588c58e60d096 0	data/publication-consistency-audit/integrity-result.json
+100644 87edf2da27ade43270ecb5d1b5abdd04ec5f1849 0	data/publication-consistency-audit/quantitative-coverage-queue.csv
+100644 7d252c0418682d631a6dec289565e01f578bce33 0	data/publication-consistency-audit/resumed/audit-table-continuation.csv
+100644 e977d47d6f120ecb91a3ab7385266812c015da35 0	data/publication-consistency-audit/resumed/authorised-resume-delta.json
+100644 15f77acad5ca2d9c7fc37a8cedb713a1fa3dc6be 0	data/publication-consistency-audit/resumed/coverage-summary.json
+100644 7601a50fc4d8826b047a54d0af105f3db0d4a4ed 0	data/publication-consistency-audit/resumed/edit-log.json
+100644 d61e2397f4901b79ffcc1497d3df24aebe7e5859 0	data/publication-consistency-audit/resumed/file-inventory-continuation.csv
+100644 773120e5e4b13d15a5da068d248c4106a2f6b31f 0	data/publication-consistency-audit/resumed/integrity-after.json
+100644 ef21b9780ac17a1070585e381d22c8756ea56f4c 0	data/publication-consistency-audit/resumed/integrity-before.json
+100644 2bd0712a330bad003f03f385f3893746135bb894 0	data/publication-consistency-audit/resumed/map_coverage.py
+100644 c08ed635f79d2e3d1ade5841fead669d8952ff9c 0	data/publication-consistency-audit/resumed/quantitative-coverage-mapped.csv
+100644 a44a25d05fc3978abc57eded41603ccb127846bb 0	data/publication-consistency-audit/resumed/result-source-index.csv
+100644 63e6e8bb72dd8624c30edfdcaca4f04d57c9c743 0	data/publication-consistency-audit/resumed/verification.json
+100644 992d63b88db22cf49b246ba655c9c698a74bf0df 0	data/publication-consistency-audit/resumed/verify_publications.py
+100644 5daa3512f83b0b80978452e0041070615c935a0c 0	data/raw_marine.csv
+100644 380a4044f7e6c4567f773fe10635005848a43552 0	data/raw_marine_era5_sea.csv
+100644 933dccb05e706c2c75229b3441bacfda69bab773 0	data/raw_marine_mfwam.csv
+100644 b7315013f6e630d0b5c61ec0be071813436a9b10 0	data/raw_rainfall.csv
+100644 990d9bc585b9658d148ef7aa30170afdda650f8b 0	data/raw_tide_marea.csv
+100644 95f66372ef81dbba5873e8c50effb1174aeb3135 0	data/raw_weather.csv
+100644 12812051be824c36d2db644f0b118f31d94c8e55 0	data/raw_weather_sea.csv
+100644 7238ff3e8c1c9e1e2eb5c935c84db7b8c8b1475e 0	data/solar-citation-closure/claim-source-matrix.csv
+100644 4008bb5ee492e673083c31260bfe1dc9c12a7538 0	data/solar-citation-closure/equation-source-map.csv
+100644 862d20d5d175ad0227066a58030e9127cbfdaeaa 0	data/solar-citation-closure/integrity-after.json
+100644 ad29edc9328fcef943e0c4bf61d8efe6c8feb2aa 0	data/solar-citation-closure/integrity-before.json
+100644 97ece1b07444e6df734dbe611cec2e5d4f1ff903 0	data/solar-citation-closure/malaysia-source-search.csv
+100644 85037b03bca1b3e553ea83ea95a8f6a89c00806c 0	data/solar-citation-closure/noaa-simplification-check.json
+100644 eb2d849f6f8aebc7e231d3812626629a36a8c7b3 0	data/solar-citation-closure/publication-solar-audit.csv
+100644 169527d222215962a505968b91f5682e2e80ba09 0	data/solar-citation-closure/validation-check.json
+100644 eb64291f0bec576dbe6b8a708ab6961875975777 0	data/solar-citation-closure/verify_noaa_simplifications.py
+100644 0b5ae32f7a945f617396a45d5db313deccdb5116 0	data/solar/solar-boundary-audit.csv
+100644 d2d05382d7989f283d28088f0b7a54cf7b1653d1 0	data/solar/solar-events-daily.csv
+100644 66cc2435e77d6db0e66dfe7c372c2d9158a48eb9 0	data/solar/usno-validation-2026-09-08.csv
+100644 e636b9badc51e1e21d0a7b7f4fdb4119988aa9f9 0	docs/MASTER_LOG.md
+100644 bf5a920db534f590256f0f22eaf26e20c6b91a32 0	docs/admin/part-i-student-report.md
+100644 201e7d553c5fb506052ecfe1c0c6f31ff8098a0a 0	docs/admin/part-ii-research-goals.md
+100644 588e32452da2fe1eca11efae5e30d95a96973d4e 0	docs/analysis/SESSION-HANDOVER-2026-09-21.md
+100644 e22a0f76511414a9ff4ce63bb6238baa23c6a4ab 0	docs/analysis/aai-2026-citation-evidence-lock-v2.md
+100644 f54d071b019cd9d5d190dd15e4a2603dd9b68cf2 0	docs/analysis/aai-2026-citation-evidence-lock.md
+100644 da623fd1a4b95a47664f3c83a47afaa37994286d 0	docs/analysis/aai-2026-locked-research-chain-patched.md
+100644 f84b60ba31af03be9d61e47f005fa8afca6c6c63 0	docs/analysis/aai-2026-locked-research-chain.md
+100644 d8a61da3de37f4478f621f4b01ab40eb10c93d45 0	docs/analysis/aai-2026-manuscript-architecture-patched.md
+100644 a7af6a9214d1d560b8a3970ce517b815198da93b 0	docs/analysis/aai-2026-manuscript-architecture.md
+100644 0b604a0d3cb86705550722f51e62f33cf5618e75 0	docs/analysis/aai-2026-pre-draft-consistency-check.md
+100644 6608619f2a2e47ba0396da926ac5c1685e12fc72 0	docs/analysis/aai-2026-precision-patch-report.md
+100644 00593d65a4e0547116636f411f266fa3d6907108 0	docs/analysis/aai-2026-threat-verification-v1.md
+100644 c8de19e59faa3317458cac6c726bd27297305351 0	docs/analysis/aai-2026-threat-verification-v2.md
+100644 18e28e9f19e4e25882720bd4a6f536e2c996bfd4 0	docs/analysis/aai-2026-track-fit-analysis.md
+100644 093082ad2ab32bcf1975a791d5fab3f0dc1b423a 0	docs/analysis/aai-2026-track1-discovery.md
+100644 8f63df88b40e15e546944c6847578fd188f33666 0	docs/analysis/aai-2026-track3-discovery.md
+100644 14ef4963b81300b4d1a6da55311614d83fc6fc6a 0	docs/analysis/ai-detection.md
+100644 15e243cb517f8b24adf9644a816a0554bcb2d77a 0	docs/analysis/amict-conference-rebuild-readiness-analysis.md
+100644 f78354d31d053bb379fe3f13032d20f8cc54764b 0	docs/analysis/amict-contribution-freeze-v2-readiness-analysis.md
+100644 fca4a7417028d521c5bacb4c24a61ed20852311d 0	docs/analysis/amict-manuscript-v4-readiness-analysis.md
+100644 7c9e5ce8d0e5ee49bd36ae0af849482ac71cd434 0	docs/analysis/amict-post-draft-audit-readiness-analysis.md
+100644 fd70de300b1001b4cfd9fe58b340e9c1f2aa9e77 0	docs/analysis/amict-pre-format-proofread-readiness-analysis.md
+100644 45cef305bc4dd6207be00c81eaaf9ddf8d54d23e 0	docs/analysis/amict-rq-narrative-freeze-readiness-analysis.md
+100644 f8dcf7285bb453a7e55139db1ae1a7dc283d1857 0	docs/analysis/amict-source-validation-readiness-analysis.md
+100644 f792696090999a0c914c27be7094fdd005089fd5 0	docs/analysis/canonical-revision-report.md
+100644 6641a0d8e9fde35e1a772ab4736f546e0ef061a7 0	docs/analysis/content-audit-check2-plan.md
+100644 0f9babf3a8a044ca69a293a0fe64f54b9a983931 0	docs/analysis/content-audit-check3-analysis.md
+100644 f243581bbedea32235a97fe1b2b8047de29ad89b 0	docs/analysis/content-audit-check4-analysis.md
+100644 94764f7634ead180e63fbeac9d3cf5b31a0f80cc 0	docs/analysis/content-audit-check5-analysis.md
+100644 e02b60b0da4edd0a1e4adff4bb54a478b3344be0 0	docs/analysis/content-audit-check6-analysis.md
+100644 b58c19d957c8cb9b10681f058bc098c2bb902b46 0	docs/analysis/experiment-report-delta-l2.md
+100644 cc7c3637e44c754146250fbba38260ef6c68ce32 0	docs/analysis/experiment-report-delta-l2.pdf
+100644 ad24bb0833287c3fcda889200d9c4bcb5f779f72 0	docs/analysis/final-novelty-stress-test.md
+100644 50bd2fcfe169db439ec1fdf17522e22a614b1ab3 0	docs/analysis/final-research-chain-lock.md
+100644 00be0febdcfe17407ca887307b88ccbe921784d9 0	docs/analysis/g3-literature-falsification.md
+100644 aecb27b2fb29049a17e9aa99acd67c15e6c34668 0	docs/analysis/graduated-advisory-safety-novelty-assessment.md
+100644 7bdef3a795a790ba6bc7d13c93b754547bc5e857 0	docs/analysis/open-issues-log.md
+100644 14acdc167dfa1c597fa36e9f2966d2287d58c42d 0	docs/analysis/primary-source-verification-audit.md
+100644 f2f39595f20392c0da90ba9f2377c89b0353b597 0	docs/analysis/research-chain-lock.md
+100644 fb7f23be0e3d3eac74b6fbf297a40b92e8889b9f 0	docs/analysis/rq-finalisation.md
+100644 81912704254fe97fdd00e966a3862a2fb4f37243 0	docs/analysis/synthesis-shamsujjoha-alignment.md
+100644 54d27df5a8d79ce2abc46c90155d0cbab3cbd5a0 0	docs/analysis/threshold-sensitivity-analysis.md
+100644 a8a7bcd071875f2c2d5551bf8421be3dd0d80837 0	docs/analysis/v5-amict-discovery.md
+100644 40cd0540010057126a17ae53a965b2275f2608e6 0	docs/analysis/verification-flehmig-shamsujjoha.md
+100644 13d76c2bfb361a6483ea0ea9c0f175ed97b7d013 0	docs/analysis/viva-qa-novelty-problem-gap.md
+100644 27c87d2a7e8e7040078ca56834866e30205ffef0 0	docs/canonical/CHANGELOG.md
+100644 0e2da7e0b8576019aaaa2ee908e296729d171422 0	docs/canonical/appendix-c-formalisation.md
+100644 9626ae39204e5224cc78a36ae7c600fee2ecf85e 0	docs/canonical/approval-report-sdr-001-2026-09-08.md
+100644 211109fea1f1b5d69f8f222fd9f412d9f16c49fb 0	docs/canonical/architecture-illustration.md
+100644 a62ef06e0a02aabfd8c43bc669a5e971750a01c8 0	docs/canonical/cause-taxonomy-audit-checks-2026-09-08.json
+100644 21b10afaafa0e97ccac3b9cfcea9703086e9fe35 0	docs/canonical/citation-notes-map.md
+100644 9ed03142c9d6f41645844a59a3ce3d0613fffa3e 0	docs/canonical/cleanup-report-c0-solar-provenance-2026-09-08.md
+100644 99a782b0097a3f862cd98fdf19eaa8bc0c2b445d 0	docs/canonical/cleanup-report-cause-taxonomy-2026-09-08.md
+100644 711a30ec2eb97c3846f68f480a07f513b0e1014b 0	docs/canonical/cleanup-report-unsafe-semantics-2026-09-08.md
+100644 0df34a8bb2a592003800385be98ef74f6e0b710f 0	docs/canonical/data-provenance.md
+100644 09ffe0f45c01c64d9b89a2b1ccd53a21a6b87ecf 0	docs/canonical/decision-record-empirical-first.md
+100644 7d28e74871dd5066814d9f9cd35a2b0af247f0ce 0	docs/canonical/discussion-notes-governance-gap-precedents-and-formal-foundations.md
+100644 8725238a7b6669e3432115f338ed5f44a2183de2 0	docs/canonical/empirical-findings-2026-09-06.md
+100644 85a7cc5505efd819ce515ec7f889374691e5929d 0	docs/canonical/evaluation-design-rq4.md
+100644 36adbe32bb3500477f4db7acd7f0e6325e0fe9ca 0	docs/canonical/finding-bottom-semantics.md
+100644 0d2980625bad48a91c017a73c4fc3ca7a90dfcc0 0	docs/canonical/finding-cause-taxonomy-audit-2026-09-08.md
+100644 af663028ed923476520c8a9166e8674be33a0e8e 0	docs/canonical/finding-gt-evidence-closure.md
+100644 34cfbfeb273f4a87eb84c8e6abe2d7164b555e34 0	docs/canonical/finding-gt-operational-semantics.md
+100644 2b7576048af1dc802a58f775841751e48573eeb9 0	docs/canonical/finding-gt-provenance-audit.md
+100644 5361c162fefff83eda63df4efb7b7365df006c6f 0	docs/canonical/finding-gt-sensitivity-analysis.md
+100644 1afbaf6ca0eb9bda74054a3bbd59fafb9900425b 0	docs/canonical/finding-met-hydrodynamic-gap.md
+100644 75df0537925f1e405087a25ceef51b4b87a11abc 0	docs/canonical/finding-met-lower-boundary-gap.md
+100644 e9ecdab730e55c54ee6eb632c5a2ef8c6cd22b12 0	docs/canonical/finding-sdr-001-readiness-audit.md
+100644 e34e3b69adb8307ad02bbdcf30874ea4b19eedb4 0	docs/canonical/finding-unsafe-semantics-audit.md
+100644 d9449e0c00e21c5945591e42933ce6488edcaf0b 0	docs/canonical/justification-layer3-enforcement.md
+100644 a43650e22e4c594e4dd770a80cf3376c51f5f556 0	docs/canonical/master-coding-table.md
+100644 23a36998d52c085beeaccff71865a1e03de3957d 0	docs/canonical/paper-review-synopsis.md
+100644 248ef2998e8bf05bf95fb5e96f58acf18c1a6a84 0	docs/canonical/paper-review-synopsis.pdf
+100644 70c91cad2f8315b0034227f89cff35bdfdf1ec0d 0	docs/canonical/report-appendix-c-gt-totality-sync-2026-09-09.md
+100644 1285540b7e9771011e83b8db1ca5793cfa63a103 0	docs/canonical/report-appendix-c-rainfall-signature-sync-2026-09-09.md
+100644 addea6fed7dd0f909db81d5670c96fe50e25305d 0	docs/canonical/report-c1-c2-c3-solar-reproducibility-2026-09-08.md
+100644 42b7218493e332bd08a81c59e539b42aca646d24 0	docs/canonical/report-c2-closure-2026-09-08.md
+100644 5f6cc327da5d3985d34dcefaa9e9de17d428a290 0	docs/canonical/report-c4-closure-2026-09-08.md
+100644 595c5065e5bc0010045b5830605fc390ed3fd4b9 0	docs/canonical/report-c5-closure-2026-09-08.md
+100644 2596218cef235ef779f9d3b6674bf72f08b169bc 0	docs/canonical/report-c6-closure-2026-09-08.md
+100644 4e436c3082752c36c842b91d3444a91010a0ee08 0	docs/canonical/report-c7-closure-2026-09-08.md
+100644 2ac77fdf9388ea561090bd95aebf8ab49c423a1a 0	docs/canonical/report-c8-migration-2026-09-08.md
+100644 61521e6f1743fb252f265f73e38600fea3910d15 0	docs/canonical/report-canonical-repository-drift-sync-2026-09-09.md
+100644 7166b16e0c8fba2944c6cf741db85647f68527d8 0	docs/canonical/report-conference-reviewer-audit-2026-09-09.md
+100644 47574409dc3e938ad344f80daab716f7b12cdea6 0	docs/canonical/report-hardware-cost-provenance-2026-09-08.md
+100644 3f070863d0f5017b15504dbc1ec24a4ed923f58e 0	docs/canonical/report-journal1-canonical-consistency-sync-2026-09-09.md
+100644 bc4cec73f9a2f94f1c15cf288e30bea295e98458 0	docs/canonical/report-publication-consistency-audit-2026-09-08.md
+100644 da7c110606acdcb4ebbe0ad644b990d69cf96f61 0	docs/canonical/report-publication-consistency-audit-continuation-2026-09-09.md
+100644 8ea09f5f2973b4ac46fda60ad62abf6688a61435 0	docs/canonical/report-solar-citation-closure-2026-09-09.md
+100644 4760eb78afebfe325f11a997c3e51ab90df36d37 0	docs/canonical/research-alignment-table.md
+100644 d332b8c9f79f2aa0254a05831d823645e8dd5840 0	docs/canonical/review-protocol.md
+100644 1203199a3ecb84d6ef9b748127baa3bb02ef7f89 0	docs/canonical/rq5-study-design.md
+100644 899aa398891eb98f7f7a4c988b432799e9020534 0	docs/canonical/session-log-2026-09-06.md
+100644 2e73fde7f4d6509d5ab5f1d167b1b24283798d46 0	docs/canonical/session-log-2026-09-08.md
+100644 b959b96b30dcb9cf5c0c203613a188410b873dbf 0	docs/canonical/traceability-table.md
+100644 fd461643a9f9e695389f519957612a04f87999ce 0	docs/chapters/archive/research-proposal-final.docx
+100644 81de9c5dd0bfa1c373894fa27fe17b11ceed36d9 0	docs/chapters/archive/research-proposal-v3.md
+100644 583d0460b8d95913ecdfcea7fe817deaf546acee 0	docs/chapters/chapter-2-literature-review/v1-initial-draft.md
+100644 0060c75aa2aa67fb057c28f125adbf6f62523a57 0	docs/images/architecture/graphic_architecture.png
+100644 dab683435def1a4f6786acbbfe3a25e2168eb403 0	docs/images/architecture/proposed_diagram.png
+100644 5b19ca5361ca8cfdcd1b59acc3059076d3884e34 0	docs/implementation/data-source-met-malaysia.md
+100644 e96b6c574393ef5981aec8f6c7517a8457d7e551 0	docs/implementation/dataset-label-derivation.md
+100644 6fef7f719738d69eb3d79d09d7565d77404b25c8 0	docs/implementation/extraction-prompt-methodological.md
+100644 0bc884a28efa07ab4cb9603beccf3c1da4c14585 0	docs/implementation/extraction-prompt-search-methodology.md
+100644 48619d405bb52eb32977644ba4789c811f162328 0	docs/justification/advisory-scope-restriction.md
+100644 3f5d0beccc2b471c4f2ddda9df92865d0086f5ac 0	docs/justification/ai-necessity.md
+100644 f9222d2a0661f650155511e5d7b09233f381c522 0	docs/justification/architectural-comparison.md
+100644 777e1b8972829d563e24739009e916893d3f925a 0	docs/justification/architecture-differentiation.md
+100644 a48ebfdd361ac7fc7452cee5f255cbc53e0e1555 0	docs/justification/big-questions.md
+100644 8d00a38b8ded478bf04624544717eec69af250be 0	docs/justification/binary-governance-external-evidence.md
+100644 11fb4a8b224ed09562c78c3c028c4da60b38a1fa 0	docs/justification/caution-mode-operation.md
+100644 9e3a75617556eb556904d01b1f42a7c5ea46879c 0	docs/justification/coding-dimensions.md
+100644 9d2c1865276bcfdd5efbc9ec28d63caaae941de8 0	docs/justification/contribution-characterisation.md
+100644 29af6e393989ba987d85497f84e037f42a05fc06 0	docs/justification/environmental-state-governance.md
+100644 c7449890072e9e230e24e8c728a0da172094ed92 0	docs/justification/formal-model.md
+100644 c4b2bd570833160c0429546240dd33672ffb9feb 0	docs/justification/literature-review-methodology.md
+100644 bd89e7827c6398bfda4e3a19c866ee6081a6fc1c 0	docs/justification/low-resource-environments.md
+100644 0673d426031205f377059e1742c9b8e942cf7c90 0	docs/justification/novelty-gap.md
+100644 188aa6e6b990c4f68f3f355902ad708b5e3cd895 0	docs/justification/rainfall-intensity-mapping.md
+100644 067f91dc70a7ea1fb593a9748e7fd51af8ce5a1b 0	docs/justification/safety-state-design.md
+100644 54fc1eb5db2c966b5750c1c0e837a563d515016d 0	docs/justification/socio-technical-evaluation.md
+100644 a92b26a904deac414895a89a0597e17a855ef37f 0	docs/justification/three-states.md
+100644 9cc7d5c58610fcb5d5a76f32c08597ff78382052 0	docs/justification/unified-governance.md
+100644 756bef9fc49e079ac8f336207ac1258c03c34fb6 0	docs/justification/viva-formalisation-architecture.md
+100644 6ac750d8d8c3cc5905e4d1b83c4ff40b92457024 0	docs/obsolete/Architectural Layering Design and Graphic Representation.md
+100644 f52c41d625e3ca13dfc1e94f658bc54f78df3635 0	docs/obsolete/architectural-layering-design.md
+100644 e15942a52111ac7dd2ad9e8b31ae3acbcbb9e686 0	docs/obsolete/architecture_graphic_final4.html
+100644 a94d194ad69bc655842a8150a575c8a71c85d444 0	docs/obsolete/research-proposal-draft.md
+100644 b0b9b6aa0b32bb2a748312ebf98f18a2faf7c4eb 0	docs/obsolete/research-proposal-v2.md
+100644 ec4bcc6225f6723d64fb0aa6caaae651186993b3 0	docs/obsolete/research-proposal.docx
+100644 bb3d19c4b31b15f6743a49a852fc67ca8537aad9 0	docs/obsolete/writing-skill.md
+100644 6775e7e1f33a5a0c7b90f10227f6ef454f537864 0	docs/reference/caution-state-technical-novelty-ref.md
+100644 2f29e44b625b9074f31ac7a0d0f44b34c3d6e0ff 0	docs/reference/citation-audit-report.md
+100644 31331566099cea12ade99fbbaa6aba3016031ada 0	docs/reference/comments-1.md
+100644 5aaf5b71882bf02350d5f3cf7ed8ac1e60e08e4f 0	docs/reference/explainer-per-component-classification-functions.md
+100644 a88bb79ad6046985927c05cad7270172ebd8a39f 0	docs/reference/improvement-plan-1.md
+100644 4d8a5dab92ce7245c828888f00b92bb192d4a7df 0	docs/reference/instruction-plan.md
+100644 2ea484c53eea460aa9e8d2b1352c484465703c57 0	docs/reference/literature_review_improvement_plan-2.md
+100644 d4429435e6ac7663e0e9eb451e22e3f97ce4a157 0	docs/reference/paper-reference-list.md
+100644 3ad2673df6ee209476f82d68731677938927b346 0	docs/reference/research-improvement-plan.md
+100644 c0533b13c3c8919b6f4703d62d0ed34592060e7a 0	docs/reproducibility/aai-2026-count-attribution-verification.xlsx
+100644 3f9847ba3d73de8ed79f1743a0f0bf73273b863d 0	docs/reproducibility/aai-2026-final-count-attribution-verification.md
+100644 6540143b03d3041674c01894e61e70b0cf58de76 0	docs/reproducibility/aai-2026-manifest-verification-report.md
+100644 16a711f03f958c207b175d4bca88e6f45ce4544b 0	docs/reproducibility/aai-2026-reproducibility-verification.xlsx
+100644 d3b8379315684868f1c1fd906bb8eda0501fea29 0	docs/reproducibility/aai-2026-reproduction-guide.md
+100644 d4a2db9626c7941aa3fb833b6c1b9a115b13e1c7 0	docs/reproducibility/aai-2026-sensitivity-verification-report.md
+100644 c89d410964b0cf0b9ce9d455fbaba074102229d8 0	docs/reproducibility/aai-2026-v3-envelope-endpoint-verification.md
+100644 b7888e086ef57dc3292e0cf9f7b7e8a3194d4f8d 0	docs/superpowers/plans/2026-04-01-research-commands.md
+100644 27777da8abada1aff8556723b1ed7b38793fb6fd 0	docs/superpowers/plans/2026-07-16-ipsci-paper-v4-revision.md
+100644 9041863be48b8aa7175e8d5c738aa590e481983e 0	docs/superpowers/plans/2026-07-22-v6-restructure.md
+100644 3b9815c506f670988309b60da66028e891fff24d 0	docs/superpowers/plans/2026-07-25-v6-symbolic-ai-framing.md
+100644 e63246140b398e6c5176b5a71456eab50a1dbea1 0	docs/superpowers/plans/2026-09-06-formal-model-and-evaluation-realignment.md
+100644 0cd53218e34f1caccf583923f59bf3a6a2398414 0	docs/superpowers/plans/2026-09-06-search-and-selection-protocol.md
+100644 6f6011e8d65375c772502cccac9a82939c18ddb6 0	docs/superpowers/specs/2026-04-01-research-commands-design.md
+100644 39308357664ef057940925057cc078c358d169f7 0	docs/superpowers/specs/2026-07-12-docs-organization-plan.md
+100644 02ac0fff68df788df83d234242b52df98edc58e2 0	docs/superpowers/specs/2026-07-12-migration-plan.md
+100644 782b880bf4e2d71a7b4c5dec20fef56dc346bf60 0	docs/superpowers/specs/2026-07-25-v6-symbolic-ai-framing-design.md
+100644 2588aa020ab1d71484d04e59725ee34146ffe8c0 0	docs/superpowers/specs/2026-07-27-amict-compression-design.md
+100644 3a976db46779f1a3316800357dea3dfa994b5c10 0	docs/superpowers/specs/organize.md
+100644 da3f47f7d5babf55c53d2d3db7645ace4807e35c 0	"docs/tasks/AMICT CONFERENCE MANUSCRIPT V4 \342\200\224 EVIDENCE-LED SIX-PAGE DRAFT.md"
+100644 f0bc7447ee9f4e87e2cee2b383ace527e24e0597 0	"docs/tasks/AMICT CONFERENCE PAPER REBUILD \342\200\224 ARCHITECTURE TO EMPIRICAL EVALUATION.md"
+100644 b44a64a1dff27f42ce7b7eea53560d040d10cfa9 0	"docs/tasks/AMICT CONTRIBUTION FREEZE V2 \342\200\224 POST-NOVELTY REPOSITIONING.md"
+100644 b3e4804016b542cbb838fa6e11eb755b90841058 0	"docs/tasks/AMICT MANUSCRIPT V4 \342\200\224 POST-DRAFT SCIENTIFIC AND REVIEWER AUDIT.md"
+100644 b4816ed4490b8e80ce1a41b4419ca0120ec462b4 0	docs/tasks/AMICT NOVELTY CORPUS VALIDATION AND SOURCE INTEGRATION.md
+100644 54a834f1878fc0e43239d1f2209d7158c86a95ec 0	docs/tasks/AMICT RQ REDESIGN AND CONFERENCE NARRATIVE FREEZE.md
+100644 2242f5d204b447fd57cf0c5edd0e46e6cbb98353 0	"docs/tasks/AMICT V4 \342\200\224 FINAL PRE-FORMAT MECHANICAL PROOFREADING.md"
+100644 8d874a500987dbeed5b3d9a6a7634a1c92c771be 0	"docs/tasks/DEFERRED MANDATORY TASK Journal 1 Evaluation \342\200\224 Batch 7B.md"
+100644 9f5fe89615b31b53034ba6c6b1241c6de0c49d88 0	docs/tasks/JOURNAL 1 ALGORITHM SPECIFICATION BATCH 1 repair.md
+100644 64bcd07c6dffcd529d3f4c048c48e16d57a8a3e2 0	"docs/tasks/JOURNAL 1 EVALUATION SPECIFICATION \342\200\224 DOWNSTREAM INSTRUCTION RESIDUE REPAIR.md"
+100644 c0796f95c88326d2128da8b2a1072dfaa1e304d6 0	docs/tasks/Journal 1 Algorithm Specification batch 1.md
+100644 00c44b71fc19311521dd01fe3eefa01ba09aadf4 0	docs/tasks/Journal 1 Algorithm Specification batch 2.md
+100644 6dfbc5ae6ef82b7541fb146fcd8854f3ce35a03c 0	docs/tasks/Journal 1 Algorithm Specification batch 3.md
+100644 f59613a3c8425b6d236b2131560f6dfa65a76098 0	docs/tasks/Journal 1 Algorithm Specification batch 4.md
+100644 a004f4138983a5c5437f51ea538d6fd659be4227 0	"docs/tasks/Journal 1 Algorithm Specification \342\200\224 Batch 4 Repair.md"
+100644 7eed8f24b3ad37e5e1a651e68f29ce00f893a2c6 0	"docs/tasks/Journal 1 Evaluation Batch 6 \342\200\224 Post-Fidelity Evaluation Sequencing.md"
+100644 643b0b268053e1b4b1a2165878c6a2dbbe12a8a3 0	"docs/tasks/Journal 1 Evaluation Batch 7A \342\200\224 E5 Benchmark Harness.md"
+100644 8d6fa281ccd9c214e7908c50fcf3832b8505fbe4 0	docs/tasks/Journal 1 Evaluation E3/E4 Resolution-Sensitivity Authority Consistency Micro-Repair.md
+100644 14db4a858659d3da9b0d8d6973de43ddd5bdfdf0 0	"docs/tasks/Journal 1 Layer 3 Prototype Batch 3 \342\200\224 Governed Core Engine Implementation.md"
+100644 0dfa8349f9a6ae5bd8a7c9a93d5dc600080d0e39 0	"docs/tasks/Journal 1 Layer 3 Prototype Batch 4A \342\200\224 Executable Rule-Set Authority Resolution.md"
+100644 0ab6b946afeb48ac3c266e3afdd09ab4b7034dd5 0	"docs/tasks/Journal 1 Layer 3 Prototype Batch 4B-1 \342\200\224 Canonical Layer 2 \342\206\222 Layer 3 Interface Amendment.md"
+100644 347fc9867d3cf2aa824cd09f54e3b20e1ecf32da 0	"docs/tasks/Journal 1 Layer 3 Prototype Batch 4B-2 \342\200\224 Governed Component-State Interface.md"
+100644 8ac2532a9a9d22a94c2e5ab069a02f1a0aa91ac3 0	"docs/tasks/Journal 1 Layer 3 Prototype Batch 5 \342\200\224 F1\342\200\223F3 Reporting Consistency Micro-Repair.md"
+100644 ca218bd7e6907c7be8f85c21983705140ba75260 0	docs/tasks/Journal 1 Layer 3 Prototype Batch 5.md
+100644 541434fdc9148c2cc26f463c7a7f0d3e5508c36c 0	docs/tasks/Journal 1 Layer 3 Prototype Implementation batch 1.md
+100644 6275949f9dfd9eeb95fe921d38b5b3c1a440feda 0	docs/tasks/Journal 1 Layer 3 Prototype L3 resolution.md
+100644 e6d429e90a5e4dfdc0d1c03246202e712158c9d8 0	docs/tasks/Journal 1 Layer 3 Prototype OPEN-L3-2 Algorithm-Boundary Taxonomy Micro-Repair.md
+100644 497231735f6507a43e9f5a923a1994a18c46f5bb 0	docs/tasks/Journal 1 Layer 3 Prototype OPEN-L3-2.md
+100644 d9048b3029ed5637d148c436c74146c665199cf1 0	docs/tasks/Journal 1 Layer 3 Prototype batch 2.md
+100644 6717b59a0196e7b4d91305053af3ee62e470e5a5 0	docs/tasks/Journal 1 Layer 3 Prototype final authority final repair.md
+100644 a7ff6ec2923d2f3e4ef9916e210411ef97959418 0	"docs/tasks/Journal 1 Layer 3 Prototype \342\200\224 Batch 1 repair.md"
+100644 eff21b027fbb31e35b4526d68d8aca35a2ca63fc 0	"docs/tasks/Journal 1 Layer 3 Prototype \342\200\224 Batch 2 Repair 2.md"
+100644 23a6d7edd1ae465f1092e38888d703d1b51bf3e3 0	"docs/tasks/Journal 1 Layer 3 Prototype \342\200\224 Batch 2 Repair 5.md"
+100644 362961850955260ec98fb198c4ede4cb324d5aff 0	"docs/tasks/Journal 1 Layer 3 Prototype \342\200\224 Batch 2 Repair.md"
+100644 c78c24b82c102691277c74a9bfe7eb5071b4ac2f 0	"docs/tasks/Journal 1 Layer 3 Prototype \342\200\224 Batch 2 micro fix.md"
+100644 4305ef113c2784d92922d78e41f08450ee1453de 0	"docs/tasks/Journal 1 Layer 3 Prototype \342\200\224 Batch 2 repair 3.md"
+100644 33339824fce94b4086ded461485f6df35995ac0e 0	"docs/tasks/Journal 1 \342\200\224 Batch 8 Manuscript Evidence Synchronisation.md"
+100644 47360ca1c3fbf62861b40e963c835f4d77cf07fa 0	"docs/tasks/Journal 1 \342\200\224 Batch 8B Evidence-Grounded Manuscript Authoring.md"
+100644 069d016edc7f659b0fc7fe76f4e94654525a8cc8 0	"docs/tasks/Journal 1 \342\200\224 Manuscript Theorem and Definition Numbering Consistency Micro-Repair.md"
+100644 160bd154e352ddf854135b94380e286f01c7af0b 0	"docs/tasks/Journal 1 \342\200\224 Reference Metadata Completion and Standards Citation Gap Closure.md"
+100644 c607c4a9ffc0d094d9a7fca0e5150e43f19aa22c 0	docs/tasks/Journal-1-Evaluation-Specification-Alignment.md
+100644 5a75e9a3b1fc0b083351e38084eea15b7511b64b 0	docs/writing-plans/plan-chapter-1-introduction.md
+100644 b02d1b3522dde59ffd5ec4810b33988542189c48 0	docs/writing-plans/plan-chapter-2-lit-review.md
+100644 134cc2ed875c43525e7282383d2120c7384ddf9b 0	docs/writing-plans/plan-chapter-2-structure.md
+100644 f3562adf953e2f857cac186ee5b07cdd9ddef27a 0	docs/writing-plans/plan-layer3-model-type.md
+100644 58f5186fbee58f227f9a99e8d426c076cb68fb52 0	governance/__init__.py
+100644 b321378228f688ccda9a6b04412697451a7e1452 0	governance/advisory.py
+100644 8a5925c49207371b623f578242d3ed65f608d2f0 0	governance/canonical_rules.py
+100644 efdad4b4e24ca3c71ec9010067ca209fe2719e47 0	governance/fidelity_trace.py
+100644 2b4a0fd1f58984dd91f8b65bdc1f86b2ab82a48f 0	governance/reasoning_engine.py
+100644 b82e78f9cad2c5c12b2b63785afcea3e351e96ca 0	governance/reasoning_episode.py
+100644 7ae8ee44d3af5f7e279924dc90ddfbfaf24d630a 0	governance/rule.py
+100644 b4f9443877aa8254561d91ae4afe07c4936fddb6 0	governance/rule_repository.py
+100644 b4c5b7f89e446a9e5b4c57776203197a0fb92da8 0	governance/rule_set_provider.py
+100644 8bc2937ea3bc6af16ebc3d30be7215d6cb6bc1a3 0	index.md
+100644 09b710cec515e0360e138b9ab7db0178b18229df 0	journal1/evidence-review/J1_P0_RECHECK_v0.1.md
+100644 e0857cbdba7501bb4d275d2c921b86345c8abd40 0	journal1/evidence-review/dsc07/00_README.md
+100644 f002f54879e605ef3d47f7b0620b8dd3666aa6d6 0	journal1/evidence-review/dsc07/01_SOURCE_MANIFEST.csv
+100644 37a6739553cad40f4ca3bbd7d600ae605162773f 0	journal1/evidence-review/dsc07/02_EXECUTION_LOG.md
+100644 a0d435bc3cbdd3247fa68b44c568b095341c94cb 0	journal1/evidence-review/dsc07/03_REPORT_CLAIM_INDEX.csv
+100644 802c0397a708818df310472491739cde292ad377 0	journal1/evidence-review/dsc07/04_CLAIM_VERIFICATION.csv
+100644 d61cb0a7b39a3ebeb5c9e56deebdd7b1483e9959 0	journal1/evidence-review/dsc07/05_REPORT_COVERAGE_MATRIX.csv
+100644 eb38a7b7fdcb71883fff7084be51a34fdee50014 0	journal1/evidence-review/dsc07/06_DISCREPANCIES.csv
+100644 40f2f184489aa732b22f80fbde2df16d760599c3 0	journal1/evidence-review/dsc07/07_CORRECTED_WORDING_PROPOSALS.md
+100644 2aa22d998181a2a7e9105c969569dc9a908087a9 0	journal1/evidence-review/dsc07/08_INDEPENDENT_RECOUNTS.csv
+100644 3d6a243cb8e7ec76f12668b1dd7e64a91df87467 0	journal1/evidence-review/dsc07/09_MANIFEST_AND_HASH_CHECKS.csv
+100644 8ffbf78595efcefd09fd7186c13d3ae908b63183 0	journal1/evidence-review/dsc07/10_CROSS_REPORT_AND_RQ_MATRIX.csv
+100644 0f8f5a019d8d02735483485ff1f36809476b34d6 0	journal1/evidence-review/dsc07/11_LIMITATIONS.md
+100644 1688396a629513b00c63c3589d846c9f9bc8180f 0	journal1/evidence-review/dsc07/12_CLAIMS.json
+100644 eb8817ba9b9977a3e6471f5d57373cb4403c4ae9 0	journal1/evidence-review/dsc07/13_REPRODUCIBILITY.md
+100644 54989832e1d406ab290f81210896a0ff72ce38cf 0	journal1/evidence-review/dsc07/SHA256SUMS.txt
+100644 bac3de7e4dc3385ec533d160bccba77f92a00a34 0	journal1/evidence-review/dsc07/checks/dsc07_build.py
+100644 432e03b939ec51f8be13f1f707e79fb1afa79976 0	journal1/evidence-review/dsc07/checks/dsc07_facts.py
+100644 b42f3fc3a6eceee4d0cdd75ae7761421ed1a2584 0	journal1/evidence-review/dsc07/checks/dsc07_hash_tree.py
+100644 82f0e4255fd0012c0554c4997fae74c70e0b860d 0	journal1/evidence-review/dsc07/checks/dsc07_units_r2.py
+100644 d79379386fffb756cd0143ba69e063785ac6618b 0	journal1/evidence-review/dsc07/checks/dsc07_units_r3.py
+100644 62eea9deea13f00fa1f952271b2b4074ad8d2df4 0	journal1/evidence-review/dsc07/checks/dsc07_units_r4.py
+100644 e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 0	journal1/evidence-review/dsc07/logs/build.stderr
+100644 11ea333ad43371980efd6f2b8252c83690bfb19c 0	journal1/evidence-review/dsc07/logs/build.stdout
+100644 86b7aaea335ab49c61ce43b8217740d97eee612b 0	journal1/evidence-review/dsc07/logs/build.time
+100644 715bbe1e828a77928051856e4e0e04df8530c3b8 0	journal1/evidence-review/dsc07/logs/caches_after.txt
+100644 715bbe1e828a77928051856e4e0e04df8530c3b8 0	journal1/evidence-review/dsc07/logs/caches_before.txt
+100644 2d59da53428302409fddd2fc199d3bc52781473e 0	journal1/evidence-review/dsc07/logs/git_provenance.tsv
+100644 99378faec3ce38f4171f8437453db86a999e53f1 0	journal1/evidence-review/dsc07/logs/integrity_after.tsv
+100644 99378faec3ce38f4171f8437453db86a999e53f1 0	journal1/evidence-review/dsc07/logs/integrity_before.tsv
+100644 f8ff73b41d1cffad924178ffd540523ef374cdb9 0	journal1/evidence-review/dsc07/outputs/coverage_gaps.json
+100644 75179e2319144d7adcf84c19546a92d43616dc17 0	journal1/evidence-review/dsc07/outputs/dsc07_summary.json
+100644 74569da2fa19188f7ff2130b24cdc84e0282c28a 0	journal1/evidence-review/dsc07/outputs/dsc07_units_evaluated.json
+100644 e3a989335cb35b440df9befd92e42374a791f998 0	journal1/evidence-review/p0/00_README.md
+100644 25e37805c63c14eadd5163d836da6cac46d8f376 0	journal1/evidence-review/p0/01_RQ_Authority_Matrix.md
+100644 07810794962d75c34e3752e2a9601fabb0cf9421 0	journal1/evidence-review/p0/02_Research_Evidence_Inventory.csv
+100644 55633d1ad7598ab45a9efa6861ea30771f36f897 0	journal1/evidence-review/p0/03_Experiment_to_RQ_Matrix.csv
+100644 758d2572baeebf1a638f4c7998f6b3b3dca63fe9 0	journal1/evidence-review/p0/04_Findings_Register.csv
+100644 5f910df8b5679749ea8df11cfb75a764b90b6f64 0	journal1/evidence-review/p0/05_Discrepancies_and_Limitations.md
+100644 d5a743c3c2540b62f520dff744e667cccc75d747 0	journal1/evidence-review/p0/06_Claims_Register.csv
+100644 f7bf83200f417a9d886f42cc68660de0a87e1d11 0	journal1/evidence-review/p0/07_Execution_Log.md
+100644 595b855008e505866afa937639fd46f96b2ced58 0	journal1/evidence-review/p0/J1_RQ1_Evidence_Dossier_v0.1.md
+100644 bf593fe9da49cd590886b329e46c66b138c94031 0	journal1/evidence-review/p0/J1_RQ2_Evidence_Dossier_v0.1.md
+100644 b9d3eef889cd6233437359a0fbeef0f0180e7437 0	journal1/evidence-review/p0/J1_RQ3_Evidence_Dossier_v0.1.md
+100644 bfd9cef3f820c9e0522598802822cd191be7eb70 0	journal1/evidence-review/p0/SHA256SUMS.txt
+100644 4a00b198b5ebcf0f43712244bd36d74ac0fcea6b 0	journal1/evidence-review/p0/checks/cited_file_hashes.csv
+100644 36f4f0cdaf7159a4692b652a50780c050361211f 0	journal1/evidence-review/p0/checks/git_status.log
+100644 525e53de9372334f64b842cef5d76ee08f812fe0 0	journal1/evidence-review/p0/checks/icf_recount.log
+100644 bb0ed5e86490e9f32cac84273cf6f30dd60df839 0	journal1/evidence-review/p0/checks/manifest_check.log
+100644 7c9d6d701bb285f3a1a5d0dbecc913e76f198ca0 0	journal1/evidence-review/p0/checks/p0_icf_recount.py
+100644 dbf5f72e6de3ae2e814254f181a967250bc73593 0	journal1/evidence-review/p0/checks/p0_rq_text_compare.py
+100644 3d330ee42bcc5f332ef9e6c52a20d02c362cf483 0	journal1/evidence-review/p0/checks/p0_small_checks.py
+100644 c451bfbb62ec5dca8b2b82b643691a2489f2f4a2 0	journal1/evidence-review/p0/checks/p0_small_checks_output.json
+100644 d21a5b0d1e349858c0e4aa1a90da2bc288d21ab7 0	journal1/evidence-review/p0/checks/p0_verify_manifests.py
+100644 c7d09c2ebfb3ebc3c69378cccab5f6e71b6a9e1b 0	journal1/evidence-review/p0/checks/rq_compare.log
+100644 7921d3afcfbce84b8a527b42056aa378394344da 0	journal1/evidence-review/p0_v0.2/00_README.md
+100644 25e37805c63c14eadd5163d836da6cac46d8f376 0	journal1/evidence-review/p0_v0.2/01_RQ_Authority_Matrix.md
+100644 07810794962d75c34e3752e2a9601fabb0cf9421 0	journal1/evidence-review/p0_v0.2/02_Research_Evidence_Inventory.csv
+100644 783ca54e6deb9528b50f500017276e8ae84a82da 0	journal1/evidence-review/p0_v0.2/03_Experiment_to_RQ_Matrix.csv
+100644 82c5c19cf2ef7515ce78fec87965e9479d69f204 0	journal1/evidence-review/p0_v0.2/04_Findings_Register.csv
+100644 e547565c3bb5d095055246188c5d9309be7bf81a 0	journal1/evidence-review/p0_v0.2/05_Discrepancies_and_Limitations.md
+100644 68e7dd4e03d2e8976b2881d9996b23db3c103c61 0	journal1/evidence-review/p0_v0.2/06_Claims_Register.csv
+100644 ebdb5bc6abe8f77106b74a192c97eabace25db0e 0	journal1/evidence-review/p0_v0.2/07_Execution_Log.md
+100644 9161d5a67e62d580e7d5105121eeb221ddc63a35 0	journal1/evidence-review/p0_v0.2/08_Source_vs_Designer_Inventory.csv
+100644 7afa59778083ab32d057bbd4dbab88cdb0bd5586 0	journal1/evidence-review/p0_v0.2/09_Drive_Byte_Verification.csv
+100644 e2c2f7f6cec99dc7c61b8ce00d49e2e1ba359e2a 0	journal1/evidence-review/p0_v0.2/10_CHANGELOG.md
+100644 608691e6bba5a0cdf4610516b2b4223a84cfb112 0	journal1/evidence-review/p0_v0.2/J1_RQ1_Evidence_Dossier_v0.2.md
+100644 c24c2a3a726d65c06c8e01d7b4130e89a77b5b71 0	journal1/evidence-review/p0_v0.2/J1_RQ2_Evidence_Dossier_v0.2.md
+100644 de5fbad7689d42dae1c143636b844060d2e3c4d7 0	journal1/evidence-review/p0_v0.2/J1_RQ3_Evidence_Dossier_v0.2.md
+100644 d6ff951649735952908a2a1e2f937815b6b9fef0 0	journal1/evidence-review/p0_v0.2/SHA256SUMS.txt
+100644 4a00b198b5ebcf0f43712244bd36d74ac0fcea6b 0	journal1/evidence-review/p0_v0.2/checks/cited_file_hashes.csv
+100644 36f4f0cdaf7159a4692b652a50780c050361211f 0	journal1/evidence-review/p0_v0.2/checks/git_status.log
+100644 525e53de9372334f64b842cef5d76ee08f812fe0 0	journal1/evidence-review/p0_v0.2/checks/icf_recount.log
+100644 bb0ed5e86490e9f32cac84273cf6f30dd60df839 0	journal1/evidence-review/p0_v0.2/checks/manifest_check.log
+100644 7c9d6d701bb285f3a1a5d0dbecc913e76f198ca0 0	journal1/evidence-review/p0_v0.2/checks/p0_icf_recount.py
+100644 dbf5f72e6de3ae2e814254f181a967250bc73593 0	journal1/evidence-review/p0_v0.2/checks/p0_rq_text_compare.py
+100644 3d330ee42bcc5f332ef9e6c52a20d02c362cf483 0	journal1/evidence-review/p0_v0.2/checks/p0_small_checks.py
+100644 c451bfbb62ec5dca8b2b82b643691a2489f2f4a2 0	journal1/evidence-review/p0_v0.2/checks/p0_small_checks_output.json
+100644 d21a5b0d1e349858c0e4aa1a90da2bc288d21ab7 0	journal1/evidence-review/p0_v0.2/checks/p0_verify_manifests.py
+100644 c7d09c2ebfb3ebc3c69378cccab5f6e71b6a9e1b 0	journal1/evidence-review/p0_v0.2/checks/rq_compare.log
+100644 48ebad065178c4cbd61875251a4f43ff70b6a942 0	journal1/evidence-review/p0_v0.2/checks/v02_build.py
+100644 6be7b707d1e3d7a2f5fbaa88f135201ab0177e93 0	journal1/evidence-review/p0_v0.2/checks/v02_build_changes.csv
+100644 4bd8742475e2950f74a11eba33b69f86ad68874a 0	journal1/evidence-review/p1/00_README.md
+100644 dd9be5bb47ae7ce37d922bb3f4b8dec3eaeacea7 0	journal1/evidence-review/p1/01_SOURCE_MANIFEST.csv
+100644 aea6440984ec7389f3c1c358f8d05fd766389184 0	journal1/evidence-review/p1/02_EXECUTION_LOG.md
+100644 4a5ac1fb314b3506202310bc6f057a76812801f4 0	journal1/evidence-review/p1/03_COMPUTED_RESULTS.csv
+100644 f6c55aa7a07af1a4c806cb9798365e1a4a771316 0	journal1/evidence-review/p1/04_DISCREPANCIES.csv
+100644 b4cf82c25ed29a97aa31831cd05a1b16c3605257 0	journal1/evidence-review/p1/05_LIMITATIONS.md
+100644 bc87e80c2bb1559eaad67b4822b14eaf27919b8b 0	journal1/evidence-review/p1/06_CLAIMS.json
+100644 ae7ba6632f425d826f2fac68033b31c4d264fd17 0	journal1/evidence-review/p1/07_DATA_LINEAGE.csv
+100644 12d2127c6f7f53ae2cb7c5e30b7ac4c26eccc544 0	journal1/evidence-review/p1/08_MISSINGNESS_AND_DSC12.csv
+100644 e0541f13f62b4eab18d3ad39ba19d44948bca1d5 0	journal1/evidence-review/p1/09_TEMPORAL_SPATIAL_METADATA.md
+100644 2ccacd62f198d3e770fc9b69a536a865e3c92f28 0	journal1/evidence-review/p1/10_INDEPENDENT_CHECK.py
+100644 7c8c32ee0e224daa31d5a29bdafacd8dcf876301 0	journal1/evidence-review/p1/10_outputs/p1_computed_rows.csv
+100644 328bcf1291cd6a3df38da52b7d1223379f963b2d 0	journal1/evidence-review/p1/10_outputs/p1_pandas_semantics.json
+100644 3982dab2876153d9af28d1445acc63ce034f48bc 0	journal1/evidence-review/p1/10_outputs/p1_results.json
+100644 ae3c889ffa8fa6f2f68384f88fdd91fe3bf35501 0	journal1/evidence-review/p1/10b_PANDAS_SEMANTICS_CHECK.py
+100644 09f47d2ae50b53342ce72dcd33a7bc6c38589530 0	journal1/evidence-review/p1/10c_BUILD_TABLES.py
+100644 73441a96bbd34d3618c73f5f74d6eeefebf6978b 0	journal1/evidence-review/p1/11_SOURCE_TO_CLAIM_REVIEW.md
+100644 7527d6a430534dc1e7c759caff845b9cbe4c3d8c 0	journal1/evidence-review/p1/SHA256SUMS.txt
+100644 bd7218b0347b941bb8824843ad96ed986e54767c 0	journal1/evidence-review/p2/00_README.md
+100644 628749d753f0ed8a775c5b5ab108213efb61fdf0 0	journal1/evidence-review/p2/01_SOURCE_AND_ARCHITECTURE_MAP.csv
+100644 315677825bfa4e129b5f3469917f8d7b958871c9 0	journal1/evidence-review/p2/02_CONTRACT_AND_RULE_MATRIX.csv
+100644 91c01a273ddfeb0a46acf8727dbfd512616eaf62 0	journal1/evidence-review/p2/03_POLICY_TRUTH_TABLE.csv
+100644 f69f61495e1507a04a2713a7eea094b7bd20643a 0	journal1/evidence-review/p2/04_EXECUTION_LOG.md
+100644 03bf0c75278db63d58cc5761a5516563898b398b 0	journal1/evidence-review/p2/05_GT_SLOT_AUDIT.csv
+100644 d6125694fa1aa0164dac83204e8e9f00f9ab7803 0	journal1/evidence-review/p2/06_FAILSAFE_AND_REPLAY_MATRIX.csv
+100644 52577ad7c327b9cfed6e2c6a4afd45813ebd17cc 0	journal1/evidence-review/p2/07_TEST_SIDE_EFFECT_AUDIT.md
+100644 fc413e58fb2a7a38cfcef6f4b3cc42e55ddb4f44 0	journal1/evidence-review/p2/08_TEST_RESULTS.json
+100644 89a76683e19a66f785ae7f4bbf51bd156786fad6 0	journal1/evidence-review/p2/09_FORMAL_PROPERTIES.md
+100644 2230d099cca507fa7e1b22fdea1d49e59dfeb805 0	journal1/evidence-review/p2/10_CONFORMANCE_AND_EDGE_CASES.csv
+100644 7b75aa13129bf9f5bc8082e765db1554b55b60fa 0	journal1/evidence-review/p2/11_DISCREPANCIES.csv
+100644 dffa8e1d6464babf8f2af308d421ec0e85d5859a 0	journal1/evidence-review/p2/12_LIMITATIONS.md
+100644 e47718bab1e0b9e92a6d6e44f74d0bcf421d7d76 0	journal1/evidence-review/p2/13_CLAIMS.json
+100644 9c8e6e4f761c89b09e8d24db426ac8729f3b3cd1 0	journal1/evidence-review/p2/14_SOURCE_TO_CLAIM_REVIEW.md
+100644 8700640c7b75a6ce0debd5fe7a2163d94ceb2362 0	journal1/evidence-review/p2/SHA256SUMS.txt
+100644 0c9a97e56ff403f8a5ae3d5b7ba114233e8911e8 0	journal1/evidence-review/p2/checks/p2_build_tables.py
+100644 cd274bb66d8e1eba49b6f8ca147b3beab43bed16 0	journal1/evidence-review/p2/checks/p2_gt_slot_audit.py
+100644 0681d2bda94e023d317d180357858656fb3c3fee 0	journal1/evidence-review/p2/checks/p2_hash_tree.py
+100644 722ed54cd82a1c4916f4c78e571feefe27ef8a26 0	journal1/evidence-review/p2/logs/caches_before.txt
+100644 2ebe6c28da30016a8f87cfc31ae47191627d5e76 0	journal1/evidence-review/p2/logs/caches_post_test.txt
+100644 2ebe6c28da30016a8f87cfc31ae47191627d5e76 0	journal1/evidence-review/p2/logs/caches_pre_test.txt
+100644 99378faec3ce38f4171f8437453db86a999e53f1 0	journal1/evidence-review/p2/logs/integrity_after.tsv
+100644 99378faec3ce38f4171f8437453db86a999e53f1 0	journal1/evidence-review/p2/logs/integrity_before.tsv
+100644 e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 0	journal1/evidence-review/p2/logs/p2_gt_slot_audit.stderr
+100644 34ad1a95fcd13557a081af147b03ae06e5f85ab5 0	journal1/evidence-review/p2/logs/p2_gt_slot_audit.stdout
+100644 715bbe1e828a77928051856e4e0e04df8530c3b8 0	journal1/evidence-review/p2/logs/repo_caches_after.txt
+100644 715bbe1e828a77928051856e4e0e04df8530c3b8 0	journal1/evidence-review/p2/logs/repo_caches_before.txt
+100644 0a98ab0d5da3dd890156344ea308b5314d8ecbd5 0	journal1/evidence-review/p2/logs/unittest.stderr
+100644 e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 0	journal1/evidence-review/p2/logs/unittest.stdout
+100644 98e7d54f884308b9c2babb76ac61e9db96f0e75c 0	journal1/evidence-review/p2/logs/unittest.time
+100644 1089c56950b456180f5ba3472d58b40cbc51ac97 0	journal1/evidence-review/p2/outputs/p2_gt_slot_audit.json
+100644 c2abe4cc0942d5253a67ec2ca1aa8f10b9d2b349 0	journal1/evidence-review/p2/outputs/p2_gt_slot_rows.csv
+100644 1a6841fb0bbc61c55e13922a71a496e5d96e6d16 0	journal1/evidence-review/p2/outputs/p2_static_checks.json
+100644 83f3354d9ae1b25e33e210c68c2ccb3f04ee0981 0	journal1/evidence-review/p3/00_README.md
+100644 99d35d651231b1393e69e9fc809a5d4e5e0de6c9 0	journal1/evidence-review/p3/01_SOURCE_MANIFEST.csv
+100644 5e849ca134fad21e15030b83e386d3b87594ded9 0	journal1/evidence-review/p3/02_EXECUTION_LOG.md
+100644 09e60408c5cda6fcdbfba5aa4e596177c53e4a5c 0	journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv
+100644 94ab0cbb0c8f63771201c6fd816b2ddff0b0685c 0	journal1/evidence-review/p3/04_ESTIMAND_AND_BASELINE_MATRIX.csv
+100644 aa526bea9bae2af0edf4f3b060b5b9702ec28076 0	journal1/evidence-review/p3/05_RQ1_SPEC_VS_IMPLEMENTATION.csv
+100644 0bdb8a3288233b2c356d957b79e672c2082c7f39 0	journal1/evidence-review/p3/06_RQ2_RESULTS_AND_DENOMINATORS.csv
+100644 58400f8e43ca0c7ed741c371075ba391b1119ee7 0	journal1/evidence-review/p3/07_RQ2_SENSITIVITY_AND_CONFOUNDS.csv
+100644 573a8ccd12ee175d936360da83f390d94ee3853a 0	journal1/evidence-review/p3/08_RQ3_COMPONENT_ATTRIBUTION.csv
+100644 15bc3a67c52dbdc3eca5e5eaa4c1f58b56304f85 0	journal1/evidence-review/p3/09_EVIDENCE_CHAIN_FOR_CLAIMS.csv
+100644 946fe7c58ff401a3f5b64c3bdb53512b7e2824a1 0	journal1/evidence-review/p3/10_NEGATIVE_DEGENERACY_LIMITATIONS.md
+100644 3403a701b94334141f6a6c198ec568c252e244bd 0	journal1/evidence-review/p3/11_BASELINE_AND_NOVELTY_BOUNDARY.md
+100644 530e321c4e0b7165f106023625046362251d8adc 0	journal1/evidence-review/p3/12_DISCREPANCIES.csv
+100644 eadf938f7b5ed6eaa4912fff5ade6cac2a12ba5c 0	journal1/evidence-review/p3/13_RQ_SYNTHESIS.md
+100644 9779e191020f6a2f7c5588f5937d1a8fd4b22ab7 0	journal1/evidence-review/p3/14_CLAIMS.json
+100644 363423a8dbf8d17dec81c8d14a94bdc3ce624ea7 0	journal1/evidence-review/p3/15_LIMITATIONS.md
+100644 bea469ba0d393c338b021d3dfeb8e7590a7c980e 0	journal1/evidence-review/p3/16_REPRODUCIBILITY.md
+100644 ec9b1b5276ad4ce4f14c47d2bb48082b32df8a06 0	journal1/evidence-review/p3/SHA256SUMS.txt
+100644 14a79a753e4f466434c5511d2f8e980691952714 0	journal1/evidence-review/p3/checks/p3_build.py
+100644 ffaa2c8eda5bf8b76171b4af8501e3d260ad5d95 0	journal1/evidence-review/p3/checks/p3_facts.py
+100644 44f824d3b1939dda7acb7da9569660efbbadfc57 0	journal1/evidence-review/p3/checks/p3_finalise.py
+100644 30b8afc256fcd99fbcc0bc5cf839224f763dfee8 0	journal1/evidence-review/p3/checks/p3_hash_tree.py
+100644 573541ac9702dd3969c9bc859d2b91ec1f7e6e56 0	journal1/evidence-review/p3/logs/build.rc
+100644 e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 0	journal1/evidence-review/p3/logs/build.stderr
+100644 8a1b0f94722eed249bdf9b68ef10d23a2a64e082 0	journal1/evidence-review/p3/logs/build.stdout
+100644 483bb9597f6380f12cfa44218b09dedb3541ad38 0	journal1/evidence-review/p3/logs/caches_after.txt
+100644 483bb9597f6380f12cfa44218b09dedb3541ad38 0	journal1/evidence-review/p3/logs/caches_before.txt
+100644 573541ac9702dd3969c9bc859d2b91ec1f7e6e56 0	journal1/evidence-review/p3/logs/facts.rc
+100644 e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 0	journal1/evidence-review/p3/logs/facts.stderr
+100644 41102f30b04e0c68b44b46d66971c3a4f3252039 0	journal1/evidence-review/p3/logs/facts.stdout
+100644 bd114fb56c8310ca7a7860bf1872089d413a48be 0	journal1/evidence-review/p3/logs/git_blobs.tsv
+100644 fc5fe65cf666354609d0085e2134ea76352ac5df 0	journal1/evidence-review/p3/logs/git_state_after.txt
+100644 4e0021a8a18bf01e8329c774be685a8f57271ce0 0	journal1/evidence-review/p3/logs/git_state_before.txt
+100644 bdce4ed8388255701aa7e5758d03a96068a96c22 0	journal1/evidence-review/p3/logs/integrity_after.tsv
+100644 bdce4ed8388255701aa7e5758d03a96068a96c22 0	journal1/evidence-review/p3/logs/integrity_before.tsv
+100644 08cd9dcfa77229e115e0d8637d48d41fd09d1e4e 0	journal1/evidence-review/p3/outputs/integrity_comparison.json
+100644 acdded718f8e116a86fe57a1c67bb65b71365e39 0	journal1/evidence-review/p3/outputs/p3_arithmetic_checks.csv
+100644 14d875518d234faacac978f35180b199d5201b2c 0	journal1/evidence-review/p3/outputs/p3_facts.json
+100644 25e298d7b27f8cf1cc17dee940b702b6be494593 0	journal1/evidence-review/p3/outputs/p3_summary.json
+100644 60080852fe9cb424d5b1b91e3f295a6ceeb174b6 0	journal1/evidence-review/p4/00_README.md
+100644 644c7428d70b1dd54a44c45b46ebb94c325562bd 0	journal1/evidence-review/p4/01_SOURCE_MANIFEST.csv
+100644 7793d39e32815814cfd224642667907d24eda507 0	journal1/evidence-review/p4/02_EXECUTION_LOG.md
+100644 39d7847fcf8684fcbc3c83921f8c515f0db451e0 0	journal1/evidence-review/p4/03_FND_MASTER_VERIFICATION.csv
+100644 5a97f722e5d2e0ad2f1ae483d24921f64dd0aa29 0	journal1/evidence-review/p4/04_NUMERIC_FINDINGS_CHECKS.csv
+100644 e3012f26987b20914c316707f03903367b650201 0	journal1/evidence-review/p4/05_FORMAL_AND_STRUCTURAL_FINDINGS.csv
+100644 3c13d3535984f1801c598f49694f3029a7f814fc 0	journal1/evidence-review/p4/06_NEGATIVE_AND_NULL_RESULTS.csv
+100644 d99413350bb231336268661a2ec9b24a52ee3534 0	journal1/evidence-review/p4/07_THRESHOLD_COMPONENT_MATRIX.csv
+100644 b19de62e07343cb5bb458cafabfee91a3e75a514 0	journal1/evidence-review/p4/08_CLAIM_ELIGIBILITY_AND_DEPENDENCIES.csv
+100644 a7bb1bd30d6284b7e92e99d63acbaec7980b8cec 0	journal1/evidence-review/p4/09_INHERITED_AND_NEW_DISCREPANCIES.csv
+100644 0edaa710f248570021f8eee87d8aa75c104e4fa7 0	journal1/evidence-review/p4/10_RQ1_RQ2_RQ3_FINDINGS_SYNTHESIS.md
+100644 5aef28632641f84caab1e389465a5c8c28c02db1 0	journal1/evidence-review/p4/11_REVISED_WORDING_PROPOSALS.md
+100644 140a6f9805cc821d175e59a01c90626b5cc5eb26 0	journal1/evidence-review/p4/12_LIMITATIONS.md
+100644 6e0ca96abddefdbe650bcd52f13b17e58fb9d137 0	journal1/evidence-review/p4/13_REPRODUCIBILITY.md
+100644 3841e7295c2f1478189b1852f9a1a1bcbf626678 0	journal1/evidence-review/p4/14_CLAIMS.json
+100644 4900c6a958b7905bf8bc62639ae632c6955eabda 0	journal1/evidence-review/p4/15_INTEGRITY_COMPARISON.json
+100644 6427c7fefb18143205d373dbf606916a46db9d89 0	journal1/evidence-review/p4/SHA256SUMS.txt
+100644 7d7cc2e638c44cbc8f8dff5b5199d48d048fde48 0	journal1/evidence-review/p4/checks/p4_build.py
+100644 5361001892b5289b559c1b6a78beb76f9b66104a 0	journal1/evidence-review/p4/checks/p4_facts.py
+100644 45c8c4183385b58ab4c8d14cf1083dd96f5d678c 0	journal1/evidence-review/p4/checks/p4_finalise.py
+100644 7691b099511f21e535204f88dc713975694fd1e4 0	journal1/evidence-review/p4/checks/p4_hash_tree.py
+100644 573541ac9702dd3969c9bc859d2b91ec1f7e6e56 0	journal1/evidence-review/p4/logs/build.rc
+100644 e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 0	journal1/evidence-review/p4/logs/build.stderr
+100644 5ba7829a80688ac76953f402cf5226093dfda664 0	journal1/evidence-review/p4/logs/build.stdout
+100644 be2c1d3e52111fcd2d26b1c3572fd6bf24269dfb 0	journal1/evidence-review/p4/logs/cache_dirs_after.txt
+100644 be2c1d3e52111fcd2d26b1c3572fd6bf24269dfb 0	journal1/evidence-review/p4/logs/cache_dirs_before.txt
+100644 483bb9597f6380f12cfa44218b09dedb3541ad38 0	journal1/evidence-review/p4/logs/caches_after.txt
+100644 483bb9597f6380f12cfa44218b09dedb3541ad38 0	journal1/evidence-review/p4/logs/caches_before.txt
+100644 573541ac9702dd3969c9bc859d2b91ec1f7e6e56 0	journal1/evidence-review/p4/logs/facts.rc
+100644 e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 0	journal1/evidence-review/p4/logs/facts.stderr
+100644 6d3bad9344470dbbe16949b91f55f5348e5a4396 0	journal1/evidence-review/p4/logs/facts.stdout
+100644 d354a2810441f9404a661d1594bb735633db8211 0	journal1/evidence-review/p4/logs/git_blobs.tsv
+100644 80341b8e53663662ff38b7bcc6ff8f8ee66a0f5a 0	journal1/evidence-review/p4/logs/git_state_after.txt
+100644 ed5185d0903f6a98f926893430f2d8d04b78f446 0	journal1/evidence-review/p4/logs/git_state_before.txt
+100644 6ed0123754cc5880bbc8ff317ae2b5b26ec0b31a 0	journal1/evidence-review/p4/logs/integrity_after.tsv
+100644 6ed0123754cc5880bbc8ff317ae2b5b26ec0b31a 0	journal1/evidence-review/p4/logs/integrity_before.tsv
+100644 a8cc31d52c88e0ecdf6361189d8f3f5d42d20898 0	journal1/evidence-review/p4/outputs/p4_facts.json
+100644 83f199e72e5b1c0f55714dea3e31bd3b449de6ba 0	journal1/evidence-review/p4/outputs/p4_new_checks.csv
+100644 b0cb9bcfb3b23474f2853ca79fcbf9f3502c8570 0	journal1/evidence-review/p4/outputs/p4_summary.json
+100644 a7617bc32a46b3fcd1976bfe0de04e1b0e4982bf 0	journal1/evidence-review/p5/00_README.md
+100644 2362ac9d9bfe87e7595c14b366ff271e64d68bb3 0	journal1/evidence-review/p5/01_SOURCE_AND_CITATION_MANIFEST.csv
+100644 ec5cdba56170870a8ab1a7f4e04731ff8baca0d8 0	journal1/evidence-review/p5/02_EXECUTION_LOG.md
+100644 9ebdf8e2d7c755a43cdb57ba4ba9c1b72232af49 0	journal1/evidence-review/p5/03_ASSUMPTION_EVIDENCE_LIMITATION_MATRIX.csv
+100644 466ee7a82e585cfac2c381306e84c30daf7aa19d 0	journal1/evidence-review/p5/04_THRESHOLDS_AND_VESSEL_TRANSFER.csv
+100644 91b299a50cf9db0c2e8544867c26e30c8b89df15 0	journal1/evidence-review/p5/05_DATA_PROVENANCE_TEMPORAL_LIMITS.csv
+100644 5809dda1a41ac66c543b6ed91baccb2b814b8c8d 0	journal1/evidence-review/p5/06_POLICY_ADVISORY_CONTENT_VALIDITY.csv
+100644 cbbf1ecc50cc36ea0789ca5985712e42f16f21bf 0	journal1/evidence-review/p5/07_CAUSAL_ESTIMAND_AND_STATISTICAL_LIMITS.csv
+100644 28ec5538971d4c16f357ecbb3771c9d148bf8299 0	journal1/evidence-review/p5/08_IMPLEMENTATION_VS_FORMAL_VALIDITY.csv
+100644 bc7f1b19ba2244389cf4108bfaffd9283f20de1b 0	journal1/evidence-review/p5/09_LITERATURE_CITATION_STATUS.csv
+100644 58fbfd2f341443167e573e1d284e811496a2a785 0	journal1/evidence-review/p5/10_INHERITED_AND_NEW_DISCREPANCIES.csv
+100644 3ddfd4e42a0bd5e3f7f1aac86ef855fcfdc10f03 0	journal1/evidence-review/p5/11_RQ_TO_ASSUMPTION_AND_CLAIM_MATRIX.csv
+100644 84ef4cc15acedcd7bb32901d5f7a99e535081236 0	journal1/evidence-review/p5/12_VALIDITY_THREATS_AND_NEGATIVE_EVIDENCE.md
+100644 fc0cb9a9611e1c5851639fb023921e388c2ac6fc 0	journal1/evidence-review/p5/13_RQ1_RQ2_RQ3_ASSUMPTION_SYNTHESIS.md
+100644 846d149a444049232699b698029f2e6d4a993bcc 0	journal1/evidence-review/p5/14_REPRODUCIBILITY_AND_LIMITATIONS.md
+100644 20c8cdd129f994b82b3ebbad5434121eb88c615d 0	journal1/evidence-review/p5/15_CLAIMS.json
+100644 d9a6e2b98632f320503ec836833b634da1ad9425 0	journal1/evidence-review/p5/16_INTEGRITY_COMPARISON.json
+100644 5b0eba216ad32dfc09ad983e89054fe72328414d 0	journal1/evidence-review/p5/SHA256SUMS.txt
+100644 102fc4bb256c9c931d0317e7b9d37f1c2ab357a7 0	journal1/evidence-review/p5/checks/p5_build.py
+100644 04963a4fe5ec530dee578c0db2918157d2d7e5e8 0	journal1/evidence-review/p5/checks/p5_finalise.py
+100644 e368a67540722811d9f09da2fe4663afbf98ec11 0	journal1/evidence-review/p5/checks/p5_hash_tree.py
+100644 573541ac9702dd3969c9bc859d2b91ec1f7e6e56 0	journal1/evidence-review/p5/logs/build.rc
+100644 e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 0	journal1/evidence-review/p5/logs/build.stderr
+100644 26034a1dcb37d880249af3f94f16d60e5d9f18a3 0	journal1/evidence-review/p5/logs/build.stdout
+100644 be2c1d3e52111fcd2d26b1c3572fd6bf24269dfb 0	journal1/evidence-review/p5/logs/cache_dirs_after.txt
+100644 be2c1d3e52111fcd2d26b1c3572fd6bf24269dfb 0	journal1/evidence-review/p5/logs/cache_dirs_before.txt
+100644 483bb9597f6380f12cfa44218b09dedb3541ad38 0	journal1/evidence-review/p5/logs/caches_after.txt
+100644 483bb9597f6380f12cfa44218b09dedb3541ad38 0	journal1/evidence-review/p5/logs/caches_before.txt
+100644 8d1895674d952067ea2be3206c4095a86a6d007c 0	journal1/evidence-review/p5/logs/git_blobs.tsv
+100644 25e2075b5d80fa7558b17776e9200d91fd273009 0	journal1/evidence-review/p5/logs/git_state_after.txt
+100644 acf6e1a1c4bee395c4e8099b6481ba6cf4749058 0	journal1/evidence-review/p5/logs/git_state_before.txt
+100644 6968642e5fc99ba207d5bdc2cfaef89557148dca 0	journal1/evidence-review/p5/logs/integrity_after.tsv
+100644 6968642e5fc99ba207d5bdc2cfaef89557148dca 0	journal1/evidence-review/p5/logs/integrity_before.tsv
+100644 785f9663d0e9ee52fc312315b3a2ffdffa8169d0 0	journal1/evidence-review/p5/logs/pdf_copy_verification.tsv
+100644 6d4eb03b5dc8cc746c09561e3e52a7ff77448092 0	journal1/evidence-review/p5/logs/staged_copy_sha.json
+100644 6eddacc1c4db01c86d3d74fdb4fdb9a45085f11c 0	journal1/evidence-review/p5/outputs/p5_summary.json
+100644 70d8861a9ac0a1d2f56cb82b7143fa808f388ee3 0	mohd-iskandar-samsuddin.pdf
+100644 29f55f6f8c5a5c283075e2447db1e1e586f29f0c 0	notes/A Hybrid AI and Rule-Based Decision Support System for Disease Diagnosis and Management Using Labs.md
+100644 bbf474aed59f27d299a18304d05ed1e65b132657 0	notes/A Neuro-Symbolic Framework for Ensuring Deterministic Reliability in AI-Assisted Structural Engineering- The SYNAPSE Architecture.md
+100644 e00d41bef3e4ea15f2d8b053ce0cd1988f838c3f 0	notes/A Stage-Gate Decision Process for Guiding the Development of AI Solutions for Preventive Maintenance.md
+100644 859427cb4c8164fb716c12c26f209930366c13b3 0	notes/A Systematic Literature Review of User Trust in AI-Enabled Systems- An HCI Perspective.md
+100644 2574e31e46ebe9858958f08e891446ce92eff147 0	notes/A holistic view of maritime navigation accidents and risk indicators- examining IMO reports from 2011 to 2021.md
+100644 9415855dc4741a5db243c2ed58719cc34685189d 0	notes/A human-centered hybrid AI framework for optimizing emergency triage in resource-constrained settings.md
+100644 50c0df689bfd24534645bf81cc2e67096091608b 0	notes/A hybrid recommendation system using association rule mining, i-ALS algorithm, and SVD++ approach- A case study of a B2B company.md
+100644 500207da49927f9f2f7cfe3167c8b3d1e4a9bcf9 0	notes/A machine learning-based hybrid recommender framework for smart medical systems.md
+100644 f385c79b2f618c78b6a227f6f29c3d285f22b3b4 0	notes/A model for types and levels of human interaction with automation.md
+100644 813f3f6fa81dd8132753aad8f28b59974d0410d9 0	notes/A requirements model for AI algorithms in functional safety-critical systems with an explainable self-enforcing network from a developer perspective.md
+100644 782e6770d2b8ccc9a2df465bf318fedd2d223f22 0	notes/A state-of-the-art review of AI decision transparency for autonomous shipping.md
+100644 66e7296044bb6ce425a61cb928cdb324c0bd00e8 0	notes/AI Safety Landscape for Large Language Models- Taxonomy, State-of-the-art, and Future Directions.md
+100644 57f058eab1f0862c99973dcee8ecd9d8ce6f0e4e 0	notes/AI governance systems- A multi-scale analysis framework, empirical findings, and future directions. AI and Ethics.md
+100644 0ac5380fea1604790b1acb82105727edbdd44827 0	notes/AI governance- a systematic literature review.md
+100644 7ad37d105e2c8e45d3f8c81c14ecb4147b8aa754 0	notes/AI in Healthcare for Resource Limited Settings- An Exploration and Ethical Evaluation.md
+100644 48bd5237d983eff9caecb1f51d435e03694c74fe 0	notes/AI in Maritime Security- Applications, Challenges, Future Directions, and Key Data Sources.md
+100644 5053ff724e9c42879e6ade4e8798a55148fb0050 0	notes/AI, Meet Human- Learning Paradigms for Hybrid Decision-Making Systems.md
+100644 add6349a0679af88301a70e1ecba8944c53dbd9f 0	notes/AI-Assisted Address Validation Using Hybrid Rule-Based and ML Models.md
+100644 a2bc24a3e49d7c1acda8699a22753a67d1156194 0	notes/AISAFETY- An AI-based smart system for enhancing operator safety in production processes.md
+100644 9649c4752ea78229bdd8fb5f2f37744000038133 0	notes/Adapting towards climate change impacts- Strategies for small-scale fishermen in Malaysia.md
+100644 ccc00341932df56dcfe732c0b436d072d486ffab 0	notes/Adaptive automation- Status of research and future challenges.md
+100644 2ff924f7e77822116898012ca0bcc2d7e1bf0a5e 0	notes/Advancing AI governance with a unified theoretical framework- a systematic review.md
+100644 470e524bb913aa6b5b45655780c955f33db703a0 0	notes/Advancing artificial intelligence in fisheries requires novel cross-sector collaborations.md
+100644 e66cc56ee32faaa2de8560d0b0b21310ddc78530 0	notes/Agent Governance Toolkit- Runtime Security for Autonomous AI Agents.md
+100644 a5bf59df0d8774435a658fb5376f4ba6a45e68be 0	notes/AgentGuard- Runtime Verification of AI Agents.md
+100644 109b454571a3dae0eca0df8385e07c0055327300 0	notes/AgentSpec- Customizable Runtime Enforcement for Safe and Reliable LLM Agents.md
+100644 490b403e9290ca09038f4ae1364d76b77c692664 0	notes/AgroNova- An Autonomous IoT Platform for Greenhouse Climate Control.md
+100644 77161c202d24f7c99b511aa45e7141776fc2aaf4 0	notes/Airworthiness Approval of Traffic Alert and Collision Avoidance Systems (TCAS II) (FAA AC 20-151C).md
+100644 d039606784af97a7ba50973ae8c9205349e092c1 0	notes/Applications of Artificial Intelligence in Fisheries- From Data to Decisions.md
+100644 c233a3a953d1c6f1f931f9d3c35152dc9c09b5ee 0	notes/Architectural tactics to achieve quality attributes of machine-learning-enabled systems- a systematic literature review.md
+100644 e9e994d6b04623194537715e0d8af084d6001dca 0	notes/Are We Regulating the Right Digital Systems? Testing Emerging Artificial Intelligence Frameworks against Real-World Public Sector Systems.md
+100644 c11a38c4998cd62660674bb5f2e083c3c7d5b4a3 0	notes/Artificial Intelligence Risk Management Framework (AI RMF 1.0).md
+100644 b297692e41a57fa1d3647a3aa6278d7c7bf274e9 0	notes/Artificial Intelligence for Safety-Critical Systems in Industrial and Transportation Domains- A Survey.md
+100644 afc32ed956da2608acf5669187cfcb9709d600c8 0	notes/Artificial Intelligence in Process Safety- A Review of Opportunities, Challenges, and Future Directions for the Chemical Process Industries.md
+100644 3c3a1c1fcb9d2bc7c5fc4889305cf8e90b87e0e1 0	notes/Assurance of AI Systems From a Dependability Perspective.md
+100644 975bb1ef9fd5ff52d418ecfcb78a90261e001628 0	notes/CLGuard- A Context-Aware Suppression Framework for Resilient Driving Control.md
+100644 755229525348c8f53ad3f0f2e3abd1affc8d0f03 0	notes/CRANE- Reasoning with Constrained LLM Generation.md
+100644 a55a786342ee905617e77ec928f6efd6f480d96d 0	notes/Calibrating Reliance on Automated Advice- Transparency and Trust Calibration Feedback.md
+100644 4f09519218d20133e2a948df15a1e299d8c8d870 0	notes/Clinical Decision Support Software (FDA Guidance for Industry and FDA Staff 2026).md
+100644 e7010038bc5c8b8f3c68f72da5b45d175f36a906 0	notes/Collaborative Human-AI Trust (CHAI-T)- A Process Framework for Active Management of Trust in Human-AI Collaboration.md
+100644 97de804caf242e6769349239d93dea17b2683ce6 0	notes/Collaborative Intelligence for Safety-Critical Industries- A Literature Review.md
+100644 7a8bee8fc353ee844b0ede10d2aeaf53fbfaae2f 0	notes/Conformal selective prediction with cost aware deferral for safe clinical triage under distribution shift.md
+100644 a5cceaba6a8730d810f5d666bb89a6c2c7e81d1e 0	notes/Decoding Trust in Artificial Intelligence- A Systematic Review of Quantitative Measures and Related Variables.md
+100644 66fe8d7fb872bded1433b957f4780232e76fbe59 0	notes/Determination of risk perception in small-scale fishing and navigation.md
+100644 a63157e9aa86fcc2746cbc6b5bf957a4fb3230cd 0	notes/Developing real-time IoT-based public safety alert and emergency response systems.md
+100644 abcccdd3a268f0ad285bf96af3e4142d9092d62a 0	notes/Environment-Aware Multi-Sensor Fusion for Maritime Domain Awareness- A Comprehensive Review.md
+100644 d616d852cf53724a4d7acd9d6b1d6eb3e6ca3f8b 0	notes/Evaluating Trustworthiness in AI- Risks, Metrics, and Applications Across Industries.md
+100644 d713e73ec2bd312f6fac4e9be1e5cf5ad7dd6b66 0	notes/Formal methods for safety-critical machine learning- a systematic literature review.md
+100644 bf7971a7d60f8763dd07b05943dea70e0332b5b7 0	notes/Formally Verified Next-Generation Airborne Collision Avoidance Games in ACAS X.md
+100644 8d72e384960bf0f4a7764634973c29697ed6bf42 0	notes/From Linear Risk to Emergent Harm- Complexity as the Missing Core of AI Governance.md
+100644 a5ee46783d394682845e86a69f913471e42be865 0	notes/From pilots to decision systems- embedding generative AI into strategic decision-making through a socio-technical and governance lens.md
+100644 b3e603459b5066ed4dd530236224e6cd8fc3c690 0	notes/GAVEL- Rule-Based Activation-Level Safety for AI Systems.md
+100644 76e3f14fded1bd8cf333ac37f1fe03b6f098a93d 0	notes/Generating Context-Aware Contrastive Explanations in Rule-based Systems.md
+100644 03286bec0c331121ed33e6e1c10d56e67db99842 0	notes/Governed AI-Assisted Engineering- Graduated Human Oversight for Agentic Code Generation in Regulated Domains.md
+100644 4498bdf00d8daa7e97237e8a4580add3c51b7e93 0	notes/Harnessing AI to map global fishing vessel activity.md
+100644 9b17940dd27c152f0af2e2c825462aa272b826f2 0	notes/How much time and who will do it? Organizing the toolbox of climate adaptations for small-scale fisheries.md
+100644 e9a2c4857c53735b35eeea1e671b3709dfea708b 0	notes/Human-AI interaction in safety-critical network infrastructures.md
+100644 02a0cec35ded37a976762b034b2256ece19f5fa5 0	"notes/Human\342\200\223AI Safety- A Descendant of Generative AI and Control Systems Safety.md"
+100644 d0c62cfa54b4d47cfdee3b0ed6c2f12ae293086b 0	notes/HySAFE-AI- Hybrid Safety Architectural Analysis Framework for AI Systems- A Case Study.md
+100644 e2aff3603e9cf26d3ce42adb04106ade1b19904b 0	notes/Hybrid Quality-Based Recommender Systems- A Systematic Literature Review.md
+100644 562947f713dd531ea0a116a7c83b05c65dfbee72 0	notes/INFO WorldFish SmartCatch press release 2025.md
+100644 37406c5bae369f6b0702e13c0a12117fd184bcd8 0	notes/INSYTE- A Classification Framework for Traditional to Agentic AI Systems.md
+100644 ed736037f451ea3adcab61ecfb7a14d5a057beb2 0	notes/Implementing Artificial Intelligence in Safety-Critical Systems during Operation- Challenges and Extended Framework for a Quality Assurance Process.md
+100644 61dfc27bb7bee7e0b6122a48fda10a9cce93d4fc 0	notes/Industrial Expert Systems Review- A Comprehensive Analysis of Typical Applications.md
+100644 783a35d9e49241055faa206a2478029f23e76e10 0	notes/International AI Safety Report 2026.md
+100644 ad1eab844a4c555ebf1d3dd63b24929d8112a06d 0	notes/Interplay of traditional knowledge and adaptive capacity in climate change adaptation of small-scale fishers in central Terengganu, Malaysia .md
+100644 def3b644fdd70d9a25518404c73a2f920b79a0c8 0	notes/Is Trust Correlated With Explainability in AI? A Meta-Analysis.md
+100644 8a30fed0181842c37e82e550f4d1d709f2fbb2e4 0	notes/Knowledge-based recommender systems- overview and research directions.md
+100644 96054e9aae773501386c134d24c31ca06f745d4f 0	notes/LLMs are Single-threaded Reasoners- Demystifying the Working Mechanism of Soft Thinking.md
+100644 5c19dd5a994cdec67bbebd24c8c0c5dcab5ec1c3 0	notes/Lessons from complex systems science for AI governance.md
+100644 be9179244def3b029d290324df3970b196c719e5 0	notes/Levels of Autonomy for AI Agents.md
+100644 b199c5669aadc705ed822a81a4889a5ede4d6ed5 0	"notes/Machine Learning Applications for Fisheries\342\200\224At Scales from Genomics to Ecosystems.md"
+100644 5a85a98318a92795d19afba4b45bb77af7724f42 0	notes/Managing extreme AI risks amid rapid progress.md
+100644 820ab3e85604726a8f8eae23b7f82a5e4aa5cfad 0	notes/Mapping the decision-making factors of small-scale fishers- a case study of Penang.md
+100644 0af9be7be70a7da9658dc9bebcc525132d647491 0	notes/Measuring trust in artificial intelligence- validation of an established scale and its short form.md
+100644 a4bae1c368ed8b39beaacadd4628a0937285443b 0	notes/OWASP Top 10 for Agentic Applications 2026.md
+100644 3350847b53df01bd3054c4e2fb25c24ab735b0e0 0	notes/On the Relevance of Logic for Artificial Intelligence, and the Promise of Neurosymbolic Learning.md
+100644 94d35b63422b8a5ba1c04c3de82dc419b7ac2dd2 0	notes/Overview of the fishery and aquaculture sectors in Malaysia.md
+100644 18d246d99e1fb0b9023bafa0e12da45e36da20b0 0	notes/POD-Attention- Unlocking Full Prefill-Decode Overlap for Faster LLM Inference.md
+100644 80ecbe85943d30be8e5964c3f16f7fff8f53ea78 0	notes/Peskas- Automated analytics for small-scale, data-deficient fisheries.md
+100644 42fb498a89c5e1f54b46b647ba5c582849596d5c 0	notes/Pro2Guard- Proactive Runtime Enforcement of LLM Agent Safety via Probabilistic Model Checking.md
+100644 0496b52abb7f2db72e6c7b30e009456042d99fc6 0	notes/Probabilistic Shielding for Safe Reinforcement Learning.md
+100644 46e07ad04859a01a1945eb39b3c1df76754d5562 0	notes/Proposal of Restrictions on the Departure of Korea Small Fishing Vessel according to Wave Height.md
+100644 f408758ddd5d759cb929b8212c3ac7b6527c6d95 0	notes/Quantifying uncert-AI-nty- Testing the accuracy of LLMs' confidence judgments.md
+100644 d94af1cd70fb0d9fc0df8686f1d0adeab531020c 0	notes/Questioning Trust in AI Research- Exploring the Influence of Trust Assessment on Dependence in AI-Assisted Decision-Making.md
+100644 1615444415f035036cd0493b32de7e26a0cb3ea4 0	notes/Requirements Analysis for an Intelligent Workforce Planning System- A Socio-Technical Approach to Design AI-Based Systems.md
+100644 a874aad0978ac81371f02cb0cdb5a4723b153ec2 0	notes/Responsible AI in the Global Context- Maturity Model and Survey.md
+100644 b981a136ef5238db56ae093bba3211572e407341 0	notes/Rethinking data-efficient artificial intelligence for low-resource settings.md
+100644 4ff4698c22be92dd3556a5aa69b2d22d6b8fcad4 0	notes/Risk Perception in Complex Systems- A Comparative Analysis of Process Control and Autonomous Vehicle Failures.md
+100644 7c823fbdbdf6086b542b09ae318706d7b70c14dc 0	notes/Rule-Based Reasoning and Its Role in Intelligent Decision Making.md
+100644 3fec0037147b74158c68d354eec21960a164c20f 0	notes/Runtime Safety through Adaptive Shielding- From Hidden Parameter Inference to Provable Guarantees.md
+100644 80679e60f4e337d127666c94dfde0200e641c8f1 0	notes/SAFEXPLAIN- a Complete Approach Towards Trustworthy AI-Based Safety-Critical Systems.md
+100644 dc51f62fc9501ee973be8db05640d5a16b10fef5 0	notes/SHIELDAGENT- Shielding Agents via Verifiable Safety Policy Reasoning.md
+100644 896b6590c8b2bf7f7b24835db9b00462215fd439 0	notes/Safeguarded AI-Driven Semantic Communication- Design Principles, Architecture, and Challenges.md
+100644 815810f9b736abd2a1b01c55c0fb07779051e81d 0	notes/Safety-Enhanced Deep Reinforcement Learning for Autonomous Driving- Dare to Make Mistakes to Learn Better and Faster.md
+100644 a3f2b0cc669b870d03d015c1d5c64d6cd7940d33 0	notes/Securing the future- AI-driven cybersecurity in the age of autonomous IoT.md
+100644 04b8734b171747c9d266a34a6164721cde2f94d6 0	notes/Shielded Reinforcement Learning- A review of reactive methods for safe learning.md
+100644 3174f3d71644a3a02cb33c8df73236b1b5d939a1 0	notes/Shields for Safe Reinforcement Learning.md
+100644 a3e05d1a399e36e32b5e0340fa32e5cafa124a3d 0	notes/Smart Aquaculture- IoT and AI Application for Sustainable Fisheries.md
+100644 169e00123b40f558d1886210f59a034c6e5f6421 0	notes/Smart technologies in aquaculture- An integrated IoT, AI, and blockchain framework for sustainable growth.md
+100644 ce16ab7ece5021b2cc7c9bdb263b26b095fdb62b 0	notes/Stability, Seakeeping and Safety Assessment of Small Fishing Boats Operating in Southern Coast of Peninsular Malaysia.md
+100644 dd6427549e385281ee839f94479ab4cf62e11e9f 0	notes/Survival Decisions and Adaptation Strategies of Small-scale Fishers in the Face of Extreme Weather Impacts in Coastal Areas.md
+100644 5292e37c2d88226961bdd1f0b166978d52fd251f 0	notes/Swiss Cheese Model for AI Safety- A Taxonomy and Reference Architecture for Multi-Layered Guardrails of Foundation Model Based Agents.md
+100644 cb87a7fe32aaeb3b7225b62faa9e47fa3d25d29b 0	notes/The Comprehension-Gated Agent Economy- A Robustness-First Architecture for AI Economic Agency.md
+100644 6428be62f9010f4f924415031142a7e906da65f3 0	notes/The Controllability Trap- A Governance Framework for Military AI Agents.md
+100644 600bf2eb69da6fe6e585b21d4fe5d42160086f18 0	notes/The Road to Safe Automated Driving Systems- A Review of Methods Providing Safety Evidence.md
+100644 87d6ef1cea4731d7b90b941c1089f376b9652754 0	notes/The Significance of Artificial Intelligence (AI) in Fishing Crafts and Gears.md
+100644 2dc78ee360633e7ba092c64437e81620f12dc3c2 0	notes/Toward a hybrid approach for the risk analysis of maritime autonomous surface ships- a systematic review.md
+100644 cff5954e8108769af0b2b04fba816f661f9eb61c 0	notes/Towards Adaptive Categories- Dimensional Governance for Agentic AI.md
+100644 681be2d5223803812135b96e8c6ce920503cd4de 0	notes/Towards Guaranteed Safe AI- A Framework for Ensuring Robust and Reliable AI Systems.md
+100644 7e9974a61543e32a09b5438812e3f9119e9db8bc 0	notes/Towards eXplicitly eXplainable Artificial Intelligence.md
+100644 3f683fac899360225c4a696efae1a23889197ef7 0	notes/Towards the adoption of AI, IoT, and Blockchain technologies in Bangladesh's maritime industry- Challenges and insights.md
+100644 5df0886f6f21e496f684cdd116013d268944270e 0	"notes/Uncertainty-Calibrated Safety Gating for Vision\342\200\223Language\342\200\223Action Manipulation Under Domain Shift- Reliability Gains and Intervention\342\200\223Efficiency Trade-Offs.md"
+100644 2669d3cbc60fe4af4e579fc829d0763f2f595205 0	notes/Unpacking Human-AI Interaction in Safety-Critical Industries- A Systematic Literature Review.md
+100644 999764ca7750951b020e5a724346565b0c40b1d5 0	notes/Validation of Factor Weights Affecting Productivity Efficiency in Malaysia's Small-Scale Fisheries Sector.md
+100644 72ebd1d73a5bf476a55f80877d7adc6e26477f37 0	notes/Verification-Guided Shielding for Deep Reinforcement Learning.md
+100644 bc6e58da81a198f0d12e190d5e3455bc296c52a7 0	"notes/XHAILe \342\200\224 Explainable Hybrid AI for Computational Law and Accurate Legal Chatbots.md"
+100644 93ac3e2cd2326ec77f622bc5f98a35f4b22965f5 0	notes/sources/aai-2026-threat-papers/01_legitimacy_layer.md
+100644 4a7a475f8777c740d35197d83ec3c967bc6b88c3 0	notes/sources/aai-2026-threat-papers/02_a4_gov.md
+100644 cf95c883612d4c4854fadef78ad3d749c3c786eb 0	notes/sources/aai-2026-threat-papers/03_controlled_agentic_ai_systems.md
+100644 b2ff98c3e9b31cdd35d150c66705e3abb8e4f130 0	notes/sources/aai-2026-threat-papers/04_dsa_safetybench.md
+100644 44456aadd53a3d71e383bfe9b7a4d43451d30858 0	notes/sources/aai-2026-threat-papers/05_clinical_operational_safety.md
+100644 34e0d7c88b90d74b1704b6338ebf13c02e1c5a43 0	notes/sources/aai-2026-threat-papers/INDEX.md
+100644 00def53153c6a286374c9f58e8b78fa7d1c49431 0	notes/sources/aai-2026-threat-papers/README-source-package.md
+100644 d65e216ac9db14c0c7c706b4c22094e365759b11 0	"notes/umato 2.0 \342\200\224 A Constraint-Based Planning Approach for Safe and Robust Robot Behavior.md"
+100644 f3bda6699f5170951541ae8edd6e5f3d649ca897 0	papers/Artificial Intelligence Risk Management Framework (AI RMF 1.0).pdf
+100644 b322a6f58262fa287de221d65643e29692c6a283 0	papers/Controlled Agentic AI Systems- A Governance-Driven Architecture for Auditable and Reproducible Decision Pipelines.pdf
+100644 63579c25d586ff6c2a32896f48f9b325e889a5a8 0	papers/DSA-SafetyBench- A safety-aware benchmark for artificial-intelligence-based dynamic security assessment in energy systems.pdf
+100644 9d1f2a9a00446dd871bfb7e45d911d8c1c26c08d 0	papers/Defining operational safety in clinical artificial intelligence systems.pdf
+100644 d2bebc6245ecfb1b6bc9fcd10291260eee0fe624 0	papers/The_Legitimacy_Layer_A_Runtime_Governance_Architecture_for_Human_Oversight_in_AI-Assisted_Critical_Decision_Systems.pdf
+100644 b545b3c98fbaff7b1fe5e436a1ea2e2b705edff7 0	papers/books/Architectures of Global AI Governance- From Technological Change to Human Choice.md
+100644 9c4795e89cc41c4e2bdd768225197ca6e65414c0 0	papers/books/Introduction to AI Safety, Ethics, and Society.md
+100644 6e4cb23b5b0b8b16f9ac252e2afefee261efb263 0	papers/books/Prospects of Artificial Intelligence in the Environment.md
+100644 58c3df18fd69579d64220d05cf8a0217e3002643 0	papers/books/dokumen.pub_prospects-of-artificial-intelligence-in-the-environment.epub
+100644 b734e3e886ff6d4a8972ae1a054ed9d76c3e473b 0	papers/comparison-table.md
+100644 f166e02b673b0e55b1dc0994a2185c653b86f0db 0	papers/consolidated-literature-review-gap-matrix.md
+100644 8b1e1f2e73e16a33ff6903ab5162ac1fd47275d8 0	papers/mathrmA4_-Gov_A_Governance_Architecture_for_AI_Service_Systems.pdf
+100644 132a5d45fdaf4405bdd52e3808748db662169c7f 0	papers/paper_tracker.md
+100644 3bda7fc1bd8d31f8382df62e2f7b47e44ca22d0a 0	papers/review-plan.md
+100644 1a020a29f7e02eb1243c22bc42076a2662ce39a2 0	papers/scopus-metrix/README.md
+100644 a193488fe3df32b85b69148dcf630c2a6e3fdbba 0	papers/scopus-metrix/markdown/a-finely-integrated-risk-evaluation-methodology-for-life-critical-embedded-syste.md
+100644 832b465536ab8a0d80efbfbc63193b83a5da21fe 0	papers/scopus-metrix/markdown/a-human-centered-hybrid-ai-framework-for-optimizing-emergency-triage-in-resource.md
+100644 db5f6f2f88677cf7406095e6be7a6cf810e764e6 0	papers/scopus-metrix/markdown/a-hybrid-framework-for-nuclear-grade-artificial-intelligence-assurance-in-autono.md
+100644 298fa9b6f63fabf1da34e58b941db582a0bee92d 0	papers/scopus-metrix/markdown/a-rule-based-shield--accumulating-safety-rules-from-catastrophic-action-effects.md
+100644 b2a00bacffb82b8107f3f478d1ff1040ad7cc6a4 0	papers/scopus-metrix/markdown/a-two-layer-safe-reinforcement-learning-framework-for-multi-constraint-reservoir.md
+100644 1cf164052ea385753d82f355066223311ec525a4 0	papers/scopus-metrix/markdown/adaptive-shielding-via-parametric-safety-proofs.md
+100644 0f995ec76976c24be2ec37b1676859357b3f47b1 0	papers/scopus-metrix/markdown/can-we-defend-against-the-unknown-an-empirical-study-about-threshold-selection-f.md
+100644 4ab2c335b7f04bf50efda1f8455d7bb7adfef6ba 0	papers/scopus-metrix/markdown/causal-structure-learning-assumptions-shape-counterfactual-safety.md
+100644 a55680ba1bdcb0c104205199a3bb0304b7d760c8 0	papers/scopus-metrix/markdown/cost-sensitive-security-controls-for-continuous-integration-pipelines.md
+100644 715fb1184d6c377f7c5c29cb5c0dd22760a795f9 0	papers/scopus-metrix/markdown/dynamic-model-predictive-shielding-for-provably-safe-reinforcement-learning.md
+100644 c53814095d98199083419fa32f8563a5fccfa5f1 0	papers/scopus-metrix/markdown/empirically-derived-evaluation-requirements-for-responsible-deployments-of-ai-in.md
+100644 914f0709145d471486ec1c6f23dea49b89ee61e3 0	papers/scopus-metrix/markdown/expert-evaluation-and-the-limits-of-human-feedback-in-mentalhealth-ai-safety-tes.md
+100644 c50e1e080be1cb380773cc35dfb2b2e37f05d8c6 0	papers/scopus-metrix/markdown/feasibility-first-risk-management-for-clinical-ai--a-deterministic-systems-intel.md
+100644 7be4e6a4bf9cba6264991c3f9cfc715a0819ca5e 0	papers/scopus-metrix/markdown/learning-to-make-adherence-aware-advice.md
+100644 b901cd804ae979180de77198e17f366608140df6 0	papers/scopus-metrix/markdown/merging-deep-learning-with-rule-based-and-explainable-techniques-across-imaging-.md
+100644 4bd6281590140a3576d0ebd54e2996149e2413fd 0	papers/scopus-metrix/markdown/multi-objective-evaluation-of-lightweight-ai-models-on-low-cost-edge-devices-usi.md
+100644 9c85c4f98913744eeeb00a2ed248e73948cbe6c3 0	papers/scopus-metrix/markdown/optimal-runtime-assurance-via-reinforcement-learning.md
+100644 58ca6d157f36b556b01b2f97019b9868ae6a35a3 0	papers/scopus-metrix/markdown/oral-health-reception-and-risk-classification-protocol.md
+100644 70b4ffda2a62f069f8bfd4cc1c048da02b2e24a8 0	papers/scopus-metrix/markdown/pure-past-action-masking.md
+100644 f46ee0d67fbc6ed99ac9d5103159d6ab5df380a9 0	papers/scopus-metrix/markdown/safety-of-human-ai-cooperative-decision-making-within-intensive-care.md
+100644 a1eb03df3eeadf1d0c12542014fe769dbad4752f 0	papers/scopus-metrix/markdown/situation-aware-recommender-systems--a-systematic-review-and-framework-for-trust.md
+100644 65a02d4f78a9afe3ed3a05574e07274cde415845 0	papers/scopus-metrix/pdf/A Finely Integrated Risk Evaluation Methodology for Life-Critical Embedded Systems.pdf
+100644 9c3df4d90578b664c43290c0589730349d10bc48 0	papers/scopus-metrix/pdf/A Hybrid Framework for Nuclear-Grade Artificial Intelligence Assurance in Autonomous Nuclear Power Reactor Operations.pdf
+100644 a097f635dd030002e58be7230b209588904cb67d 0	papers/scopus-metrix/pdf/A RULE-BASED SHIELD- ACCUMULATING SAFETY RULES FROM CATASTROPHIC ACTION EFFECTS.pdf
+100644 29c5d27f41f433a44206140dfd19ee4121d20252 0	papers/scopus-metrix/pdf/A human-centered hybrid AI framework for optimizing emergency triage in resource-constrained settings.pdf
+100644 a8c206a791dacc93a0880d32bc8df2285fef5452 0	papers/scopus-metrix/pdf/A two-layer safe reinforcement learning framework for multi-constraint reservoir operation- Integrating action masking and lagrangian dual method.pdf
+100644 09f5722c2cbb10c7b0d1e8d7d6823834bec96ee8 0	papers/scopus-metrix/pdf/Adaptive Shielding via Parametric Safety Proofs.pdf
+100644 e01e46da7f0e01b5ab770b69dcb72df41acc9bb7 0	papers/scopus-metrix/pdf/Can we Defend Against the Unknown? An Empirical Study About Threshold Selection for Neural Network Monitoring.pdf
+100644 7b3bac1e6bd6a054a1702b25df843f40b4941802 0	papers/scopus-metrix/pdf/Causal Structure Learning Assumptions Shape Counterfactual Safety.pdf
+100644 09fe73692e64356d6511e5e822eba6b49a2bb7f9 0	papers/scopus-metrix/pdf/Cost-sensitive security controls for continuous integration pipelines.pdf
+100644 842ca3e8e6bdfdef9468ef9778ae48ff0472ffc9 0	papers/scopus-metrix/pdf/Dynamic Model Predictive Shielding for Provably Safe Reinforcement Learning.pdf
+100644 22c1c8d857fa75826e785871ee300c91e19d78b8 0	papers/scopus-metrix/pdf/Empirically derived evaluation requirements for responsible deployments of AI in safety-critical settings.pdf
+100644 ad57bed4f9711d07efbc0deef1a18212068a9066 0	papers/scopus-metrix/pdf/Expert Evaluation and the Limits of Human Feedback in MentalHealth AI Safety Testin.pdf
+100644 08b61471bdf5669af7df42899dac78f27113a335 0	papers/scopus-metrix/pdf/Feasibility-First Risk Management for Clinical AI- A Deterministic Systems Intelligence Framework for Release, Monitoring, Rollback and Withholding.pdf
+100644 224dce89174de22ce0ca1bad9871ea581239db04 0	papers/scopus-metrix/pdf/LEARNING TO MAKE ADHERENCE-AWARE ADVICE.pdf
+100644 1bf2977de8c4275f4ed1824f6957c9a5d0486381 0	papers/scopus-metrix/pdf/Merging Deep Learning with Rule-Based and Explainable Techniques Across Imaging Modalities.pdf
+100644 994ba6f733efa2a9bae83816a276d4ff2e846d44 0	papers/scopus-metrix/pdf/Multi-Objective Evaluation of Lightweight AI Models on Low-Cost Edge Devices Using Pareto Fronts.pdf
+100644 d6f07214c8904c2f5eaf23b12831de5f8159076c 0	papers/scopus-metrix/pdf/Optimal Runtime Assurance via Reinforcement Learning.pdf
+100644 fcbcaed3c39244af2cab41245d5ab088c92a5116 0	papers/scopus-metrix/pdf/Oral health reception and risk classification protocol.pdf
+100644 e48b3757d8d8e2d81dafee07ed0543b70c885201 0	papers/scopus-metrix/pdf/Pure-Past Action Masking.pdf
+100644 d030f370c5f2380890f4916b4ce8d4d1d9d5db31 0	papers/scopus-metrix/pdf/Safety of human-AI cooperative decision-making within intensive care.pdf
+100644 275e3afe5a6f150b1ac9602ba25a55177b8918d7 0	papers/scopus-metrix/pdf/Situation-aware recommender systems- a systematic review and framework for trustworthy recommendations.pdf
+100644 53e365c7e548cd2edc3f64d103b82d414d20187f 0	papers/scopus/Final Empirical Characterization of Intermediate Action.pdf
+100644 0d4baae64809ed7aa9167c26e97962f3823390d8 0	papers/scopus/Scopus - Scopus AI - 0.pdf
+100644 a5386a50b44d19a70cd32b5e60136b925df6b532 0	papers/scopus/Scopus - Scopus AI - 1.pdf
+100644 fa2bc8ca42d6060ce3fe57d69bbebad7737fbe25 0	papers/scopus/Scopus - Scopus AI - 2.pdf
+100644 12ba930010dcf2d87cd0c772b0bb2e0f7253f3e3 0	papers/scopus/Scopus - Scopus AI - 4.pdf
+100644 239a3244e0198e9966399f51c5fea7d116024b22 0	papers/scopus/Scopus - Scopus AI - 5.pdf
+100644 02c84416d0fae178e80d8c0429211332567ae13f 0	papers/scopus/Scopus - Scopus AI - 6.pdf
+100644 f4d74e8bb864c433fdd9a875e026202ac55f8676 0	papers/scopus/Scopus - Scopus AI - AI recommendations and runtime architectures.pdf
+100644 195c8c21768cc4f1ae256ad425e641f1430c4277 0	papers/scopus/Scopus - Scopus AI - binary.pdf
+100644 bb3131b69810acf38f86f3141c40442f0d11a49e 0	papers/scopus/Scopus - Scopus AI - formal.pdf
+100644 23d9d85948bf0a14d234a1fdb6cb77ba44b9c7e8 0	papers/scopus/Scopus - Scopus AI - prompt 2.pdf
+100644 3664d9bdeb89c07729b9246535182990b702d63b 0	papers/scopus/Scopus - Scopus AI -3.pdf
+100644 4dc480350218f588104d27048fae3cae685b272a 0	papers/scopus/Scopus - Scopus AI -Area 2.pdf
+100644 b44978f45d01bac49f75da81abe4a990f447f32d 0	papers/scopus/Scopus - Scopus AI-6.pdf
+100644 a682adedc930c0deb623d120149cc6725a618a05 0	papers/scopus/Scopus - Scopus AI.pdf
+100644 9aedade6bbd3f8ed89c5bf064be7a1d9bc67ec21 0	papers/scopus/Search 1 - Research on AI action restrictions under changing conditions.pdf
+100644 a62b12f612c07f4a1b0895c58fba31c57d4e8f8f 0	papers/scopus/Search 2 Multi-Level Risk States in AI, Autonomous, and Decision-Support Systems- Frameworks, Implementation, and Evaluation.pdf
+100644 f8590774588bd2d999e87e4f8563c345dbd5b6fc 0	papers/scopus/Search 3 Empirical Measurement of Runtime AI Safety Mechanism Activation- Mechanisms, Metrics, Risk Levels, and Evaluation Settings.pdf
+100644 59f6c5216f4a36c83dd6443ce56ba0342c9fd8b0 0	papers/scopus/Search 4 Empirical Comparisons of Participation-Only and Intermediate Action-Scope Safety Gates- Measurement, Methodology, and Reporting Practices.pdf
+100644 1dabab7ada28156e99b166202d76bfe447f2733a 0	papers/scopus/Search 5 Isolating Marginal Contributions of Governance Layers in AI Safety.pdf
+100644 935f06309169d94dec846b7ee45e48e231865b95 0	papers/scopus/markdown/Final Empirical Characterization of Intermediate Action.md
+100644 7d283e53e8bed179139ac20094071f4c0bf9a27c 0	papers/scopus/markdown/Scopus - Scopus AI - 0.md
+100644 dac8675790617c722a9f9aba2da2ae90945f601a 0	papers/scopus/markdown/Scopus - Scopus AI - 1.md
+100644 e3306bddeae123ed6dd57581902d88ae8dfe850f 0	papers/scopus/markdown/Scopus - Scopus AI - 2.md
+100644 1b427e304f85f0f68c12f36728ae3de1413b31fa 0	papers/scopus/markdown/Scopus - Scopus AI - 4.md
+100644 5a5b8e97dde617a2dd7ed95f336b833e5a46e89f 0	papers/scopus/markdown/Scopus - Scopus AI - 5.md
+100644 7e2b2d8a8a65b3cb563c4697ca64beb65bed0099 0	papers/scopus/markdown/Scopus - Scopus AI - 6.md
+100644 ef119819e8230f4e6065716efc5d3284fc1a6ca5 0	papers/scopus/markdown/Scopus - Scopus AI - AI recommendations and runtime architectures.md
+100644 82ddedb44a26ada72393b3083cbac3dc60bedf4b 0	papers/scopus/markdown/Scopus - Scopus AI - binary.md
+100644 d4f1367d213bb7ffa8e58477acc0ac06154c11f0 0	papers/scopus/markdown/Scopus - Scopus AI - formal.md
+100644 6f4818d6cb3191a5dd9caa77778bb639dc32fa4b 0	papers/scopus/markdown/Scopus - Scopus AI - prompt 2.md
+100644 64cd6e4e0773ce9c5deb9bc62e1b2ac13c4b9d19 0	papers/scopus/markdown/Scopus - Scopus AI -3.md
+100644 d66897823e4c0acff45510295abedba618731ae5 0	papers/scopus/markdown/Scopus - Scopus AI -Area 2.md
+100644 3195c2909aaa8734d219c09bff3a966b24790745 0	papers/scopus/markdown/Scopus - Scopus AI-6.md
+100644 a51ead3278bf0b31db60f05f27bf758f8666f5a1 0	papers/scopus/markdown/Scopus - Scopus AI.md
+100644 79f469dce1d50d14db132eca2ee7f91b98d14543 0	papers/scopus/markdown/Search 1 - Research on AI action restrictions under changing conditions.md
+100644 96d13292bd894e03ff423cf42df6246d25b78e5c 0	papers/scopus/markdown/Search 2 Multi-Level Risk States in AI, Autonomous, and Decision-Support Systems- Frameworks, Implementation, and Evaluation.md
+100644 76b217514b9ee06e80e920bdd1b4db55af5fc5b5 0	papers/scopus/markdown/Search 3 Empirical Measurement of Runtime AI Safety Mechanism Activation- Mechanisms, Metrics, Risk Levels, and Evaluation Settings.md
+100644 58b800b085ca5b5c4749337dac271a57d2efa68a 0	papers/scopus/markdown/Search 4 Empirical Comparisons of Participation-Only and Intermediate Action-Scope Safety Gates- Measurement, Methodology, and Reporting Practices.md
+100644 d1b3dc4f60e4e22d5e72cc91ce8fb9199d7aba6f 0	papers/scopus/markdown/Search 5 Isolating Marginal Contributions of Governance Layers in AI Safety.md
+100644 a8617ca29bc0c46118ad6f54175ab2f73bcd3145 0	papers/scopus/markdown/search 6 Empirical Measurement of AI Governance Controls.md
+100644 ed27d5b1381a3e752613b664fcb87016033a8fc1 0	papers/scopus/search 6 Empirical Measurement of AI Governance Controls.pdf
+100644 9cefc48ff670b57c009c2135a6722d318d0315db 0	papers/scopus/what is missing/Evaluating Safety-Utility Trade-offs in Selective Prediction for AI Systems.md
+100644 d2a5ebcf4a7e8bed7191b152a4b6c323013bda45 0	papers/scopus/what is missing/Impact of Evaluation Frameworks on Safety-Utility Trade-offs in AI Systems.md
+100644 63cfd119eef9c463d3ef5245053a93b0df63e764 0	papers/scopus/what is missing/Probabilistic Shielding on Safety-Critical AI.md
+100644 95e2217c6a1cf2a9833d1202baf112947f043d07 0	papers/scopus/what is missing/Several methodologies are used to evaluate the trade-offs between safety and utility.md
+100644 83ef09e7211c15876de0ffe8d8b8baea39bc6376 0	papers/scopus/what is missing/comparing Intermediate or Action-Specific AI Restrictions.md
+100644 82b4ff9bc9c591e28fc041ebd2b3689cc172f240 0	"papers/scopus/what is missing/peer-reviewed-research-on-safety\342\200\223utility-trade-offs.md"
+100644 8bbec6ef39b9d61da465ce841a35e21cd245456f 0	papers/search-methodology.md
+100644 84c73329b6d933f8fcc8151b76b39654e31e8ad0 0	papers/sources/A Design Science Research Methodology for Information Systems Research.pdf
+100644 941de948c531e8d09f9c543825e5800482e28d2e 0	papers/sources/A Hybrid AI and Rule-Based Decision Support System for Disease Diagnosis and Management Using Labs.pdf
+100644 6c0b572a4d95c02249f44d9d402412488805a77b 0	papers/sources/A Neuro-Symbolic Framework for Ensuring Deterministic Reliability in AI-Assisted Structural Engineering: The SYNAPSE Architecture.pdf
+100644 5a51a3743099b69632b077746187effabd9c126f 0	papers/sources/A Socio-Technical Multifactor Risk Assessment of Work Accidents among Traditional Fishermen in Batam City.pdf
+100644 a34c7de51cbfe81b6ae5b88b4744926c07f5c9ca 0	papers/sources/A Stage-Gate Decision Process for Guiding the Development of AI Solutions for Preventive Maintenance.pdf
+100644 66c877ab909406bf932a4a9876d952098823f89f 0	papers/sources/A Systematic Literature Review of User Trust in AI-Enabled Systems- An HCI Perspective.pdf
+100644 394513f0f5b36ac13d0123713bd096de229d1736 0	papers/sources/A holistic view of maritime navigation accidents and risk indicators- examining IMO reports from 2011 to 2021.pdf
+100644 06ad508f810c52928c0b34d8bf16a6abe598fbd5 0	papers/sources/A human-centered hybrid AI framework for optimizing emergency triage in resource-constrained settings.pdf
+100644 d9488882a7998be32ba2d0e1a22c6507b6848e98 0	papers/sources/A hybrid recommendation system using association rule mining, i-ALS algorithm, and SVD++ approach- A case study of a B2B company.pdf
+100644 7be70edf304395b26e88dcd8a97fb27f37fa2823 0	papers/sources/A machine learning-based hybrid recommender framework for smart medical systems.pdf
+100644 63e7ae72312c09960b35b022b40526bfda049e76 0	papers/sources/A requirements model for AI algorithms in functional safety-critical systems.pdf
+100644 2749463bf3b48494350dc9f597816a5db5b69ac2 0	papers/sources/A state-of-the-art review of AI decision transparency for autonomous shipping.pdf
+100644 282c13c2903b07ca7bb905a741530ec373808aed 0	papers/sources/AI Safety Landscape for Large Language Models: Taxonomy, State-of-the-art, and Future Directions.pdf
+100644 21558a3cd3132a0cea1e3aea52f83446c8559b5d 0	papers/sources/AI governance systems- A multi-scale analysis framework, empirical findings, and future directions. AI and Ethics.pdf
+100644 0ae30a2b7045b074267dafcd0c47d54111bd91b6 0	papers/sources/AI in Healthcare for Resource Limited Settings: An Exploration and Ethical Evaluation.pdf
+100644 fede4954ad1aeb7e3c0996ba7f12375a660760ed 0	papers/sources/AI in Maritime Security: Applications, Challenges, Future Directions, and Key Data Sources.pdf
+100644 90c3d8ee049af8efdabc78ab8fe374c3e9d84fd3 0	papers/sources/AI, Meet Human.pdf
+100644 945f8feb6aa0f710da997685d271a921b0b22637 0	papers/sources/AI-Assisted Address Validation Using Hybrid Rule-Based and ML Models.pdf
+100644 264d1b9ff833955d357cd3bc74795b0aaf2ce88c 0	papers/sources/AISAFETY- An AI-based smart system for enhancing operator safety in production processes.pdf
+100644 f3b12eb631287d05e9ccb45bcc0a4391d8ef68de 0	papers/sources/ARE WE REGULATING THE RIGHT DIGITAL SYSTEMS? TESTING EMERGING ARTIFICIAL INTELLIGENCE FRAMEWORKS AGAINST REAL-WORLD PUBLIC SECTOR SYSTEMS.pdf
+100644 140ab05be622d8bee8029d3497f56b9da29fd8bb 0	papers/sources/Adaptive Shielding for Safe Reinforcement Learning under Hidden-Parameter Dynamics Shifts.pdf
+100644 5587b7999a4064db4c00e59710ac1f57d9034455 0	papers/sources/Advancing artificial intelligence in fisheries.pdf
+100644 dd649f261a3adf402a85c2fbc50c17669d6c64ed 0	papers/sources/AgentGuard- Runtime Verification of AI Agents.pdf
+100644 6f412628692a057f6cf04b52a0045935bca52782 0	papers/sources/AgentSpec-Customizable Runtime Enforcement for Safe and Reliable LLM Agents.pdf
+100644 11b44b587c2a2b0f21b88cf960b2a3a3c31e2343 0	papers/sources/AgroNova- An Autonomous IoT Platform for Greenhouse Climate Control.pdf
+100644 518717c8dae3db4a6f0a74b26ecff975b792ea7a 0	papers/sources/An Intelligent Framework for Early Detection of AI-Induced Risks in Safety-Critical Systems.pdf
+100644 81b2f91a0047f6f009636dc04b37b54fd9edfc57 0	papers/sources/An operational risk awareness tool for small fishing vessels operating in harsh environment.pdf
+100644 a060fd2fd427c51e0a33b846eb36782ad8b4a513 0	papers/sources/Applications of Artificial Intelligence in Fisheries From Data to Decisions.pdf
+100644 f89d76bc8dce0466c07a5a8b76243572170e5b0f 0	papers/sources/Architectural tactics to achieve quality attributes of machine-learning-enabled systems- a systematic literature review.pdf
+100644 72ab01e5c7407d6975ccf429d8d8c14f5f89e582 0	papers/sources/Artificial Intelligence for Safety-Critical Systems in Industrial and Transportation Domains- A Survey.pdf
+100644 ef8089b355591544372c7e408074d094d572ec56 0	papers/sources/Artificial intelligence in process safety- A review of opportunities, challenges, and future directions for the chemical process industries.pdf
+100644 1c0da3ba181dfe6af0caba4248b90a1f1ab4b054 0	papers/sources/Assurance of AI Systems from a Dependability Perspective.pdf
+100644 962a2678e44f7342f99b29de2c875027be00425b 0	papers/sources/Beyond Component Failures- A System-Theoretic Hazard Identification for AIEnabled Systems.pdf
+100644 ae05f9d3e504fb78b885a073ec9c551d13a6325f 0	papers/sources/CLGuard- A Context-Aware Suppression Framework for Resilient Driving Control.pdf
+100644 af4424ec698471503bb1fde97db924f26ebb8fc3 0	papers/sources/CRANE- Reasoning with Constrained LLM Generation.md.pdf
+100644 9c7bb09836b5e49aa31190abc4e8009264e7a8f6 0	papers/sources/Calibrating Reliance on Automated Advice- Transparency and Trust Calibration Feedback.pdf
+100644 0f5dc555ce7dbacd33aa526b4157416ed7f084ea 0	papers/sources/Collaborative Human-AI Trust (CHAI-T)- A Process Framework for Active Management of Trust in Human-AI Collaboration.pdf
+100644 d88d85e299bea9fc450ee6f864c8719b8373af34 0	papers/sources/Collaborative Intelligence for Safety-Critical Industries- A Literature Review.pdf
+100644 96bfa750c0ac90d00ce73f2f6581501b3fe9fe78 0	papers/sources/Context-Aware Risk Attribute Access Control.pdf
+100644 c145aba3bf7646d47dc3c80d52aca8130435de9c 0	papers/sources/Dealing with Complexity in Design Science Research- A Methodology Using Design Echelons.pdf
+100644 86a5b538dd193103a5a878c61f34f635fe546b78 0	papers/sources/Declarable Integration of NIST AI Risk Management into AI-driven ISMS through Policy-as-Code.pdf
+100644 53a43d2cd66c2952819a1c9c634b02dc97f6fc0b 0	papers/sources/Decoding Trust in Artificial Intelligence- A Systematic Review of Quantitative Measures and Related Variables.pdf
+100644 ed6c391bb287e85f19943649945fc74f5a4e3787 0	papers/sources/Determination of risk perception in small-scale fishing and navigation.pdf
+100644 0dcbde831e91a69f2a2a6dcabc162557ae184a29 0	papers/sources/Developing real-time IoT-based public safety alert and emergency response systems.pdf
+100644 47c807fced5d0307ee9d41bbb080adf45fe6603b 0	papers/sources/Efficient Dynamic Shielding for Parametric Safety Specifications - arXiv preprint v2.pdf
+100644 96fab018f8ffaecb525922d202178ed533ab791f 0	papers/sources/Efficient Model Verification at Runtime through Adaptive Dynamic Approximation.pdf
+100644 7746ba5495f3aaf643a96a3d0d4b38572b610605 0	papers/sources/Environment-Aware Multi-Sensor Fusion for Maritime Domain Awareness- A Comprehensive Review.md.pdf
+100644 7f0d0dfdb2f9c23ce80a87a61babb224a88360a4 0	papers/sources/Evaluating Trustworthiness in AI- Risks, Metrics, and Applications Across Industries.pdf
+100644 dba87ca895c9a15259180efecffddd4165519692 0	papers/sources/Formal Methods for Safety-Critical Machine Learning- A Systematic Literature Review.pdf
+100644 b9cb15e35ddb43c7c01e39bf0483430dcf1cbafd 0	papers/sources/From Linear Risk to Emergent Harm- Complexity as the Missing Core of AI Governance.pdf
+100644 c9b8cff822387bfea723398beb3a54b1b61d64b5 0	papers/sources/From pilots to decision systems: embedding generative AI into strategic decision-making through a socio-technical and governance lens.pdf
+100644 c0f96836a2a80fa820a7938b2a2ccba910dd892d 0	papers/sources/Functional Safety Architectural Patterns for AI-Based Critical Systems.pdf
+100644 7fea66c2ec0ea77fec021896c0234a9fbb514e83 0	papers/sources/GAVEL- Rule-Based Activation-Level Safety for AI Systems.pdf
+100644 fd5a48d95c6d4fab5ab14c99fbc3f1c309960685 0	papers/sources/Generating Context-Aware Contrastive Explanations in Rule-based Systems.pdf
+100644 56ce039e05e0bd749258878cefca385df7c215ee 0	papers/sources/Governed AI-Assisted Engineering- Graduated Human Oversight for Agentic Code Generation in Regulated Domains.pdf
+100644 893592278e458f6235268705891019cbb0012fa1 0	papers/sources/Harnessing AI to map global fishing vessel activity.pdf
+100644 2c2eb0488456a13372b58a39e870d8daaec4a47b 0	papers/sources/How Much Time and Who Will Do It? Organizing the Toolbox of Climate Adaptations for Small-Scale Fisheries.pdf
+100644 ffdef71b4d5b3911ebc9bc069656401116c237e9 0	papers/sources/Human-AI interaction in safety-critical network infrastructures.pdf
+100644 108494c3dbfa156292be6576f3bd3f01ed6ea9e9 0	"papers/sources/Human\342\200\223AI Safety- A Descendant of Generative AI and Control Systems Safety.pdf"
+100644 61f66e841e833afbe48f9752a64d5dbc42c9273d 0	papers/sources/HySAFE-AI- Hybrid Safety Architectural Analysis Framework for AI Systems- A Case Study.pdf
+100644 7b3bad0e56ec6332e0993e9d3f295ea4d01110fd 0	papers/sources/Hybrid Quality-Based Recommender Systems- A Systematic Literature Review .pdf
+100644 83d3e0cac7c18e0d6d3f58b54ef9cf038b51e411 0	papers/sources/INSYTE- A Classification Framework for Traditional to Agentic AI Systems.pdf
+100644 352e9d45aeb0210130f2d4da768a0b364f2a13c8 0	papers/sources/Implementing Artificial Intelligence in Safety-Critical Systems during Operation: Challenges and Extended Framework for a Quality Assurance Process.pdf
+100644 47b2af219d0a273da2847a80e9b298f8c1e08407 0	papers/sources/Industrial Expert Systems Review- A Comprehensive Analysis of Typical Applications.pdf
+100644 a6680e5cdeb2f8a1a32306c855070c5694f9075d 0	papers/sources/International AI Safety Report 2026.pdf
+100644 c4775e0d699117f43ced1db9ddfc86ae9e98dc7a 0	papers/sources/Interplay of traditional knowledge and adaptive capacity in climate change adaptation of small-scale fishers in central Terengganu, Malaysia.pdf
+100644 0fd08a022fc4f4db729da8b86a2180de9939ab65 0	papers/sources/Is Trust Correlated With Explainability in AI? A Meta-Analysis.pdf
+100644 fa7c8d1f1ac4efdd70961cc2f76939359bf167d8 0	papers/sources/Knowledge-based recommender systems- overview and research directions.pdf
+100644 d5ae4bc3c51a6e65d01bc69d0513f42eeea71a3a 0	papers/sources/LLMs are Single-threaded Reasoners- Demystifying the Working Mechanism of Soft Thinking.pdf
+100644 8d6a7b8be2009192654129a0a4d4e0870c7852ba 0	papers/sources/Lessons from complex systems science for AI governance.pdf
+100644 7591e0981cf143da14ea9a9f3dac5b4624a25d5a 0	papers/sources/Levels of Autonomy for AI Agents.pdf
+100644 d1172e317a1f31201499efb5b6984d18a98a03a6 0	papers/sources/Managing extreme AI risks amid rapid progress.pdf
+100644 f6879c044651f045d7434bd061277c32407c9229 0	papers/sources/Mapping the Decision-Making Factors of Small-Scale Fishers- A Case Study of Penang.pdf
+100644 c9cbd2c2562020346cb752bc85bf905e6ffa3aa4 0	papers/sources/Measuring trust in artificial intelligence- validation of an established scale and its short form.pdf
+100644 d61e0348b8f96e2a073b159b8dc7b4121f532a20 0	papers/sources/Modular control architecture for safe marine navigation - Reinforcement learning with predictive safety filters.pdf
+100644 8842815fba310b3457ebb06e8466badeddde1fc5 0	papers/sources/OWASP Top 10 for Agentic Applications 2026.pdf
+100644 897bfc387d9d68601e0bffc25cb746a3783248ff 0	papers/sources/On the Relevance of Logic for Artificial Intelligence, and the Promise of Neurosymbolic Learning.pdf
+100644 1cc6db21e972194552f41c55660a1d123ac0bd49 0	papers/sources/Overview of the Fishery and Aquaculture Sectors in Malaysia.pdf
+100644 8cac48177eb6c0641dfcf6866d69bb342c34202d 0	papers/sources/PIGDreamer- Privileged Information Guided World Models for Safe Partially Observable Reinforcement Learning.pdf
+100644 dc155cae8304a256fa0ffb6779aa80750d1475b0 0	papers/sources/POD-Attention- Unlocking Full Prefill-Decode Overlap for Faster LLM Inference.pdf
+100644 1db536fccfc3d7f1de6952197348dd5b73d2b12b 0	papers/sources/Peskas- Automated analytics for small-scale, data-deficient fisheries.pdf
+100644 cc543b78d0c8eb44d30b5af70f9c01eb204a4afd 0	papers/sources/Pro2Guard- Proactive Runtime Enforcement of LLM Agent Safety via Probabilistic Model Checking.pdf
+100644 7977ef9f019394b0c90e6cc2992a51ac52538efc 0	papers/sources/ProSh - Probabilistic Shielding for Model-free Reinforcement Learning.pdf
+100644 e581097675c44eb24f26d348e095b5a4f3b8ee0a 0	papers/sources/Probabilistic Shielding for Safe Reinforcement Learning.pdf
+100644 669627b851b778ab9fdc1a2cef3ef967693ee971 0	papers/sources/Proposal of Restrictions on the Departure of Korea Small Fishing Vessel according to Wave Height.pdf
+100644 8f4a82c0ca5afb2ef5b93e18f3af0a95a0346f8f 0	papers/sources/Quantifying uncert-AI-nty- Testing the accuracy of LLMs' confidence judgments.pdf
+100644 fc4315346e73b688d71c6407032e760335f6947b 0	papers/sources/Questioning Trust in AI Research- Exploring the Influence of Trust Assessment on Dependence in AI-Assisted Decision-Making.pdf
+100644 001235e822ea8698209b322472f319028a016fa7 0	papers/sources/Requirements Analysis for an Intelligent Workforce Planning System- A Socio-Technical Approach to Design AI-Based Systems.pdf
+100644 e2418c8144c745a96cb39b00848ce202b05d4e3e 0	papers/sources/Responsible AI in the Global Context- Maturity Model and Survey.pdf
+100644 584e7b681e2f7cd3ecb387abdf54dd24430599d1 0	papers/sources/Rethinking data-efficient artificial intelligence for low-resource settings.pdf
+100644 eb47b817295fe92b41bfce9fd7eed891267ca49e 0	papers/sources/Risk Perception in Complex Systems- A Comparative Analysis of Process Control and Autonomous Vehicle Failures.pdf
+100644 2d6fd7ff3eca4345197d9b85c2d03242f249b013 0	papers/sources/Rule-Based Reasoning and Its Role in Intelligent Decision Making.pdf
+100644 497e3ebe06c605809528d9276e5853bd23947b4d 0	papers/sources/SAFEXPLAIN: a Complete Approach Towards Trustworthy AI-Based Safety-Critical Systems.pdf
+100644 f53146990e289924bb2f8e5a9595f0708c2ddbde 0	papers/sources/SHIELDAGENT- Shielding Agents via Verifiable Safety Policy Reasoning.pdf
+100644 69676f7e37d103ac7613f295135fa2ac446870e7 0	papers/sources/STABILITY, SEAKEEPING AND SAFETY ASSESSMENT OF SMALL FISHING BOATS OPERATING IN SOUTHERN COAST OF PENINSULAR MALAYSIA.pdf
+100644 37ec50f713d3f49577e7017c5348c8beaaf4c03a 0	papers/sources/Safe Reinforcement Learning Using Probabilistic Shields.pdf
+100644 080533ae86d7204cbc2809488ffcbb7a69ecbb3f 0	papers/sources/Safe Reinforcement Learning via Recovery-based Shielding with Gaussian Process Dynamics Models.pdf
+100644 e4cad319333113172e9ee82137766dbde6d894e5 0	papers/sources/Safe Reinforcement Learning via Shielding under Partial Observability.pdf
+100644 d85989538b7a0b3064be0d2fab032a8bdaee2672 0	papers/sources/Safe reinforcement learning via adaptive robust model predictive shielding.pdf
+100644 3d15c3c74bde18262a6eacf2b00dd81f41437231 0	papers/sources/Safeguarded AI-Driven Semantic Communication- Design Principles, Architecture, and Challenges.pdf
+100644 f84bd1e626fb118a28b55ec76d304ab1398f1921 0	papers/sources/Safety Shielding under Delayed Observation.pdf
+100644 77e2df189be68301bbdac6b03a1f33cde317480a 0	papers/sources/Safety-Enhanced Deep Reinforcement Learning for Autonomous Driving: Dare to Make Mistakes to Learn Better and Faster.pdf
+100644 93dcef8c6f0d0de1d1dc1afcba02f605bf9f4bde 0	papers/sources/Securing the future- AI-driven cybersecurity in the age of autonomous IoT.pdf
+100644 927305826bf0c2a3daf7e773b9dbfe7a12e6c5a7 0	papers/sources/Shielded Reinforcement Learning- A review of reactive methods for safe learning.pdf
+100644 e06123a0fccd17a1a5b0774bb4a3906a638b9c99 0	papers/sources/Shields for Safe Reinforcement Learning.pdf
+100644 27cfb4e192c170f35f81c8332fefe61f255e9db1 0	papers/sources/Smart Aquaculture- IoT and AI Application for Sustainable Fisheries.pdf
+100644 13d5e79e646ed9ed9924036e6e2f8ce44fbeb637 0	papers/sources/Smart technologies in aquaculture- An integrated IoT, AI, and blockchain framework for sustainable growth.pdf
+100644 36af08424d9cd607fb0dbb6edd7e744e5377582f 0	papers/sources/Survival Decisions and Adaptation Strategies of Smallscale Fishers in the Face of Extreme Weather Impacts in Coastal Areas.pdf
+100644 f1f134111982086c008ad5aa290cb839a58089f8 0	papers/sources/Swiss Cheese Model for AI Safety- A Taxonomy and Reference Architecture for Multi-Layered Guardrails of Foundation Model Based Agents.pdf
+100644 3b174804cde4df5b6a70dd04bbfbb3f997471ac8 0	papers/sources/THE CONTROLLABILITY TRAP- A GOVERNANCE FRAMEWORK FOR MILITARY AI AGENTS.pdf
+100644 e3421f640acf1db6f44e4dc6fd97cc39ecddf4c0 0	papers/sources/The Comprehension-Gated Agent Economy: A Robustness-First Architecture for AI Economic Agency.pdf
+100644 74a7f25f10d867ffcde603a5a3d25910c6d4d56d 0	papers/sources/The Road to Safe Automated Driving Systems: A Review of Methods Providing Safety Evidence.pdf
+100644 184b91ac54d178168951aec116b25e179efb190f 0	papers/sources/The Significance of Artificial Intelligence (AI) in Fishing Crafts and Gears.pdf
+100644 d4681ae0d77ff518560e1ca55ef15be62b883cc0 0	papers/sources/Toward a hybrid approach for the risk analysis of maritime autonomous surface ships- a systematic review.pdf
+100644 75f4a9c1b99e3f85f2ab4ddf8a53f752a3c0605e 0	papers/sources/Towards Adaptive Categories- Dimensional Governance for Agentic AI.pdf
+100644 9fd879c11adfb984c9827ed4e9d7eb502b7d5a05 0	papers/sources/Towards Guaranteed Safe AI- A Framework for Ensuring Robust and Reliable AI Systems.pdf
+100644 3a08d2b0e4a6b4fc69fa862be9fc7a0fc317c87a 0	papers/sources/Towards eXplicitly eXplainable Artificial Intelligence.pdf
+100644 5c027abc00cd8f8ea23458ce8f6c66a4b34d0f67 0	papers/sources/Towards the adoption of AI, IoT, and Blockchain technologies in Bangladesh's maritime industry- Challenges and insights.pdf
+100644 df3f6951b2d3c4df873d2a8303845e8b113e56c9 0	papers/sources/Tumato 2.0 - a constraint-based planning approach for safe and robust robot behavior.pdf
+100644 5640595cb3cd9335344b1456bbe1c4e874ec0b9c 0	papers/sources/Uncertainty-Calibrated Safety Gating.pdf
+100644 fa01406ec8c2a4ca000c83820435c5a321f857a5 0	papers/sources/Unpacking Human-AI Interaction in Safety-Critical Industries- A Systematic Literature Review.pdf
+100644 cb8743f815cfb204e15aff41a8dcebe85d2ea21b 0	papers/sources/Validation of Factor Weights Affecting Productivity Efficiency in Malaysia's Small-Scale Fisheries Sector.pdf
+100644 6eb05d3da617fccbcb1091461f88e2a222fcfc1f 0	papers/sources/Verification-Guided Shielding for Deep Reinforcement Learning.pdf
+100644 ec4591d3e54498f123c3ac09db545d827db8c115 0	"papers/sources/XHAILe \342\200\224 Explainable Hybrid AI for Computational Law and Accurate Legal Chatbots.pdf"
+100644 d080054ed9c57d27b866ad92c7eadc8f4ef7385b 0	papers/sources/markdown/a-socio-technical-multifactor-risk-assessment-of-work-accidents-among-traditiona.md
+100644 6b8adda9548a6973490bd15758ec1cb7a71a01f2 0	papers/sources/markdown/an-intelligent-framework-for-early-detection-of-ai-induced-risks-in-safety-criti.md
+100644 95cce8f3c2cab520aec012ea6469c7638cce5738 0	papers/sources/markdown/an-operational-risk-awareness-tool-for-small-fishing-vessels-operating-in-harsh-.md
+100644 006991743bb0ca8fb459bf929690c0ab4aecb50a 0	papers/sources/markdown/beyond-component-failures--a-system-theoretic-hazard-identification-for-aienable.md
+100644 f0c40ceeaa6185078d9460e7ef8500d14bce21cc 0	papers/sources/markdown/declarable-integration-of-nist-ai-risk-management-into-ai-driven-isms-through-po.md
+100644 6baee023e2bfd30c6f4fdef8f5d01cf320308c88 0	papers/sources/markdown/efficient-model-verification-at-runtime-through-adaptive-dynamic-approximation.md
+100644 0f29798edfe76ba6068bd1f2a3afa8539a7cc321 0	papers/sources/markdown/functional-safety-architectural-patterns-for-ai-based-critical-systems.md
+100644 888a49b4cbd8ee8a5e50d46067e54633e0d604d7 0	papers/sources/markdown/implementing-artificial-intelligence-in-safety-critical-systems-during-operation.md
+100644 ac442a0c2a4fd32fae2a49bd55d049aa5e02943b 0	papers/sources/markdown/interplay-of-traditional-knowledge-and-adaptive-capacity-in-climate-change-adapt.md
+100644 27b146dd0c9581813cf1a8b11e53029c61df1654 0	papers/sources/markdown/pigdreamer--privileged-information-guided-world-models-for-safe-partially-observ.md
+100644 7587d38561a7fde3e6313f03eff3133bc905ffcb 0	papers/sources/markdown/prosh---probabilistic-shielding-for-model-free-reinforcement-learning.md
+100644 7bc99245e2729c673b3a3b8ff8a4279531b888cf 0	papers/sources/markdown/safe-reinforcement-learning-using-probabilistic-shields.md
+100644 8207ef623a1bdd8b3764ca6c345ccfda5a39ef09 0	papers/sources/markdown/safe-reinforcement-learning-via-recovery-based-shielding-with-gaussian-process-d.md
+100644 d123cbcb1199d32bec1a1ca827522be7003b30ef 0	papers/sources/markdown/safe-reinforcement-learning-via-shielding-under-partial-observability.md
+100644 3c58c4f25d0ea02583f23038925cf776dda62711 0	papers/sources/markdown/safety-shielding-under-delayed-observation.md
+100644 1447d393ca21674d525d56b05f2ceed36bbbc4f8 0	papers/sources/markdown/stability-seakeeping-and-safety-assessment-of-small-fishing-boats-operating-in-s.md
+100644 db772ad258af7c81443108cad8888ac75d1bf34c 0	publications/active/aai-2026/drafts/_abs_draft.txt
+100644 c97a16b625d1f679acd33762d3ded32fe0d0ac9d 0	publications/active/aai-2026/drafts/_integrated_body.md
+100644 045588cbc452b3b0d0ce76d12363ad2adca81f05 0	publications/active/aai-2026/drafts/_p7a_body_old.md
+100644 408490e80895d6136e309be0f6062d9c458d6776 0	publications/active/aai-2026/drafts/_p8_body.md
+100644 c97a16b625d1f679acd33762d3ded32fe0d0ac9d 0	publications/active/aai-2026/drafts/_phase5_body_old.md
+100644 6a98bf65a340f7ffcc84ecc85205cdcdd230fd92 0	publications/active/aai-2026/drafts/aai-2026-a4-layout-assessment.md
+100644 e4c381ccc7fbc62e7d67250630be13f4dcce4ab0 0	publications/active/aai-2026/drafts/aai-2026-author-verification-required.md
+100644 38f064c05545dbdd73344a077f50f8b6f47af07f 0	publications/active/aai-2026/drafts/aai-2026-evidence-resolution-and-configuration-register.md
+100644 0fc421cc4e872f630cf5aa7d2df4e4438b5ce7e4 0	publications/active/aai-2026/drafts/aai-2026-figure1-182mm-nocaption.png
+100644 5a4e87be6ba984e3f66134728cc5a243fc1a76e9 0	publications/active/aai-2026/drafts/aai-2026-figure1-182mm.html
+100644 cd38e24a4f026220de216b40cdf1335839e7e913 0	publications/active/aai-2026/drafts/aai-2026-figure1-182mm.png
+100644 314556d3a5f70b968f475f899771f166c4f5dadf 0	publications/active/aai-2026/drafts/aai-2026-figure1-canonical-data.csv
+100644 018208ea5941d9b4e5be6a18856ca43de33fee8a 0	publications/active/aai-2026/drafts/aai-2026-figure1-manuscript-audit.md
+100644 04a3082ab43120b96ffc339ed8934dde26334392 0	publications/active/aai-2026/drafts/aai-2026-figure1-v3-change-log.md
+100644 c649fb24e2721b63fb623d3f7e02284521c23fef 0	publications/active/aai-2026/drafts/aai-2026-figure1-v3-nocaption.png
+100644 a410f3107159387234ad41cc849497ec7942bf60 0	publications/active/aai-2026/drafts/aai-2026-figure1-v3-source.html
+100644 446112678a1229fd96c8d664b9fc82ff86bb1856 0	publications/active/aai-2026/drafts/aai-2026-figure1-v3.png
+100644 4f11616f9efb238a13137c0c925dcdcce3321d49 0	publications/active/aai-2026/drafts/aai-2026-figure1-v4-audit.md
+100644 b7410636f6f1990b8a98df549a442d60570e4f58 0	publications/active/aai-2026/drafts/aai-2026-figure1-v5-nocaption.png
+100644 47845ce7b851808625a51bcaf6bc90bb7c06c430 0	publications/active/aai-2026/drafts/aai-2026-figure1-v5-source.html
+100644 a949ed167148a84e3f2c4ccd8f7519ea2ec60559 0	publications/active/aai-2026/drafts/aai-2026-figure1-v5.png
+100644 f1b55cd2edf48f4ea5b664250829b8295b1d40c9 0	publications/active/aai-2026/drafts/aai-2026-figure1-v6-nocaption.png
+100644 212c7acf808f7610712dd7b70129ff4e50652971 0	publications/active/aai-2026/drafts/aai-2026-figure1-v6.html
+100644 4c84514138a6e238766cc5e635ebea3f486ac3c5 0	publications/active/aai-2026/drafts/aai-2026-figure1-v6.png
+100644 05fa282815ee6ec9c81539143ca05953cb0547f0 0	publications/active/aai-2026/drafts/aai-2026-figure1-v7-nocaption.png
+100644 fe6f57d187f645b75f7fc00a5ba8c505faa8c45d 0	publications/active/aai-2026/drafts/aai-2026-figure1-v7.html
+100644 02c90ba00be5cad8b3e13f388d7d1a391244bf2b 0	publications/active/aai-2026/drafts/aai-2026-figure1-v7.png
+100644 f11e925ae762cf3318ca187164aeb5cf1f57fd7f 0	publications/active/aai-2026/drafts/aai-2026-independent-presubmission-audit.md
+100644 3d12d87a3bcd7151000f914ebaa54d0ccc55be6d 0	publications/active/aai-2026/drafts/aai-2026-independent-review-v8.md
+100644 7516f65a194fffbb525f568ce43c2cff88e9a304 0	publications/active/aai-2026/drafts/aai-2026-issue-A-B-evidence-audit.md
+100644 6b8bb7485bae0cf58696b2b4dba671886a655ffc 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-abstract.md
+100644 d8330d96553c08e6595df2cd858edc74a1c4169d 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-full-assembled.md
+100644 2cdf3d9f051a82b25bb1ed794edd14ca7b96d556 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-ieee-layout.docx
+100644 e05c793945789522509952a20faf4f3972445d90 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-ieee-layout.pdf
+100644 22f71596d71a4a66fb1827af11919a86b2d5f97e 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-integrated-revised.md
+100644 bdce5d785361ac601d5e7f769e5a65857343ebf0 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-integrated.md
+100644 60afa8c36b9ab2474bd92b3e3db3322e929250f6 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-phase1-revised.md
+100644 b9e14b9c63bfb015e81d66775a6b4169e88999d7 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-phase1.md
+100644 d58de7bdc046eb4b9a7fe58684c410eae42eef22 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-phase2-revised.md
+100644 f4fad3a165159e870c3d2649ecd49c94b319bea0 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-phase2.md
+100644 b37333e56dfe4ab4853e905bc9dd73b57d10ff33 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-phase3-revised.md
+100644 4a79635b49eef5d0955a91d32d53a55319c88303 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-phase3.md
+100644 3ce5c6f427136a7b1c37311c1612f82d01db623d 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-phase4.md
+100644 5ce586fb069f5a7b528147afa1affc147398e87f 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v1-prefinal.md
+100644 8eeff85bf745cb8dbd06c0f8b9d52b038f32b84e 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v10-final-A4.docx
+100644 fc1d33a3449958efcb38f06b3189ea4598e917d6 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v10-final-A4.pdf
+100644 0fe2e849adc94d3a134e38709517f44a6616ee95 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v11-renumbered-A4.docx
+100644 64df063d76176982bbf656d56d08a57084f956a2 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v11-renumbered-A4.pdf
+100644 379a511a997fad31b6cf8ce880e3a4a699a56bf7 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v2-revised.docx
+100644 ae56f8406faaf0149b6e0bbdee628a5b40aa475d 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v2-revised.pdf
+100644 8971d68a007d51dbfb7c2c5d8c0c9ead3329f0f0 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v3-evidence-corrected.docx
+100644 591e0ae5f5aebb9beccb317266f5f1a65f0b2d53 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v3-evidence-corrected.pdf
+100644 410325c71180cd3119fb6a0513e19a7860dfde57 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v4-final-revised.docx
+100644 8b3b2d266e16b14926a1524d334b3670ab46dc5a 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v4-final-revised.pdf
+100644 6c2e96169130ce116f83f83a823794a126e301f3 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v5-figure-enlarged.docx
+100644 962fb53561f287ddf5315602e53cd485a03b7026 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v5-figure-enlarged.pdf
+100644 3a08ebca4eb8fe9a1e8d018ad7abb0d71e1adefa 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v6-rewrite-v2.docx
+100644 7facde3d481db0cd1f91783268fce0059814d856 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v7-rewrite-v2.docx
+100644 313f34550b6893c63ad2ca211e9ca76a6c0ef3ea 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v9-revised-A4.docx
+100644 c97f1e00b4832cc4ee78a5aced8866e883604736 0	publications/active/aai-2026/drafts/aai-2026-manuscript-v9-revised-A4.pdf
+100644 854a3e9072f3fde9314250dbc536526d422e7d39 0	publications/active/aai-2026/drafts/aai-2026-phase7-evidence-resolution.md
+100644 3c8d3e72a9120beac0f1f78dbf01beab5a0f263b 0	publications/active/aai-2026/drafts/aai-2026-phase8-reference-audit.md
+100644 a4c3fb256ae2c6e401b7ca680eb8a2a1dc4e2691 0	publications/active/aai-2026/drafts/aai-2026-phase9-layout-submission-audit.md
+100644 95e9e123a1a22469f186fede251234f1ee398ade 0	publications/active/aai-2026/drafts/aai-2026-revision-change-control.md
+100644 8251d331f37f365bf3433d09bfd1d54380447b78 0	publications/active/aai-2026/drafts/aai-2026-revision-log.md
+100644 18bcd13b19f8764963de5cb97006585c772a78e9 0	publications/active/aai-2026/drafts/aai-2026-v10-final-verification-report.md
+100644 1a1f991d8f6bb94d687d17487b8362807c6fea0d 0	publications/active/aai-2026/drafts/aai-2026-v11-citation-renumbering-report.md
+100644 3b9fec1e180bd82b001cc847a820b88f9302c4af 0	publications/active/aai-2026/drafts/aai-2026-v4-author-verification-required.md
+100644 920136c0a5874066dbf5034ffaf98664d0428b61 0	publications/active/aai-2026/drafts/aai-2026-v4-final-verification-report.md
+100644 2f1b68439cceebf6e8a1299765e2d70cc3c52f61 0	publications/active/aai-2026/drafts/aai-2026-v4-revision-log.md
+100644 e27a240acf813320d55d562e477ef17ac51a0fd2 0	publications/active/aai-2026/drafts/aai-2026-v8-A4-ieee-6pp-render.pdf
+100644 0583722c269f6f2c986aa0c41cd873b3a7e1f4c9 0	publications/active/aai-2026/drafts/aai-2026-v9-revision-report.md
+100644 783404c2e145f76399904ceaebfb839164e9be2d 0	publications/active/aai-2026/drafts/audit-C1-resolution-provenance-investigation.md
+100644 3cb913b8c853d39189a06b1d3672639a01b72078 0	publications/active/aai-2026/drafts/audit-M1-wave-threshold-provenance-investigation.md
+100644 676c555e2f71f8436e19ca756b684af0cd930ef0 0	publications/active/aai-2026/drafts/audit-M2-delta-l2-participation-vs-scope-investigation.md
+100644 c8ea6663f1d1e8500e669150bfb90bd3259c361e 0	publications/active/aai-2026/drafts/audit-M3-daylight-policy-participation-disagreement-investigation.md
+100644 1fef08713ebd0d6b2b77b224b5eb598c7ea926d6 0	publications/active/aai-2026/drafts/audit-M6-reproducibility-availability-investigation.md
+100644 2d722aebd4e24559f8668da6110dc54a5d269de4 0	publications/active/ipsci-2026/README.md
+100644 8e987f59731c7d3aa415914b526f41c059de64e2 0	publications/active/ipsci-2026/correspondence/2026-xx-xx-acceptance-iposci-2026.md
+100644 dea7f33abeaf58447ddd34c65d9463e737fb4b3f 0	publications/active/ipsci-2026/revision-notes.md
+100644 53f07fe08187cbeb6aeddd8eba58d1fcb20f6362 0	publications/active/ipsci-2026/session-log.md
+100644 f696661b804ec4bb586434eba92defefe573235a 0	publications/active/ipsci-2026/submissions/archive/ipsci-2026-extended-abstract-v2-humanized.md
+100644 5b574130d8346ff87ae259f5c4abfcdf3d725d9e 0	publications/active/ipsci-2026/submissions/archive/ipsci-2026-extended-abstract-v2.md
+100644 18291704b5ee207d2010c5ebd9c8e5b021d89ebf 0	publications/active/ipsci-2026/submissions/archive/ipsci-2026-extended-abstract-v3-slr.md
+100644 2cb78cc75ccd93385804b2ef62873a8332ea6e42 0	publications/active/ipsci-2026/submissions/archive/ipsci-2026-paper-v1.md
+100644 01ef4988ccf32a81f0f6e14d10509f870121d6c6 0	publications/active/ipsci-2026/submissions/archive/ipsci-2026-paper-v2.md
+100644 637e064a4c3782feb13e586b421fc88cd6d11574 0	publications/active/ipsci-2026/submissions/archive/ipsci-2026-paper-v3.md
+100644 637e064a4c3782feb13e586b421fc88cd6d11574 0	publications/active/ipsci-2026/submissions/archive/ipsci-2026-paper-v4.md
+100644 77bcadf7f54cf43591e304404deceef4fb6fb381 0	publications/active/ipsci-2026/submissions/archive/ipsci-2026-paper-v5.md
+100644 6a104f8ba33b82a941994d4d80474c6c6fcc3027 0	publications/active/ipsci-2026/submissions/archive/ipsci-2026-paper-v5.pdf
+100644 1a091f81815e3b5893f377846032b17d893963ce 0	publications/active/ipsci-2026/submissions/archive/ipsci-2026-paper-v6.md
+100644 600c02a813ba276215521570227991051b1a429b 0	publications/active/ipsci-2026/submissions/archive/ipsci-2026-paper-v7.md
+100644 429ba78a9094f26783150cf28713a97b7499979a 0	publications/active/ipsci-2026/submissions/archive/ipsci2026-introduction.md
+100644 7a2cdeb5dd58a33fe523a830387922f62517d291 0	publications/active/ipsci-2026/submissions/extended-abstract-2026-09-16/extended-abstract.md
+100644 eaa5c60e56e197c937804b7770a696babc30e659 0	publications/active/ipsci-2026/submissions/v1-initial-submission/manuscript.md
+100644 315fd89e26e56574ab4e74c0faeb485f3dda32e4 0	publications/active/ipsci-2026/submissions/v2-post-review/manuscript-v2.5-submitted.md
+100644 b3d69948f4d8df0f5907850c8d574fa41b643ec7 0	publications/active/ipsci-2026/submissions/v2-post-review/manuscript.md
+100644 dfd25f0ae6beee62499132cbfae7edc75ccf1937 0	publications/active/ipsci-2026/submissions/v3-revision/manuscript-v3.md
+100644 8acbcd95a3ef529de7757fd33509073b61866270 0	publications/active/ipsci-2026/submissions/v4-amict-rebuild/drafting-report.md
+100644 57ea0c062fe8f3fee8e1690b7a4e792151fe6716 0	publications/active/ipsci-2026/submissions/v4-amict-rebuild/manuscript.md
+100644 1e474b9dd3757fd83b4232c0074eefb864e07a80 0	publications/active/ipsci-2026/submissions/v4-amict-rebuild/post-draft-audit.md
+100644 e43b2c2030c4fd3b48f0b85f65db6358ec9c9a71 0	publications/active/ipsci-2026/supervisor-feedback-response.md
+100644 10f1df44cfafcdcd4babedfc0556491efc3296fe 0	publications/active/ipsci-2026/supervisor-feedback-response.pdf
+100644 5b82c01226e8e438a02b4d602ba53bda4af2411c 0	publications/active/journal-1/README.md
+100644 5a59d15fc9a6092830b74d598218d533a97742e2 0	publications/active/journal-1/algorithm-specification.md
+100644 dfa6dc7b7ba1d96a0dc0538526f58e591c5f3234 0	publications/active/journal-1/correspondence/notes.md
+100644 e45ecba3de681f493cfe881b916bf47d0e9e1f9b 0	publications/active/journal-1/evaluation-baseline-decision.md
+100644 9dc188556ba8db5d2f5a47c65998ea0bb60d86d8 0	publications/active/journal-1/evaluation-specification.md
+100644 e2b5efe253fdf7c77d69f82aa3aad3d59c5c9d55 0	publications/active/journal-1/layer3-prototype-specification.md
+100644 e04e7c0013c49ddcbc05c71125bc399799a63e75 0	publications/active/journal-1/research-design.md
+100644 c2e582f8a653e27ad5632f3aac97cc7188d012e0 0	publications/active/journal-1/section-5-plan.md
+100644 84471eae14110c6f6a9fa5f7357b291c5409a891 0	publications/active/journal-1/section-6-plan.md
+100644 baa2b050fa1d88849d7d0ee8d945fdea51a682ac 0	publications/active/journal-1/session-log.md
+100644 3f09ad661268ed23fffec977214a9e75ad95bc0c 0	publications/active/journal-1/submissions/v1-initial-submission/manuscript.md
+100644 18ee65881793e4c27f970c1dcf3f2efc79df0fa0 0	publications/active/journal-2/README.md
+100644 c28d6aaff4035e53186a05b6d66c72384e02ca8e 0	publications/publication-plan.md
+100644 e0c56766643db52b8a1e396248204b9f086fffb5 0	publications/templates/journal-template.md
+100644 52ade46f5f56c4ced302c4ec221dae61701c88ef 0	publications/templates/response-to-reviewers-template.md
+100644 f971055883d204434b1f90a4845bdb756562c310 0	requirements-aai-2026.txt
+100644 a68a0c1e59144bab83d4696e2e2ac5dbb4e18cc1 0	research/d4-critical-review.md
+100644 0f5d346706bde9aeb0eb3afd5fe60f50c2ce7cc5 0	research/d4-reference-validity-and-non-degeneracy.md
+100644 bb9b727ea4a1d4032550a466cadd16067ebf0586 0	research/n1-n4-causal-replication-spec-r2.md
+100644 4ef1a92d653e69ccf1eced905f34c1e34a255e66 0	research/n1-n4-causal-replication-spec-r3.md
+100644 df0be6ce83a9197947eaba938d16c10c1a8adf13 0	research/n1-n4-causal-replication-spec.md
+100644 794965ad33e99f4c447afa7c8e41fad22ced752a 0	research/next-research-decision-package.md
+100644 c1dbbb4556f03e65e05bae3610d392c8f8085fe6 0	research/next-research-plan.md
+100644 52d74a2618fb661fc2bd76331ffe30e4b9830ecd 0	research/non-degeneracy/causal/availability-attestation.json
+100644 be69a20a912d66c31c2adb8275e13c399d83a5c7 0	research/non-degeneracy/causal/case-table-G-A.csv
+100644 514e17daf5b7a2de17c2ecabd17d9dba246680c3 0	research/non-degeneracy/causal/case-table-G-B.csv
+100644 bcdcc0dd3816c094efc56bf66e8d87067331f61e 0	research/non-degeneracy/causal/case-table-G-L.csv
+100644 85b160b7d619b3190352ed6882b250615cf3369d 0	research/non-degeneracy/causal/causal-replication-results.md
+100644 8302784b78771126a8778553820014e18967238b 0	research/non-degeneracy/causal/causal_metrics.py
+100644 722a27345d61deaaa75555dfc08f39bb988fc90a 0	research/non-degeneracy/causal/causal_replication.py
+100644 ad4032ec4b547642484083310538a81bf119ad41 0	research/non-degeneracy/causal/leakage-checks-RUN1-defective.json
+100644 ad4032ec4b547642484083310538a81bf119ad41 0	research/non-degeneracy/causal/leakage-checks-RUN2-stale.json
+100644 054f3a249101bc740b80db44268fd1a35a8709f3 0	research/non-degeneracy/causal/leakage-checks.json
+100644 77325fe3700f6ee92f5a7eff26becf22031baa3c 0	research/non-degeneracy/causal/leakcheck.log
+100644 77325fe3700f6ee92f5a7eff26becf22031baa3c 0	research/non-degeneracy/causal/leakcheck2.log
+100644 9d2979a3288cfd50132f977294bdf4150e0abbe3 0	research/non-degeneracy/causal/leakcheck3.log
+100644 01fc6d5176d0ec44139e60c96696039455143a54 0	research/non-degeneracy/causal/results-causal-replication.json
+100644 bed80672e3e38baf594865467dacf5e25591cdfc 0	research/non-degeneracy/causal/run.log
+100644 911e7aef3e164d926364f62534291a86688ec454 0	research/non-degeneracy/causal/run_replication.py
+100644 5d162a71d297746daa3be0716c11b3c81da88d24 0	research/non-degeneracy/n1-n4-case-table.csv
+100644 5024ff3b1766b591e487d30450bdfd7d4275b0ef 0	research/non-degeneracy/n1-n4-results.json
+100644 b05ceefd05a4a7d3f8ba4617311d625df08ed3ce 0	research/non-degeneracy/non_degeneracy_gate.py
+100644 0a4c365fff50703c39eae149c2fceab87eb0d01e 0	research/novelty-branch/candidate-research-gaps.md
+100644 bb4fc9618b1e33dbd21b277424d238a439f1c60e 0	research/novelty-branch/evaluation-feasibility.md
+100644 c48c51571bea095aa427b8917ccbfbc192bf0efb 0	research/novelty-branch/g4-final-prior-art-closure.md
+100644 8c89b7ce4ac805e411352bfaa9cf9438dc259580 0	research/novelty-branch/g4-formal-definition-review.md
+100644 557527087272690a901ca2f1dd251be889695b08 0	research/novelty-branch/g4-minimum-evaluation-design.md
+100644 5f645710a4fcefade7e83aa1087aeb480dd965e9 0	research/novelty-branch/g4-prior-art-challenge.md
+100644 ac7531cfadcf9b4095adc57c5a009b972ddf60f6 0	research/novelty-branch/g4-revised-decision.md
+100644 adf26ad71aed9dff4c279b5edb26a02b310a6772 0	research/novelty-branch/novelty-go-no-go-decision.md
+100644 bac94243d7792c7550862d4830bf9b6fe6ed3b7e 0	research/novelty-branch/novelty-literature-matrix.md
+100644 7c1059e3ac0e9311dbd463d3503d1200ecc6a439 0	research/path-b-contribution-assessment.md
+100644 14fb8180ce04441fc284501a82d83a6c5abe8500 0	research/path-b-essential-gaps.md
+100644 f69b236305fb1acfce8c34ad1703b361c5ffec5e 0	research/path-b-rq-evidence-map.md
+100644 5066af4abed7ad5d04ae69dbaaaf5c5a10152416 0	research/phd-proposal-defence-readiness.md
+100644 d99cb02cf50eab4b50c46cdcc295ef616cbbbd4b 0	research/pilot-preparation-audit.md
+100644 3f44b9636d3be574f3526c503c748748bd2c3c2f 0	research/supervisor-comments-path-b-v2.md
+100644 c714ba92c2a3297041cdbe555ed5151af64ff9c8 0	research/supervisor-comments-path-b.md
+100644 95972caaef77e78a23a3b9cc7ded0bd7c960bfdd 0	research/supervisor-decision-memorandum.md
+100644 1509b10189537f234c29a4032d54b73e39215953 0	research_audits/A18_1_step2_20261121/01_README.md
+100644 f938fdf50a7b9d4e01435456235230d4cc1e6631 0	research_audits/A18_1_step2_20261121/02_source_data_inventory.csv
+100644 32df5ed40c552299bd106cf542e631072b5254c1 0	research_audits/A18_1_step2_20261121/03_schema_units_quality.csv
+100644 0511e9c86b3691d48770466bf9947be03d044a3d 0	research_audits/A18_1_step2_20261121/04_temporal_integrity.csv
+100644 a523f684b3a1dd6842e45b4d77ef1f25e5da2560 0	research_audits/A18_1_step2_20261121/05_spatial_integrity.csv
+100644 47ca94a829a8a14551fc91b7801295b956e4eef7 0	research_audits/A18_1_step2_20261121/06_missingness_join_reconciliation.csv
+100644 8867fe64ab7c0ee07161649a0b65d13f53b2ac53 0	research_audits/A18_1_step2_20261121/07_transformation_lineage.csv
+100644 daddf05c55db2a9711c484ad159a712d3116e906 0	research_audits/A18_1_step2_20261121/08_manifest_sha256.txt
+100644 b89011e90fdec4ca21ffe0ba0c50e0bff9f2e7cf 0	research_audits/A18_1_step2_20261121/09_discrepancy_and_blocker_register.csv
+100644 b8b6e7cee5fb32cddc1eee00997a9e05091ed344 0	research_audits/A18_1_step2_20261121/10_A18_1_STEP2_AUDIT_REPORT.md
+100644 aa8eec5aa891fac67f023e08de3b9219e9c94764 0	research_audits/A18_1_step2_20261121/11_A18_1_STEP3_HANDOFF.md
+100644 a2b1874c1ddca2a544014263b64c844068c6ff6a 0	research_audits/A18_1_step2_20261121/audit_status.json
+100644 d3d6a39f6186ac1e2d59d8723957349b29dfeb69 0	research_audits/A18_1_step2_20261121/audit_step2.py
+100644 db844f53a7b21c6ea08a8d2fc373cdf2350633e0 0	research_audits/A18_1_step3_20261121/01_README.md
+100644 4a16345de221fa83261b4f252994550768a185a9 0	research_audits/A18_1_step3_20261121/02_rule_source_traceability.csv
+100644 9b548be5dd65bb503e161b7f57aa7e5d9e30939e 0	research_audits/A18_1_step3_20261121/03_risk_threshold_contract.csv
+100644 1557826aadbc87cfa13728deab04f2f9f33c9a14 0	research_audits/A18_1_step3_20261121/04_governance_admissible_sets.csv
+100644 eb2831e4c1ba0364aab0b1f145e3101203ae7d10 0	research_audits/A18_1_step3_20261121/05_rule_assumptions_and_discrepancies.csv
+100644 14a033a028bb1810c7276756ef3ace34147ab174 0	research_audits/A18_1_step3_20261121/06_boundary_test_cases.csv
+100644 295ec9020b7f10e38e047f67626bb0a440cbca87 0	research_audits/A18_1_step3_20261121/07_original_vs_reconstruction_parity.csv
+100644 ac7e53e0199c74d19c11d60f2765baae1e48dc40 0	research_audits/A18_1_step3_20261121/08_reconstruction_reference.py
+100644 5646b478ab933f0a5ee4a9e196738de13e6243e9 0	research_audits/A18_1_step3_20261121/09_test_reconstruction.py
+100644 ceb790649a6a38a9d11bc3707f096773b64ac6c7 0	research_audits/A18_1_step3_20261121/10_A18_1_STEP3_REPORT.md
+100644 4d06cfb3e0676a336bd1185c73a5803f71d8d880 0	research_audits/A18_1_step3_20261121/11_A18_1_STEP4_HANDOFF.md
+100644 9f47d5cc41e6f985d1537474045a6e5422cb815a 0	research_audits/A18_1_step3_20261121/12_SHA256SUMS.txt
+100644 26d4a1d7f6ef06cea5bfb4be61cbdd47b5beca16 0	research_audits/A18_1_step3_20261121/_test_summary.json
+100644 6745342f869c5c9d141e3ea667ad98b6734416e5 0	research_audits/A18_1_step3_20261121/audit_status.json
+100644 c8c5cec2e15d3f5bbc31c302023dd1d27816d3dd 0	research_audits/A18_1_step4_20261121/01_README.md
+100644 c06bf08b13c00501958120146aa4b7dc7b76e103 0	research_audits/A18_1_step4_20261121/02_source_and_run_manifest.csv
+100644 226fc8b269a8b99886cb2f8a028b1a219fc60dd8 0	research_audits/A18_1_step4_20261121/03_population_reconciliation.csv
+100644 55c19035b48a32d50020af2a0c6aacc00ea624f0 0	research_audits/A18_1_step4_20261121/04_state_occupancy.csv
+100644 00078a20932d1a05f14491302e248f47ee3c428f 0	research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv
+100644 aaa6c4c4438824fa3ee242678f26057be27f0fad 0	research_audits/A18_1_step4_20261121/06_policy_pairwise_divergence.csv
+100644 1f0904fa93b8485270ea5eb595690a21f53f610e 0	research_audits/A18_1_step4_20261121/07_manuscript_numerical_reconciliation.csv
+100644 d2b22ba716db4305cfef3e81a70e1de695251d96 0	research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv
+100644 2768259c24aac3277316287cdbfded76ae51f594 0	research_audits/A18_1_step4_20261121/09_original_vs_independent_parity.csv
+100644 5beef8e0bb4b677e3c0fdedeacb4ae1a10e04d2f 0	research_audits/A18_1_step4_20261121/10_discrepancy_blocker_register.csv
+100644 e2621fc56a8b9534b79e18c9f385838b17dedeac 0	research_audits/A18_1_step4_20261121/11_A18_1_STEP4_REPORT.md
+100644 147a404f4e22aaf51140d231042af1bb3a5e22b6 0	research_audits/A18_1_step4_20261121/12_A18_1_STEP5_HANDOFF.md
+100644 0f9aba2702f9df1f1cc7b1bb1b2a6a401e1caae3 0	research_audits/A18_1_step4_20261121/13_SHA256SUMS.txt
+100644 08913fe849e65637e246f188e64f574c6f5b1b12 0	research_audits/A18_1_step4_20261121/_pathB_summary.json
+100644 d06dd2d67675c888ac29de4250b4f8983bc2182b 0	research_audits/A18_1_step4_20261121/audit_status.json
+100644 7f06d0b97e34fab27730b2032a7d4905d1026564 0	research_audits/A18_1_step4_20261121/independent_reproduce.py
+100644 ca91ce9fab5a5a81665bd65dcccb5c4c3df4a71d 0	research_audits/A18_1_step4_20261121/pathA_condition_comparison.log
+100644 3c2c1dafd9efb816ffdf9357670d3801fd9c39bd 0	research_audits/A18_1_step4_20261121/pathA_threshold_sensitivity.log
+100644 0a448b0cf3730fdafe54cfa7d68ed7afd2d9781c 0	research_audits/A18_2_CFB_v0_1_20261121/00_contract.json
+100644 72c95a698c1eb17daaa9964c939a77396a7ee45b 0	research_audits/A18_2_CFB_v0_1_20261121/01_input_source_manifest.csv
+100644 a38c27a65ff01edc331a192dd486812e38fadea4 0	research_audits/A18_2_CFB_v0_1_20261121/02_advisor_manifest.json
+100644 aa04daecbe4671233f415450541d1e0281be064f 0	research_audits/A18_2_CFB_v0_1_20261121/03_case_population_register.csv
+100644 d59fbd5c64bc5825ca7f880c47f290a3cadae0c3 0	research_audits/A18_2_CFB_v0_1_20261121/04_proposal_ledger.csv
+100644 12515a23e0756a7fd95aa80f3bfcb22f77416563 0	research_audits/A18_2_CFB_v0_1_20261121/05_exclusion_and_incremental_binding.csv
+100644 244b150d371c135d208515d1e92440dcac389035 0	research_audits/A18_2_CFB_v0_1_20261121/06_summary_by_state_and_proposal.csv
+100644 91c4c5673b079496c94ae86d2d5a3968992b5322 0	research_audits/A18_2_CFB_v0_1_20261121/06b_type_by_state_crosstab.csv
+100644 060f294a0a2143649b7cda04dbf45072a0a1bcc8 0	research_audits/A18_2_CFB_v0_1_20261121/07_static_controls_and_nondegeneracy.csv
+100644 967f63982040158188aecc2ef4bc92efc7f681e7 0	research_audits/A18_2_CFB_v0_1_20261121/08_sensitivity_and_cluster_summary.csv
+100644 f0f9f4ba75e3f39e32c498c4ca963f9620fa1573 0	research_audits/A18_2_CFB_v0_1_20261121/09_invalid_inputs_and_leakage_register.csv
+100644 c76d24002bcf9826d9b1f2fdc0540653d07d042a 0	research_audits/A18_2_CFB_v0_1_20261121/10_discrepancy_and_limitation_register.csv
+100644 af070ef83c7f055883209e245bd472a3165ed25a 0	research_audits/A18_2_CFB_v0_1_20261121/11_A18_2_EXECUTION_REPORT.md
+100644 8d3309b5d83f4498ae696aef28e0a0c6285df881 0	research_audits/A18_2_CFB_v0_1_20261121/12_NEXT_PHASE_REFERENCE_READINESS.md
+100644 24fdda989bb5443c38234fe47d9c67e3aa349d17 0	research_audits/A18_2_CFB_v0_1_20261121/13_SHA256SUMS.txt
+100644 8eb7a0b5f034842fa8fcc5b55e84148146af10d7 0	research_audits/A18_2_CFB_v0_1_20261121/14_test_output.txt
+100644 2728ab19d3ba9e449723139f58552204abfdcf1b 0	research_audits/A18_2_CFB_v0_1_20261121/15_run_experiment.py
+100644 799f4e192538d8481a75252a4a8b732c999f6ab0 0	research_audits/A18_2_CFB_v0_1_20261121/_run_state.json
+100644 d04914070fbd28e926b339a995e1274115d612d9 0	research_audits/A18_2_CFB_v0_1_20261121/audit_status.json
+100644 28d6258b076a64e04a407e141c40ff98974bbd6f 0	research_audits/A18_2_R_reconciliation_20261122/09_invalid_inputs_and_leakage_register_RECONCILED.csv
+100644 baba0ed2714db647b47b029dbed652e18acc561a 0	research_audits/A18_2_R_reconciliation_20261122/10_discrepancy_and_limitation_register_RECONCILED.csv
+100644 87a3db5283926f13fa8bfee93cbad283d866ca5c 0	research_audits/A18_2_R_reconciliation_20261122/11_A18_2_EXECUTION_REPORT_RECONCILED.md
+100644 81e0e799741e5c7ccb1016fbcd2ded5fd510de31 0	research_audits/A18_2_R_reconciliation_20261122/11_A18_2_EXECUTION_REPORT_RECONCILED_r1_as_reviewed.md
+100644 5757df9df4fef24e1f049378b30ab46465fa5a11 0	research_audits/A18_2_R_reconciliation_20261122/A18_2_R_CORRECTION_LOG.md
+100644 6e074163f9bc697f677625ebf04423859cd595f1 0	research_audits/A18_2_R_reconciliation_20261122/A18_2_R_recomputation.json
+100644 04ca7b6d9f315819ada4740acce7d5247dcd8104 0	research_audits/A18_2_R_reconciliation_20261122/SHA256SUMS.txt
+100644 3677d0ce14764f116fb5de29582ee5f1ab68e729 0	research_audits/A18_2_R_reconciliation_20261122/audit_status.json
+100644 3296ee60532f37b6fa55bd99c6ee733ed6e77f9d 0	research_audits/A18_2_R_reconciliation_20261122/recompute_diagnostics.py
+100644 fc390a8e950fda102d6bb5c52df9624575203631 0	research_audits/A18_4_pass3A_r2/01_source_acquisition_register.csv
+100644 6645fbb0b8252298dd02964512869cdb257a8fa8 0	research_audits/A18_4_pass3A_r2/02_raw_file_manifest.csv
+100644 c8f536b9d36c8893648a44b79bf623f6372bc38d 0	research_audits/A18_4_pass3A_r2/03_environmental_metadata.csv
+100644 7a203a3a6c50e09410ad0fc75cf10bfcd3958584 0	research_audits/A18_4_pass3A_r2/04_issued_source_provenance.csv
+100644 44db9879e1abd93f6b8e2d4eb87af87e7b7015fd 0	research_audits/A18_4_pass3A_r2/05_dataset_quality_report.md
+100644 cf4547c0e885934afb9efae2d15ddc2a5967cab5 0	research_audits/A18_4_pass3A_r2/06_evidence_eligibility_matrix.csv
+100644 59d0e1bda11ff7e28705008e5b8c0f08c7aedf18 0	research_audits/A18_4_pass3A_r2/07_cross_region_compatibility.md
+100644 49fe145cdd398c6aa9521a872bda495a5a160d0d 0	research_audits/A18_4_pass3A_r2/08_discrepancy_and_limitation_register.csv
+100644 e6d2f79e4763ca86870b52f7f364192e9499e08c 0	research_audits/A18_4_pass3A_r2/09_A18_4_PASS3A_EXECUTION_REPORT.md
+100644 f80665b83795f5395ac9f0d4ff3c51ca67bbf6cb 0	research_audits/A18_4_pass3A_r2/A18_4_PASS3A_R2_AUDIT_RESPONSE.md
+100644 e641e27df60cd97302165e326a67fd4c1a129353 0	research_audits/A18_4_pass3A_r2/A18_4_PASS3A_R3_REVIEW_RESPONSE.md
+100644 35a5524f9da605c104b848e4c9103f86fcbdf220 0	research_audits/A18_4_pass3A_r2/README.md
+100644 769644538c7a957038668aecf71d2e9e6ba95e1b 0	research_audits/A18_4_pass3A_r2/RUN_THIS_ON_YOUR_MAC.md
+100644 377a6d1d6d0defa50472210b74321cb42114de24 0	research_audits/A18_4_pass3A_r2/SHA256SUMS.txt
+100644 6df6abe01542696b1531c266d9905407102f821b 0	research_audits/A18_4_pass3A_r2/audit_report_against_artifacts.py
+100644 6413bcbef4e6499766709d3f74857206e819f97c 0	research_audits/A18_4_pass3A_r2/logs/connectivity_probe_container.json
+100644 4506be50a6944399d1691465247cd31e4f608f05 0	research_audits/A18_4_pass3A_r2/logs/connectivity_probe_device.json
+100644 6762a5eee3cfc854d50a86998425f35efa654869 0	research_audits/A18_4_pass3A_r2/logs/qa_behavioural_tests.json
+100644 a15cf090d27f5ce48993e32baeb7b6ba479cc88a 0	research_audits/A18_4_pass3A_r2/logs/report_audit.json
+100644 b0354c78538945ebe68a9aa2776cde31cfd48ee0 0	research_audits/A18_4_pass3A_r2/logs/report_metrics.json
+100644 5478d865c06df5011cb3f2df0bec1f236c062c9d 0	research_audits/A18_4_pass3A_r2/make_manifest.sh
+100644 3b63a75cc097b915d500dd2e611e19b1da3e5f12 0	research_audits/A18_4_pass3A_r2/raw/README.md
+100644 c45c0706d3b1d5206a18182af42a0855d6f2ded1 0	research_audits/A18_4_pass3A_r2/reproduce_acquisition.py
+100644 37966938e63a7601f9aa13c9d79473a9d5c1cb96 0	research_audits/A18_4_pass3A_r2/requirements.txt
+100644 b8d3d306f10c767238f841ee1ea3d7f6ca77aff6 0	research_audits/A18_4_pass3A_r2/test_qa.py
+100644 65329a4b289fd422577a5cf54dcc7f5f4e2b29f7 0	scripts/README.md
+100644 72907f081135179b16567dbac9207ee635318de8 0	scripts/c5/three_stage_hysteresis.py
+100644 79f4cadc5b203ecfabb7092ef90e8fbe88374e3b 0	scripts/c6/annotate_register.py
+100644 057721576cb70ff344e191d6fbfd122a3828f4e1 0	scripts/c6/build_reresolution_artefact.py
+100644 37b387bbf6ffcc2162c9e56e151ef24f3625b9de 0	scripts/c6/reresolve_predictions.py
+100644 48cfa04de51578855955233cd6e2f02f2dde54a3 0	scripts/c8/promote_register.py
+100644 e9cd766ce8223de2e7e16f56ae0f349c168ec841 0	scripts/canonical_figures.py
+100644 6cdea503156bbed51add8bd557598a488da134a4 0	scripts/canonical_gt.py
+100644 1619a0e5f168dce01e73ca61ce5cd60192264ddb 0	scripts/collect_raw_v2.py
+100644 9d323fe7cc28bbcd18946acbed84278af0ed4a56 0	scripts/compare_v1_v2.py
+100644 935f1a1164eff89cd8c84d8a32cb39963d1b2428 0	scripts/condition_comparison.py
+100644 7373e91e280a9b623d250eec9750dde07336fe5a 0	scripts/diagnostic_binding.py
+100644 c002befa80f0e1a5def3fa711aaff8419cc49a2a 0	scripts/historical_replay.py
+100644 3466f34b260eb74e12181949fee3786141f0da48 0	scripts/hysteresis_analysis.py
+100644 b1ab3a7d38f113e98b1b322c42dd12d9b0a235a8 0	scripts/journal1_e5_benchmark.py
+100644 0760a90e1fce1bfbabfb1fef9f81bb65c9539077 0	scripts/journal1_layer3_fidelity_evaluation.py
+100644 d392faea5750ca844693fbba2663fcd27d2d9ae4 0	scripts/openmeteo_raw_download.py
+100644 658808e657c7f4faad0ad39f06c96bb199d010de 0	scripts/openmeteo_raw_rainfall.py
+100644 f08c96d0756ad721a61bd29e5da2ccf0f2d6669e 0	scripts/openmeteo_raw_tide.py
+100644 dcf64589853ad18a568e0a81d034d876c46741ab 0	scripts/paper2md.py
+100755 5b7d7d64180bbe4d6262873dfb30ae69a9bdcc8f 0	scripts/scopus2md.py
+100644 b316382000e08fd2d26b3848ad7295bc6c97dcf4 0	scripts/sensitivity/gt_counterfactual.py
+100644 25ca8ae13326984a789fb160fd2cee4352a57454 0	scripts/sensitivity/solar.py
+100644 2526d730d7995bafc28e70d96fe430ed0fd529c9 0	scripts/sensitivity/threshold_sensitivity.py
+100644 ef36ccb029b3eff91475a153e1880732a61566ab 0	scripts/solar/build_solar_artefacts.py
+100644 e76197efa4b4bb1152f6b8dcbb2e2058402121c0 0	scripts/threshold_comparison.py
+100644 dd574740d86de875920ce2a00962dc4ca04a07d3 0	scripts/threshold_decision.py
+100644 93a4da91da76edf88955ffd97e9b541deb3d5da1 0	scripts/tide_marea_download.py
+100644 cca7c2428dc7196d01fe02687f7059a283fdb6fd 0	tests/__init__.py
+100644 f230c2b9670abbf054d75c3524d706bc97211431 0	tests/test_governance_engine.py
+100644 7c051bc594f7d865e8b2ce9f15f2f9c3bdc6dbf6 0	tests/test_journal1_e5_benchmark.py

@@ -1,0 +1,9 @@
+2026-11-22T23:43:22+00:00
+a72a6244e497ec37fbd13959823cdb2ab776de47
+ecc9d7eec96b0192705306f926688a358cd50c5a
+j1/manuscript-v2-evidence-review
+ancestor_ok
+fatal: no upstream configured for branch 'j1/manuscript-v2-evidence-review'
+?? journal1/evidence-review/p5r/checks/p5r_hash_tree.py
+?? journal1/evidence-review/p5r/logs/git_state_before.txt
+Python 3.10.12
