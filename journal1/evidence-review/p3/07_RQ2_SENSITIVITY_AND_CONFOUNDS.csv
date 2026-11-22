@@ -1,0 +1,14 @@
+row_id,exp_id,item,value,source_vs_designer,locator,interpretation_limit
+S7-01,EXP-02,Step 4 08 composition,"82 rows = 78 configuration rows (56 distinct parameter sets) + 4 summary rows ['SENS-039', 'SENS-040', 'SENS-079', 'SENS-080']",,DSC07-05; A08-rows,not 78 program executions; Path A ran threshold_sensitivity.py once (saved log)
+S7-02,EXP-02,Sourced small-vessel envelope PRIMARY,5.6705-9.5567% over 10 cells (n 518-873),SOURCED (R_C values) x SOURCED/DESIGNER wave pairs,A09-PRIMARY-env,"deterministic range, not a CI"
+S7-03,EXP-02,Sourced small-vessel envelope RESOLUTION,4.2628-6.6386% over 10 cells (n 253-394),as above,A09-RESOLUTION-env,
+S7-04,EXP-02,Full 20-cell grid (low authority),PRIMARY 1.1056-9.5567%; RESOLUTION 0.1516-6.6386%,mixes vessel bands incl. ungrounded medium 2.8 m,SENS-040/080,keep separate from S7-02/03
+S7-05,EXP-02,Rainfall onset sweep R_C 5.0-19.9,spread 0.4817 pp PRIMARY / 0.7751 pp RESOLUTION,10.0 is non-MET (JPS/DID),A17-*-rain,rain boundary not driving the headline
+S7-06,EXP-02,Wind onset sweep W_C 18-25 kn,window CAUTION unchanged (531 / 266),MET Cat 1,A17-*-wind,no effect in this record; not 'wind irrelevant'
+S7-07,EXP-02,"Wave pairs (0.75,1.25) / (1.25,1.5)",14.7455 / 2.5397% PRIMARY; 14.1870 / 1.6681% RESOLUTION,designer perturbations,A17-*-wavepairs,"(1.25,1.5) moves O_U too"
+S7-08,EXP-02,Slope definition (i) paired-endpoint secant,-1.221 / -1.252 pp per 0.05 m of O_C,D-008,A10-*-paired; Step 4 SENS-012/014/052/054; AAI phase7 doc 236-239,source LOCATED (not DOCUMENTED_ONLY); both boundaries move
+S7-09,EXP-02,"Slope definition (ii) fixed-upper sweep O_C 0.80-1.25, O_U = 1.25",-1.422 / -1.378 pp per 0.05 m,D-008,A10-*-fixed; P0 CHK-05 endpoints only,IMPORTED_P0_AGENT_CHECK: no Step 4 row at O_C = 0.80; endpoint O_C = O_U is a degenerate band
+S7-10,EXP-03,Common-period sequential contrast,"+1.9713 pp (wave product, common hours) then -0.6404 pp (record length); net 1.3309 pp",descriptive,A12-cp,"order-dependent; wave product, grid and wind-wave co-location (7.20 vs 2.73 km) change together; not a causal 'resolution effect'"
+S7-11,EXP-03,"383/5,935",6.4532%; Path A printed 6.45%,IMPORTED_FROZEN_RESULT,A12-cp-unique; DSC07-17,unique consistent integer; not an independent count
+S7-12,EXP-02,Attribution stability across the grid,NOT COMPUTED,,no stored artefact,no claim permitted
+S7-13,EXP-02,Statistical uncertainty,NOT COMPUTED,,,hours autocorrelated; no CI or significance test valid on N hours

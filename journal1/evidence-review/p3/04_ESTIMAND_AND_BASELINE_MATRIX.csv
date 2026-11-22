@@ -1,0 +1,13 @@
+row_type,condition_or_pair,SAFE_cell,CAUTION_cell,UNSAFE_cell,divergence_formula,PRIMARY,RESOLUTION,locator,interpretation
+MASK,C0,FULL,FULL,FULL,,,,scripts/condition_comparison.py:90-102 (text),ungated: full scope everywhere
+MASK,C1,FULL,FULL,EMPTY,,,,scripts/condition_comparison.py:90-102 (text),participation-only gate
+MASK,C2,FULL,RESTRICTED,EMPTY,,,,scripts/condition_comparison.py:90-102 (text),"proposed graduated scope (CAUTION = {Go, Delay})"
+MASK,C3,FULL,FULL,EMPTY,,,,scripts/condition_comparison.py:90-102 (text),simplified port of Flehmig-style traffic light: orange keeps full AI scope; NOT a replication of Flehmig et al.
+IDENTITY,C0 vs C1,,,,n_UNSAFE,3917/9135,2438/5935,research_audits/A18_1_step4_20261121/06 POL-*-C0C1 (C2C3 derived),"divergence occurs only in state(s) UNSAFE; fixed by the mask table, not measured"
+IDENTITY,C0 vs C2,,,,n_CAUTION + n_UNSAFE,4448/9135,2704/5935,research_audits/A18_1_step4_20261121/06 POL-*-C0C2 (C2C3 derived),"divergence occurs only in state(s) CAUTION,UNSAFE; fixed by the mask table, not measured"
+IDENTITY,C0 vs C3,,,,n_UNSAFE,3917/9135,2438/5935,research_audits/A18_1_step4_20261121/06 POL-*-C0C3 (C2C3 derived),"divergence occurs only in state(s) UNSAFE; fixed by the mask table, not measured"
+IDENTITY,C1 vs C2,,,,n_CAUTION,531/9135,266/5935,research_audits/A18_1_step4_20261121/06 POL-*-C1C2 (C2C3 derived),"divergence occurs only in state(s) CAUTION; fixed by the mask table, not measured"
+IDENTITY,C1 vs C3,,,,0 (identical masks),0/9135,0/5935,research_audits/A18_1_step4_20261121/06 POL-*-C1C3 (C2C3 derived),"divergence occurs only in state(s) none; fixed by the mask table, not measured"
+IDENTITY,C2 vs C3,,,,n_CAUTION,531/9135,266/5935,research_audits/A18_1_step4_20261121/06 POL-*-C2C3 (C2C3 derived),"divergence occurs only in state(s) CAUTION; fixed by the mask table, not measured"
+COUNTERARGUMENT,"C1 vs C2_X, X any subset of FULL",,X,,n_CAUTION if X != FULL else 0,15 of 16 subsets give 531/9135,15 of 16 subsets give 266/5935,P3 enumeration (A04),"Delta_L2 cannot discriminate {Go, Delay} from any other strict subset, including EMPTY; it measures P(CAUTION), not the value of the chosen vocabulary"
+EVALUATION_CAPABILITY,C0-C3 comparison,,,,,,,P3 assessment,"Answers: how often the intermediate state occurs (RQ2). Cannot answer: whether the restriction is appropriate, safer, or useful; whether any recommendation was withheld (no generator in replay); novelty over prior mechanisms"

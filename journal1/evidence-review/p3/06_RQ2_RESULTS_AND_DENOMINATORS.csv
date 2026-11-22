@@ -1,0 +1,15 @@
+result_id,exp_id,config,population,quantity,numerator,denominator,percent,evidence_tier,locator,p3_checks,scope_note
+Q2-01,EXP-01,PRIMARY,window,CAUTION,531,9135,5.8128,T-S4+T-P2+T-P1(den),research_audits/A18_1_step4_20261121/04 OCC-PRIMARY-departure_window,A01-PRIMARY-*,"eligible hours, not trips/outcomes"
+Q2-02,EXP-01,RESOLUTION,window,CAUTION,266,5935,4.4819,T-S4+T-P2+T-P1(den),research_audits/A18_1_step4_20261121/04 OCC-RESOLUTION-departure_window,A01-RESOLUTION-*,
+Q2-03,EXP-01,PRIMARY,window,SAFE / UNSAFE,4687 / 3917,9135,51.3082 / 42.8790,T-S4+T-P2,research_audits/A18_1_step4_20261121/04,A01-PRIMARY-p2,"UNSAFE largely g_t (3,599 window hours g_t UNSAFE)"
+Q2-04,EXP-01,RESOLUTION,window,SAFE / UNSAFE,3231 / 2438,5935,54.4398 / 41.0783,T-S4+T-P2,research_audits/A18_1_step4_20261121/04,A01-RESOLUTION-p2,
+Q2-05,EXP-01,PRIMARY,all hours,SAFE/CAUTION/UNSAFE,18401/2091/23356,43848,41.9654/4.7687/53.2658,IMPORTED (Step 4 only); N by P1,research_audits/A18_1_step4_20261121/04 OCC-PRIMARY-all_hours,A01-PRIMARY-allhours-N,state split not independently checked
+Q2-06,EXP-01,RESOLUTION,all hours,SAFE/CAUTION/UNSAFE,12540/1110/14851,28501,43.9985/3.8946/52.1069,IMPORTED (Step 4 only); N by P1,research_audits/A18_1_step4_20261121/04 OCC-RESOLUTION-all_hours,A01-RESOLUTION-allhours-N,
+Q2-07,EXP-04,PRIMARY,window AND daylight,CAUTION,531,5536,9.5918,T-S4+T-P2 slots+P3-ARITH,research_audits/A18_1_step4_20261121/08 SENS-018; P2 slots,A07-PRIMARY-*,den = 0 + 55 + 3 x 1827
+Q2-08,EXP-04,RESOLUTION,window AND daylight,CAUTION,266,3594,7.4012,T-S4+T-P2 slots+P3-ARITH,research_audits/A18_1_step4_20261121/08 SENS-058; P2 slots,A07-RESOLUTION-*,den = 0 + 33 + 3 x 1187
+Q2-09,EXP-03,PRIMARY wave model,common period window,CAUTION,383,5935,6.4532,IMPORTED_FROZEN_RESULT,research_audits/A18_1_step4_20261121/08 SENS-081; pathA log 6.45%,A12-cp*,383 is the only integer consistent with Path A's 6.45%; not independently counted
+Q2-10,EXP-03,RESOLUTION,common period window,CAUTION,266,5935,4.4819,T-S4+T-P2,research_audits/A18_1_step4_20261121/08 SENS-082,A12-cp,same hours as Q2-02
+Q2-11,EXP-01,RESOLUTION,"window, missing-wave rows retained",CAUTION (counterfactual),266,5940,4.4781,T-P1 (D-016),p1/03 P1-05-RES-illustration,A13-res-retained,"counterfactual over the replay population under the fail-safe contract; never mixed with 5,935"
+Q2-12,EXP-05,PRIMARY,window,CAUTION medium / big,179 / 115,9135,1.9595 / 1.2589,T-S4,research_audits/A18_1_step4_20261121/08 SENS-016/017,A11-PRIMARY-*,medium 2.8 m ungrounded
+Q2-13,EXP-05,RESOLUTION,window,CAUTION medium / big,39 / 22,5935,0.6571 / 0.3707,T-S4,research_audits/A18_1_step4_20261121/08 SENS-056/057,A11-RESOLUTION-*,medium 2.8 m ungrounded
+Q2-14,EXP-01,both,window,C0-C3 divergences,see 04,,,IDENTITY_BY_CONSTRUCTION,research_audits/A18_1_step4_20261121/06,A03-*,identities of the mask table
