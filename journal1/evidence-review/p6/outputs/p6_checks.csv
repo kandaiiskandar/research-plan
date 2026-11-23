@@ -1,0 +1,24 @@
+check_id,description,computed,expected,source,outcome
+I-p3,every p3 file matches its SHA256SUMS,[],[],journal1/evidence-review/p3/SHA256SUMS.txt,MATCH
+I-p4,every p4 file matches its SHA256SUMS,[],[],journal1/evidence-review/p4/SHA256SUMS.txt,MATCH
+I-p5,every p5 file matches its SHA256SUMS,[],[],journal1/evidence-review/p5/SHA256SUMS.txt,MATCH
+I-p5r,every p5r file matches its SHA256SUMS,[],[],journal1/evidence-review/p5r/SHA256SUMS.txt,MATCH
+N-CLM,claims (P0 v0.2 / P4 08 / P5 11),"[13, 13, 13]","[13, 13, 13]",P0 06; P4 08; P5 11,MATCH
+N-FND,findings (P0 v0.2 / P4 03),"[38, 38]","[38, 38]",P0 04; P4 03,MATCH
+N-EXP,experiments (P0 v0.2 / P3 03),"[21, 21]","[21, 21]",P0 03; P3 03,MATCH
+N-NEG,P4 negative/null entries,31,31,P4 06,MATCH
+N-DSC,P4 09 / P5 10 discrepancy rows,"[29, 46]","[29, 46]",P4 09; P5 10,MATCH
+N-PLAN,passage plan rows,15,15,07b,MATCH
+M7-hash,P5 03 sha equals P5 SHA256SUMS and P5R original_p5_03_sha256,"[true, [""2d77a1204b0ad664beccdd1ae704d390e257c0194635baf8b8574e1625478870""]]","[true, [""2d77a1204b0ad664beccdd1ae704d390e257c0194635baf8b8574e1625478870""]]",P5 SHA256SUMS; P5R 03,MATCH
+M7-sup,P5R supersession map,"{""A5-035"": [""A5-035a"", ""A5-035b""], ""A5-036"": [""A5-036a"", ""A5-036b""], ""A5-043"": [""A5-043a"", ""A5-043b""]}","{""A5-035"": [""A5-035a"", ""A5-035b""], ""A5-036"": [""A5-036a"", ""A5-036b""], ""A5-043"": [""A5-043a"", ""A5-043b""]}",P5R 03,MATCH
+M7-66,effective view rows and counts equal P5R 06 overlay,"[66, {""RESEARCHER_DEFINED"": 12, ""DOCUMENTED_SOURCE"": 11, ""TRANSFER_EXTRAPOLATED"": 5, ""UNVERIFIED"": 14, ""CONFLICTING"": 11, ""DIRECTLY_VERIFIED_WITHIN_RECORD"": 7, ""NOT_IMPLEMENTED"": 4, ""NOT_APPLICABLE"": 2}]","[66, {""CONFLICTING"": 11, ""DIRECTLY_VERIFIED_WITHIN_RECORD"": 7, ""DOCUMENTED_SOURCE"": 11, ""NOT_APPLICABLE"": 2, ""NOT_IMPLEMENTED"": 4, ""RESEARCHER_DEFINED"": 12, ""TRANSFER_EXTRAPOLATED"": 5, ""UNVERIFIED"": 14}]",P5R 06,MATCH
+M11-rq,local lock section E RQ text identical to Drive control document,"[true, true, true]","[true, true, true]",lock lines 46-50; Drive 143g1n57 s2,MATCH
+D-cover,P6 decisions cover all CLM/FND/EXP ids,"[true, true, true]","[true, true, true]",P6 decision tables,MATCH
+D-fixed,fixed classifications (CLM-08/10 WITHHELD; CLM-12/13 NOT_SUPPORTED; EXP-17/18/19/21 excluded; EXP-20 unverified),"[""WITHHELD_PENDING_DECISION"", ""WITHHELD_PENDING_DECISION"", ""NOT_SUPPORTED"", ""NOT_SUPPORTED"", [""EXCLUDED_OR_FUTURE"", ""EXCLUDED_OR_FUTURE"", ""EXCLUDED_OR_FUTURE"", ""EXCLUDED_OR_FUTURE""], ""NOT_SUPPORTED""]","[""WITHHELD_PENDING_DECISION"", ""WITHHELD_PENDING_DECISION"", ""NOT_SUPPORTED"", ""NOT_SUPPORTED"", [""EXCLUDED_OR_FUTURE"", ""EXCLUDED_OR_FUTURE"", ""EXCLUDED_OR_FUTURE"", ""EXCLUDED_OR_FUTURE""], ""NOT_SUPPORTED""]",P6-02,MATCH
+P6-08,window binding PRIMARY g_o/g_r and RESOLUTION g_o/g_r,"[""518"", ""13"", ""253"", ""13""]","[""518"", ""13"", ""253"", ""13""]",P3 08,MATCH
+PC-cover,every plan item has a result,true,true,07b; passage results,MATCH
+X-copy,staged PDF and notes copies equal device originals,"[""12da57ff23199c7ad866171666c3768982b1a817b8c6c9d6e41fa95167dd9c99"", ""134b9166470b3789bc85e4fc33edb075ad47e7ea64ae2d76b506b455e48c54dd"", ""46606b1d975712522dd61ba619ffcab6c6f3c72e6bd011cba1ad062bfe8e2870"", ""6fd9dd8b66e919cae2cf423b578ba2f55c8ea10497b3f62bfca6672b9b789d46"", ""7e3d6a6ccf2b2e1f4ab1bcb9a7f6a51b1ac5e5e9bb046b99e81c441fec155f0f"", ""9f67cd28b040506e13c22195fdd66e604394b02c891460e3abf9323c03ae2208"", ""ae52bb5b11a244fce477ef98017693e11151e7ee092a055a5d5e22b882873bfc"", ""c4b5ca8a19c79e1760d6e95f27fa732ca40643bea6f4f987a0e4fb8c7facb405""]","[""12da57ff23199c7ad866171666c3768982b1a817b8c6c9d6e41fa95167dd9c99"", ""134b9166470b3789bc85e4fc33edb075ad47e7ea64ae2d76b506b455e48c54dd"", ""46606b1d975712522dd61ba619ffcab6c6f3c72e6bd011cba1ad062bfe8e2870"", ""6fd9dd8b66e919cae2cf423b578ba2f55c8ea10497b3f62bfca6672b9b789d46"", ""7e3d6a6ccf2b2e1f4ab1bcb9a7f6a51b1ac5e5e9bb046b99e81c441fec155f0f"", ""9f67cd28b040506e13c22195fdd66e604394b02c891460e3abf9323c03ae2208"", ""ae52bb5b11a244fce477ef98017693e11151e7ee092a055a5d5e22b882873bfc"", ""c4b5ca8a19c79e1760d6e95f27fa732ca40643bea6f4f987a0e4fb8c7facb405""]",integrity_before; external_working_files,MATCH
+X-scope,integrity baseline includes B1-B4 and the four notes,8,8,integrity_before,MATCH
+C2-schema,"row-level fields in 7 CSVs, JSON booleans, Markdown header lines (00 checked by finaliser)","[[], true, true]","[[], true, true]",section 6.1,MATCH
+M9-words,forbidden wording outside rejected/non-claim lines,[],[],M9(c),MATCH
+M9-labels,KNOWN_MECHANISM on conceded mechanisms; every EMPIRICAL_CHARACTERISATION_CANDIDATE paired with SOURCE_LIMITED_GAP,"[true, true]","[true, true]",M9(a)(b),MATCH

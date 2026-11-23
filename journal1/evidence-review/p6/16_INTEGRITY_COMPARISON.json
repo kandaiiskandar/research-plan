@@ -1,0 +1,41 @@
+{
+ "files_before": 1216,
+ "files_after": 1216,
+ "expected": 1216,
+ "per_root": {
+  "data": 405,
+  "docs": 206,
+  "scripts": 31,
+  "governance": 9,
+  "tests": 3,
+  "research_audits": 101,
+  "research": 47,
+  "journal1/evidence-review (other)": 248,
+  "journal1/evidence-review/p5r": 27,
+  "publications": 121,
+  ".pytest_cache": 4,
+  "requirements-aai-2026.txt": 1,
+  "CLAUDE.md": 1,
+  "papers": 8,
+  "notes": 4
+ },
+ "option_b_pdfs_in_scope": 4,
+ "oi1_notes_in_scope": 4,
+ "p5_approved_pdfs_in_scope": 4,
+ "hash_or_size_changed": [],
+ "mtime_changed": [],
+ "missing": [],
+ "added": [],
+ "cache_dirs": [
+  "./.pytest_cache",
+  "./research/non-degeneracy/causal/__pycache__",
+  "./research_audits/A18_1_step3_20261121/__pycache__",
+  "./research_audits/A18_4_pass3A_r2/__pycache__",
+  "./scripts/__pycache__",
+  "./scripts/sensitivity/__pycache__"
+ ],
+ "cache_dirs_identical": true,
+ "cache_files": 11,
+ "caches_identical": true,
+ "verdict": "UNCHANGED"
+}

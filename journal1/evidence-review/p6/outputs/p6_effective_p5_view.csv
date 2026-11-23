@@ -1,0 +1,67 @@
+id,p5_status,source,assumption
+A5-001,RESEARCHER_DEFINED,P5 03,"The target population is small-scale (<10 GRT) fishers departing from Kota Kinabalu, represented by one site's hourly reanalysis cells"
+A5-002,DOCUMENTED_SOURCE,P5 03,"Vessel class is defined by GRT (<10, 10-25, >25) following Yunus (2007) as reproduced in Yaakob Table 1"
+A5-003,TRANSFER_EXTRAPOLATED,P5 03,"The 1.0 m small-vessel CAUTION onset, stated by Jeong & Im for LOA under 10 m, applies to the <10 GRT class"
+A5-004,TRANSFER_EXTRAPOLATED,P5 03,Hs_KIMO (Korean capsize-risk height for minimum-stability vessels) corroborates thresholds for Malaysian/Sabah hulls
+A5-005,TRANSFER_EXTRAPOLATED,P5 03,The 1.25 m small-vessel UNSAFE onset is the operational ceiling demonstrated by Yaakob's Boat A
+A5-006,UNVERIFIED,P5 03,The hulls Yaakob tested belong to the <10 GRT class
+A5-007,RESEARCHER_DEFINED,P5 03,Medium 1.4 m onset (Hs_KIMO 10-15 m) and 2.8 m UNSAFE (interpolated) are defensible
+A5-008,DOCUMENTED_SOURCE,P5 03,Big 1.5 m onset (Hs_KIMO 14-16 m) and 3.5 m UNSAFE (MET Cat 1 wave) apply
+A5-009,TRANSFER_EXTRAPOLATED,P5 03,Reanalysis significant wave height at a grid cell represents the sea state a departing vessel meets
+A5-010,UNVERIFIED,P5 03,Threshold appropriateness for Sabah fishers has been confirmed by experts
+A5-011,DOCUMENTED_SOURCE,P5 03,Wind CAUTION > 21.6 kn = MET Cat 1 onset (40 km/h)
+A5-012,DOCUMENTED_SOURCE,P5 03,Wind UNSAFE > 27.0 kn = MET Cat 2 onset (50 km/h)
+A5-013,RESEARCHER_DEFINED,P5 03,"The classifier reads sustained 10 m wind, not gusts"
+A5-014,DOCUMENTED_SOURCE,P5 03,Rain CAUTION > 10.0 mm/hr = JPS/DID Infobanjir Light upper limit
+A5-015,CONFLICTING,P5 03,Rain UNSAFE > 20.0 mm/hr = MET Ribut Petir trigger
+A5-016,RESEARCHER_DEFINED,P5 03,Hourly precipitation accumulation (mm per hourly record) equals an intensity in mm/hr
+A5-017,RESEARCHER_DEFINED,P5 03,Provider weather codes 95/96/99 force UNSAFE; an absent code is non-escalating
+A5-018,RESEARCHER_DEFINED,P5 03,"Wave onset inclusive, wind/rain onsets strict, UNSAFE strict"
+A5-019,UNVERIFIED,P5 03,Warning and hydrodynamic thresholds approximate local realised harm
+A5-020,DOCUMENTED_SOURCE,P5 03,"MET criteria state where categories end, not where caution begins; the designer fills the gap below"
+A5-021,RESEARCHER_DEFINED,P5 03,The marine-warning component is structurally unavailable (D = {m}) and pinned SAFE
+A5-022,DIRECTLY_VERIFIED_WITHIN_RECORD,P5 03,"With g_m pinned SAFE, the classified state is a weak directional lower bound on the state with true warnings (max aggregation, other components fixed)"
+A5-023,NOT_IMPLEMENTED,P5 03,Missing wind/rain/wave rows are resolved to UNSAFE (fail-safe)
+A5-024,NOT_IMPLEMENTED,P5 03,Invalid and stale observations resolve to bottom (range and freshness)
+A5-025,NOT_IMPLEMENTED,P5 03,An unconfigured vessel causes a startup refusal
+A5-026,UNVERIFIED,P5 03,Official warnings capture small-vessel risk
+A5-027,DIRECTLY_VERIFIED_WITHIN_RECORD,P5 03,"Sunrise/sunset come from the frozen solar artefact (UTC+8, 5.98 N 116.01 E)"
+A5-028,RESEARCHER_DEFINED,P5 03,Judging each hourly bucket at its start instant is adequate
+A5-029,RESEARCHER_DEFINED,P5 03,"Night => UNSAFE is a conservative governance policy, not a physical determination"
+A5-030,RESEARCHER_DEFINED,P5 03,05:00-09:00 is the departure window
+A5-031,NOT_APPLICABLE,P5 03,The daylight-only denominators are an independent classified cohort
+A5-032,UNVERIFIED,P5 03,Inputs represent information available at decision time
+A5-033,UNVERIFIED,P5 03,Provider identity and acquisition chain are authentic
+A5-034,DIRECTLY_VERIFIED_WITHIN_RECORD,P5 03,Wind and wave cells are co-located (7.20 km PRIMARY vs 2.73 km RESOLUTION)
+A5-037,CONFLICTING,P5 03,The common-period contrast isolates a resolution or wave-model effect
+A5-038,RESEARCHER_DEFINED,P5 03,"The four types {Go, Delay, DepartureTime, Duration} correspond to fishers' decision types documented by Gao (2024)"
+A5-039,CONFLICTING,P5 03,Under marginal conditions fishers' decisions collapse to whether to go and whether to delay (Gao)
+A5-040,CONFLICTING,P5 03,Under extreme weather fishers do not optimise departure timing or trip duration (Rahim)
+A5-041,DOCUMENTED_SOURCE,P5 03,Fishers adjust (shorten) trips under adverse weather
+A5-042,RESEARCHER_DEFINED,P5 03,"'Go' under CAUTION is read as a conditional possibility (with a caution qualifier), not as clearance"
+A5-044,UNVERIFIED,P5 03,Precision advice is less reliable under elevated conditions and anchors users (Ryu & Han 2025; Schrills et al. 2025)
+A5-045,DOCUMENTED_SOURCE,P5 03,Human authority is unconditional in every state; restricting AI scope does not transfer authority
+A5-046,DOCUMENTED_SOURCE,P5 03,Economic pressure to fish is distinct from meteorological safety
+A5-047,CONFLICTING,P5 03,"Delta_L2 can evaluate whether {Go, Delay} is appropriate"
+A5-048,DOCUMENTED_SOURCE,P5 03,"Jeong & Im is a Korean study (66 capsizings 1999-2022, under 24 m LOA, Korean 15 t / 3 m regime)"
+A5-049,DOCUMENTED_SOURCE,P5 03,Yaakob et al. is two simulated Johor hulls under NORDFORSK criteria
+A5-050,CONFLICTING,P5 03,Gao (2024) is peer-reviewed evidence
+A5-051,TRANSFER_EXTRAPOLATED,P5 03,Rahim et al. (2024) is Sabah-relevant evidence
+A5-052,UNVERIFIED,P5 03,"MET, JPS/DID and COLREGs originals were reviewed"
+A5-053,CONFLICTING,P5 03,Hourly records are independent observations
+A5-054,UNVERIFIED,P5 03,201 days / 85-123 independent events is an effective sample size
+A5-055,CONFLICTING,P5 03,The deterministic sensitivity envelope expresses uncertainty
+A5-056,CONFLICTING,P5 03,C3 represents Flehmig et al.'s method
+A5-057,UNVERIFIED,P5 03,The simulated B2 advisor approximates real proposal behaviour
+A5-058,NOT_IMPLEMENTED,P5 03,Safety Dominance holds end to end
+A5-059,CONFLICTING,P5 03,139 Layer 3 tests and 292 synthetic episodes establish operational safety
+A5-060,UNVERIFIED,P5 03,"Human outcomes (trust, compliance, overrides, incidents) are observed"
+A5-061,DIRECTLY_VERIFIED_WITHIN_RECORD,P5 03,Wind's non-binding is data-specific while g_t and g_m zeros are structural
+A5-062,CONFLICTING,P5 03,Wave dominance at this site implies other components are unnecessary elsewhere
+A5-063,NOT_APPLICABLE,P5 03,"Excluded experiments (EXP-17, -18, -20, -21) are RQ evidence"
+A5-035a,DIRECTLY_VERIFIED_WITHIN_RECORD,P5R 03 (supersedes A5-035),"RESOLUTION has 11 joined rows with null wave height in one block (2021-10-01T00:00-10:00), five in the 05:00-09:00 window; the complete-case window denominator is 5,935; PRIMARY drops none"
+A5-035b,UNVERIFIED,P5R 03 (supersedes A5-035),Complete-case selection does not bias the RESOLUTION estimate
+A5-036a,DIRECTLY_VERIFIED_WITHIN_RECORD,P5R 03 (supersedes A5-036),"PRIMARY covers 2020-01-01T00:00-2024-12-31T23:00 (43,848 usable rows; window 9,135 over 1,827 days); RESOLUTION usable coverage is 2021-10-01T11:00-2024-12-31T23:00 (28,501 rows; window 5,935 over 1,187 days)"
+A5-036b,UNVERIFIED,P5R 03 (supersedes A5-036),The PRIMARY and RESOLUTION periods are statistically comparable
+A5-043a,DIRECTLY_VERIFIED_WITHIN_RECORD,P5R 03 (supersedes A5-043),"In 292 enumerated synthetic Batch 5 episodes the prototype generated advisories in 244, all Delay (454 records); R-SAFE-001 (Go) is deferred"
+A5-043b,UNVERIFIED,P5R 03 (supersedes A5-043),Delay advice without a forecast of improvement is useful or appropriate for fishers
