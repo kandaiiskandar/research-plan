@@ -121,6 +121,29 @@ Status values:
 - **Authorised:** a path-specific commit of `audits/RM1-P1.3-T05/`, `audits/RM1-P1.3-T05-FINAL/` and the RM1 registers and STATE.md. No push. T06 not started.
 - **Evidence:** `audits/RM1-P1.3-T05/` (manifest 39/39), `audits/RM1-P1.3-T05-FINAL/`
 
+### D-RM1-012 — RM1-P1.3-FINAL registry reconciliation and consolidation accepted (administrative)
+- **Date:** 2026-12-06 · **Decider:** researcher (explicit authorisation in the RM1-P1.3-FINAL final review and commit instruction), after ChatGPT scientific-documentation review · **Status:** DECIDED (recorded by Claude). First prepared as PROPOSED in RM1-P1.3-FINAL (reconciliation report rev. 1), then finalised on authorisation
+- **Decision:** the administrative reconciliation **RC01–RC07** is accepted (`audits/RM1-P1.3-FINAL/reconciliation-report.md`, `reconciliation-change-log.csv`):
+  - **RC01:** `RM1::D4` = Evidence-Efficient Risk Certification, **PROVISIONAL**. AI-01's identifier issue resolved; the investigation stays open.
+  - **RC02:** LR15–LR19 and LR21 registered with v1.1 locators and screening status.
+  - **RC03:** CP14–CP20 registered as provisional problem candidates (not CL findings, not verified gaps).
+  - **RC04:** TR-25 cross-referenced to CX-01/TR-44, historical row preserved.
+  - **RC05:** TR-43 and v1.6 verification scopes attributed per agent.
+  - **RC06:** stale STATE.md statements corrected (four P1.3 reproductions).
+  - **RC07:** phase boundaries — historical recovery, preservation and reproduction belong to P1.3; P1.4 is the consolidated scientific validity assessment.
+- **X1–X5 dispositions:**
+  - **X1:** LR14, LR20 and LR22 provenance updated from v1.1 §15 (core extraction; qualifications kept); grouped placeholder `RM1::LR15-LR19,LR21` marked SUPERSEDED and preserved.
+  - **X2:** STATE.md literature-source wording corrected; LR14, LR20 and LR22 sources are present in `papers/sources/` but staged, not committed.
+  - **X3:** v1.3, v1.9 and v2.0 `arithmetic_verified` split into Claude and ChatGPT scopes from the acceptance records; v2.0 ChatGPT scope partly unitemised (reported as uncertain).
+  - **X4:** all 15 UD entries preserved; P1.4 prioritises them by relevance; auditing all 15 is not a P1.4 completion criterion.
+  - **X5:** LR15 kept as prior targeted review, not core extraction.
+- **Research directions:**
+  - D4 **PROVISIONAL**; D5 **PROVISIONAL** (D-RM1-011); D1 supporting; D3 deferred (no independent protective-omission labels).
+  - Investigation priorities: **D2, D4, D5**.
+  - **No final PhD contribution is selected.**
+- **Phase status:** P1.1 and P1.2 provisional; **P1.3 consolidated and accepted with scientific qualifications**; P1.4 ready to begin, not completed; P1.5 and P1.6 pending; T06 NOT STARTED.
+- **Nature:** administrative only. No experiment; no change to numerical evidence, frozen RQs, thresholds or approved historical specifications. No scientific claim, novel mechanism or operational safety claim approved. **RM1 not achieved.**
+- **Authorised:** a path-specific commit of `audits/RM1-P1.3-FINAL/` and the six coordination files. No push. P1.4 and T06 not started.
 ---
 
 ### Pending decisions (PROPOSED)
@@ -128,7 +151,7 @@ Status values:
 | ID | Question | Raised in |
 |---|---|---|
 | ~~P-RM1-01~~ | ~~Approve commit of `research/rm1/`~~ — resolved by D-RM1-007 | RM1-P1.3-T02 |
-| P-RM1-02 | Define `RM1::D4`; confirm the D2/D4 scope | AI-01 |
+| ~~P-RM1-02~~ | ~~Define `RM1::D4`; confirm the D2/D4 scope~~ — **D4 defined by D-RM1-012 (Evidence-Efficient Risk Certification, PROVISIONAL). Investigation priorities D2, D4, D5 recorded; scientific scope remains open** | AI-01 |
 | P-RM1-03 | Pursue recovery of the Phase 4 / A10 / v2.1 bundles, or formally close them as UNRECOVERED? | U-01…U-13 |
-| P-RM1-04 | Authorise P1.4 independent reproduction (M1DQ-E v1.9/v2.0, v1.6, v1.3) in a pinned environment? — **v1.9 and v2.0 done in T03 (D-RM1-008/009); v1.3 done in T04 (D-RM1-010); v1.6 done in T05 (D-RM1-011) — all four complete** | T01 §7.1 |
+| ~~P-RM1-04~~ | ~~Authorise P1.4 independent reproduction (M1DQ-E v1.9/v2.0, v1.6, v1.3) in a pinned environment?~~ — **resolved: all four historical reproductions were completed under P1.3** (v1.9/v2.0 T03, D-RM1-008/009; v1.3 T04, D-RM1-010; v1.6 T05, D-RM1-011). The original wording placed this in P1.4. Phase boundary (RC07): historical evidence recovery, preservation and reproduction belong to **P1.3**; **P1.4** is the consolidated scientific validity assessment (**pending**) | T01 §7.1 |
 | P-RM1-05 | Rule that Drive working documents cite the Git commit they describe | T01 shared-state proposal |
