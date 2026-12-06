@@ -1,0 +1,21 @@
+test_admission_count_partition (test_v16.V16Tests.test_admission_count_partition) ... ok
+test_deterministic_data (test_v16.V16Tests.test_deterministic_data) ... ok
+test_exact_not_iid (test_v16.V16Tests.test_exact_not_iid) ... ok
+test_experiment_quota_proximity (test_v16.V16Tests.test_experiment_quota_proximity) ... ok
+test_experiment_quota_random (test_v16.V16Tests.test_experiment_quota_random) ... ok
+test_experiment_quota_uncertainty (test_v16.V16Tests.test_experiment_quota_uncertainty) ... ok
+test_fault_label_not_in_public (test_v16.V16Tests.test_fault_label_not_in_public) ... ok
+test_larger_environment (test_v16.V16Tests.test_larger_environment) ... ok
+test_one_record_one_episode (test_v16.V16Tests.test_one_record_one_episode) ... ok
+test_oracle_is_evaluator_only (test_v16.V16Tests.test_oracle_is_evaluator_only) ... ok
+test_reference_is_same_under_channel_shift (test_v16.V16Tests.test_reference_is_same_under_channel_shift) ... ok
+test_reference_is_same_under_noise (test_v16.V16Tests.test_reference_is_same_under_noise) ... ok
+test_sgr_steps_and_last (test_v16.V16Tests.test_sgr_steps_and_last) ... ok
+test_zero_coverage_not_certified (test_v16.V16Tests.test_zero_coverage_not_certified) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.971s
+
+OK
+
+[harness] wall_seconds=7.277 children_max_rss_kib=99832 user_s=2.93 sys_s=0.16 exit=0

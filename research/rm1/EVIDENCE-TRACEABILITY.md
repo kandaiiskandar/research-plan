@@ -57,6 +57,15 @@ Seeded on 2026-12-06 from `audits/RM1-P1.3-T01/RM1-P1.3-T01-evidence-traceabilit
 | TR-39 | Minimum eligible n, one-sided exact test, target 5 %, k = 0…3 | α 0.05: 59/93/124/153; α/12: 107/150/187/221; α/49: 135/181/220/256; α/245: 166/215/257/295 | – / – | research/rm1/audits/RM1-P1.3-T04/results/independent-checks/independent_summary.json (min_n_by_k) | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude T04) + CONFIRMED (ChatGPT) | n/a | YES (exact formula) | NO |
 | TR-40 | v1.3 verification outcomes without selection | 7 NOT_EXECUTED_NO_SELECTION (M1c × 6; E2 selective_reject) | 7 / 12 | research/rm1/audits/RM1-P1.3-T04/results/v1.3/results_v13.reproduced.json (verification = null) | VERIFIED_FROM_ARTEFACT | YES | n/a | YES | n/a | NO |
 | TR-41 | T04 audit manifest verified | 38 / 38 OK, 0 unlisted | 38 / 38 | research/rm1/audits/RM1-P1.3-T04/SHA256SUMS.txt (sha256 8e872224…bcabc1) | VERIFIED_FROM_ARTEFACT | YES | n/a | n/a | n/a | NO |
+| TR-42 | M1DQ-E v1.6 exact reproduction | 693 / 694 JSON leaves identical (exception: elapsed_seconds); rerun without PYTHONHASHSEED identical; 14/14 original tests | 693 / 694 | research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-result-comparison.csv | REPRODUCED_EXACTLY | YES | n/a | YES (T05) | n/a | NO |
+| TR-43 | v1.6 bound recomputation | 1,660 bounds agree (114 trace incl. v1.4/v1.5 static, 1,410 enumerated thresholds, 128 grid, 8 verification); B* ≡ CP | 1660 / 1660 | research/rm1/audits/RM1-P1.3-T05/results/independent-checks/independent_summary.json | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude T05) + CONFIRMED (ChatGPT) | YES | PARTIAL (fixed-policy only) | NO |
+| TR-44 | Published SGR index conventions vs v1.6 | Published: k = ceil(log2 m), ceiling midpoint, δ/k (Algorithm 1 lines 4–5, arXiv:1705.08500v2 p.4; Theorem 3.2 p.5). v1.6: floor(log2 650) = 9, floor midpoint | – / – | research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-sgr-source-correspondence.md §2 | VERIFIED_FROM_SOURCE | YES | n/a | n/a | n/a | NO |
+| TR-45 | v1.6 SGR outcomes | M1c ×2: no selection (0 enumerated thresholds numerically pass); E2 no_acquire: no selection; E2 always_acquire: sentinel candidate, cal 448/6 U 3.874 %, verification 580/15 U 4.485 % pass. Zero-coverage fallbacks: no selected substantive policy available for verification | 15 / 580 | research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-statistical-audit.md §4; results/independent-checks/verification_bounds_independent.csv | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude T05) + CONFIRMED (ChatGPT) | YES | PARTIAL (adaptive guarantee unresolved) | NO |
+| TR-46 | E2 no_acquire bisection miss (historical floor convention) | first test 326/6 U 5.2985 % fail; final 3/0 U 88.84 %; 80 enumerated thresholds numerically pass at δ/9 (exploratory), max coverage 377/650 = 0.58 (377/7, U 4.993 %), never visited | 80 / 416 | research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-search-trace.csv; results/independent-checks/threshold_enumeration_summary.csv | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude T05) + CONFIRMED (ChatGPT) | YES | n/a (exploratory; not certified) | NO |
+| TR-47 | Corrected-convention replay (supplementary numerical analysis; saved counts only) | ceil(log2 650) = 10, ceiling midpoint, δ/10: first 325/6 U 5.3598 %; second 163/2 U 6.5430 %; final 1/0 U 99.875 %; no passing iterate; 74 thresholds numerically pass, max coverage 318/650 = 0.4892 (318/5, U 4.9881 %), never visited | 74 / 416 | research/rm1/audits/RM1-P1.3-T05-FINAL/corrected-search-replay.csv; corrected-threshold-summary.csv | VERIFIED_RECOMPUTED | YES | RECOMPUTED (ChatGPT) + CONFIRMED (Claude) | n/a (replay of saved counts) | n/a (exploratory) | NO |
+| TR-48 | Repeated evaluations, E2 always_acquire | floor: 9 evaluations over 2 distinct thresholds (7 redundant); ceiling replay: 10 over 2 (8 redundant) | 7 / 9 | research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-search-trace.csv; research/rm1/audits/RM1-P1.3-T05-FINAL/corrected-threshold-summary.csv | VERIFIED_FROM_ARTEFACT | YES | RECOMPUTED (Claude T05) + CONFIRMED (ChatGPT) | YES | n/a | NO |
+| TR-49 | Cross-version evaluation reuse | v1.6 selection indices 0–849 used as verification in v1.3, v1.4, v1.5 (saved n = 1,000 each); calibration/train/test overlap similarly | – / – | research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-statistical-audit.md §3; results_v14.json, results_v15.json (sizes) | VERIFIED_FROM_ARTEFACT | YES | n/a | n/a | n/a | NO |
+| TR-50 | T05 audit manifest verified | 39 / 39 OK, 0 unlisted | 39 / 39 | research/rm1/audits/RM1-P1.3-T05/SHA256SUMS.txt (sha256 b78d4724…261636) | VERIFIED_FROM_ARTEFACT | YES | n/a | n/a | n/a | NO |
 
 ## Notes carried from the source file
 
@@ -84,6 +93,9 @@ Seeded on 2026-12-06 from `audits/RM1-P1.3-T01/RM1-P1.3-T01-evidence-traceabilit
 - **TR-11** — Superseded in detail by TR-33–TR-40 (T04). The "E2: 3/6 pass" figure is the verification outcome; it mixes fixed-policy and calibration-dependent families (T04-Q02).
 - **TR-34–TR-38** — Candidate-level counts are newly instrumented (calls to unmodified v1.3 functions), not recovered historical outputs (T04-Q09). "Numerical certification-rule pass" is used where validity is not established.
 
+- **TR-12** — Reproduced exactly in T05 (TR-42, TR-45). The "literal SGR" label is qualified: v1.6 is an ADAPTED implementation (T05-Q01).
+- **TR-46–TR-47** — Numerically passing thresholds are exploratory; a per-iteration allocation applied to every threshold gives no simultaneous validity (T05-Q03). TR-47 is supplementary numerical analysis of saved counts, not a new historical result.
+
 ## Change log
 
 - 2026-12-06 — initial seed (RM1-P1.3-T02). TR-14 annotated with the ChatGPT arithmetic confirmation reported in the T02 task text.
@@ -91,3 +103,5 @@ Seeded on 2026-12-06 from `audits/RM1-P1.3-T01/RM1-P1.3-T01-evidence-traceabilit
 - 2026-12-06 — RM1-P1.3-T03 / T03-R01 final review (D-RM1-008, D-RM1-009): TR-13, TR-14 annotated as reproduced exactly; TR-28–TR-32 added.
 
 - 2026-12-06 — RM1-P1.3-T04 final review (D-RM1-010): TR-33–TR-41 added; TR-11 note added.
+
+- 2026-12-06 — RM1-P1.3-T05 final review (D-RM1-011): TR-42–TR-50 added; TR-12 note added.

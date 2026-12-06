@@ -1,6 +1,6 @@
 # RM1 Research State
 
-**Last updated:** 2026-12-06 by Claude (RM1-P1.3-T04 final review) · **Base commit before this update:** `08fb64c202f9513e479d46673e3967ab46ab4186` (branch `j1/manuscript-v2-evidence-review`)
+**Last updated:** 2026-12-06 by Claude (RM1-P1.3-T05 final review) · **Base commit before this update:** `171da75dd1cbb8ae4c65ddded8dbcbdf149d2456` (branch `j1/manuscript-v2-evidence-review`)
 
 This page is the single current-state summary for RM1. It records status. It approves nothing.
 
@@ -18,13 +18,16 @@ This page is the single current-state summary for RM1. It records status. It app
 | **P1.3-T03 controlled reproduction** | **completed; accepted with qualifications** (D-RM1-008) |
 | **P1.3-T03-R01 review reconciliation** | **completed; accepted with qualifications Q1–Q11** (D-RM1-009) |
 | **P1.3-T04 v1.3 reproduction and LTT-Bonferroni baseline verification** | **completed; accepted with qualifications T04-Q01–Q09** (D-RM1-010) |
+| **P1.3-T05 v1.6 SGR source fidelity and baseline verification** | **completed; accepted with qualifications T05-Q01–Q10** (D-RM1-011) |
+| **P1.3 historical reproduction (T03–T05)** | **completed with qualifications**; P1.3 consolidation remains subject to final scientific review |
 | **P1.4 validity audit** | **pending** |
 | P1.5 requirements and resource budgets | pending |
 | P1.6 problem register finalisation | pending |
 | LQ02-D | core technical literature investigation completed (as reported by the researcher/ChatGPT; source documents for LR14–LR22 are not in this repository) |
 | Priority candidate baseline | **LTT** (`RM1::LR14`) — no source-faithful implementation exists. The fixed-policy components of M1DQ-E v1.3 are mathematically consistent with LTT-Bonferroni under assumptions; the calibration-dependent components need correction or a validity proof (T04-Q08) |
 | Preliminary investigation priorities | **D2** and **D4**. ⚠ `RM1::D4` is **not defined** in register v1.0 (D1–D3 only); see `UNRESOLVED-REGISTER.csv` AI-01 |
-| Independent reproduction | **M1DQ-E v1.9 and v2.0: reproduced exactly** (T03; 901/901 and 421/421 scientific fields). **M1DQ-E v1.3: reproduced exactly** (T04; 5,533/5,534 leaves, the exception being wall-clock time). All other experiments: pending |
+| Provisional research candidate | **`RM1::D5` — Efficient Non-Monotonic Risk-Constrained Policy Search (PROVISIONAL, D-RM1-011).** Complements D1, D2, D4. **Not the selected PhD contribution** |
+| Independent reproduction | **M1DQ-E v1.9 and v2.0: reproduced exactly** (T03; 901/901 and 421/421 scientific fields). **M1DQ-E v1.3: reproduced exactly** (T04; 5,533/5,534 leaves, the exception being wall-clock time). **M1DQ-E v1.6: reproduced exactly** (T05; 693/694 leaves, the exception being wall-clock time). All other experiments: pending |
 | Independent suitability references (R2) | **unavailable** (A18.3 Pass 5: zero R1 cases, zero R2 labels) |
 | Target-device computational measurements | **unavailable** (only container CPU timing in M1DQ-E v1.9 and development-machine latency in J1::EXP-19) |
 
@@ -63,16 +66,18 @@ The working question in the register ("Can an admission procedure improve useful
 | `audits/RM1-P1.3-T03-FINAL/` | final review acceptance record (Q09–Q11, evidence status by dimension) |
 | `audits/RM1-P1.3-T04/` | v1.3 reproduction, statistical audit, LTT correspondence, environment and v1.3–v1.9 comparisons (manifest 38/38) |
 | `audits/RM1-P1.3-T04-FINAL/` | T04 final review acceptance record (T04-Q01–Q09, CL-18…25, FB-01…08) |
-| `ID-REGISTRY.csv` | 289 qualified identifiers |
+| `audits/RM1-P1.3-T05/` | v1.6 SGR reproduction, source correspondence, historical discrepancy audit, statistical audit, search trace, baseline comparison and readiness (manifest 39/39) |
+| `audits/RM1-P1.3-T05-FINAL/` | T05 final review acceptance record (T05-Q01–Q10, CL-26…32, D5) and corrected-convention replay (supplementary numerical analysis) |
+| `ID-REGISTRY.csv` | 322 qualified identifiers |
 | `EXPERIMENT-REGISTRY.csv` | 63 experiments with nine separate status fields (adds mathematical validity, historical pre-specification, external validity) |
-| `EVIDENCE-TRACEABILITY.md` | 41 claims bound to artefact fields |
-| `UNRESOLVED-REGISTER.csv` | 51 entries: missing artefacts, unaudited documents, ambiguous identifiers, contradictions and five open questions, kept as separate categories |
+| `EVIDENCE-TRACEABILITY.md` | 50 claims bound to artefact fields |
+| `UNRESOLVED-REGISTER.csv` | 55 entries: missing artefacts, unaudited documents, ambiguous identifiers, contradictions and eight open questions, kept as separate categories |
 | `DECISION-LOG.md` | RM1 decisions |
 
 ## 4. What the evidence currently shows (summary, not a claim)
 
 - **No genuine reproducible mechanism limitation has been established.**
-  - 25 candidate findings are classified: `RM1-T01::CL-01…17` and `RM1-T04::CL-18…25`.
+  - 32 candidate findings are classified: `RM1-T01::CL-01…17`, `RM1-T04::CL-18…25` and `RM1-T05::CL-26…32`. The nearest to a mechanism-level finding is CL-30 (bisection miss under non-monotone bounds), a *potential* limitation from one synthetic configuration, not an established research gap.
   - Most are structural identities, implementation defects, missing references or insufficient calibration samples.
 - **No accessible experiment defines protective opportunities or omissions, and none has an independent suitability reference.**
 - **M1DQ-E v1.9 (reproduced exactly, T03):**
@@ -87,16 +92,24 @@ The working question in the register ("Can an admission procedure improve useful
   - E2: 28/490 adjusted passes. Of these, 19 are in code-fixed families and 9 are **numerical certification-rule passes** in calibration-dependent families, whose validity is not established (T04-Q01, Q02).
   - Verification (within-version separate split; historical reuse unresolved): always_acquire, boundary_50 and uncertainty_50 pass; no_acquire and random_50 fail on insufficient evidence. 7 outcomes are NOT_EXECUTED_NO_SELECTION.
   - The causes of the M1c vs E2 difference are untested hypotheses (T04-Q05, Q06).
+- **M1DQ-E v1.6 SGR (reproduced exactly, T05):**
+  - Adapted SGR (Category E). It uses floor(log2 m) iterations and a floor midpoint, where the published Algorithm 1 uses ceiling.
+  - M1c: no selection in either mode; no threshold numerically passes even when enumerated (insufficient evidence).
+  - E2 always_acquire: the sentinel candidate (calibration 448/6), verification 580/15, U 4.485 %.
+  - E2 no_acquire: no selection. The bisection misses a numerically passing region (80 thresholds at δ/9, coverage up to 0.58), and a replay of the published conventions also misses it (74 at δ/10, up to 0.489). These numerical passes are exploratory, not certified (T05-Q03).
+  - The adaptive guarantee (Theorem 3.2 for data-dependent thresholds) is unresolved and has not been disproved (T05-Q04).
+  - Zero-coverage fallbacks mean that no selected substantive policy was available for verification (T05-Q08).
 
 ## 5. Open blockers
 
 1. Phase 4, A10 and v2.1 code and data unrecovered (`UNRESOLVED-REGISTER.csv` U-01…U-13). Their figures are **REPORTED_ONLY**.
 2. `RM1::D4` undefined (AI-01).
 3. No LTT, CRC or AC-RAC/CDT implementation exists. Comparing against them needs a new experimental specification.
-4. SGR iteration-count contradiction (CX-01) must be checked against the primary source before any SGR result is used.
+4. ~~SGR iteration-count contradiction (CX-01)~~ — resolved in T05: the published convention is ceil(log2 m) (Algorithm 1 lines 4–5, arXiv:1705.08500v2 p. 4).
 5. Supervisor confirmation of RQ authority (ledger D-007/D-010) remains open.
 6. Calibration-dependent candidate families in v1.3 need correction or a separate validity proof before baseline adoption (OQ-02).
-7. Possible historical verification-split reuse across v1.0–v1.3 (OQ-03).
+7. Historical verification-split reuse, confirmed for v1.3–v1.6 from saved sizes (OQ-03, CL-32).
+8. Validity of SGR Theorem 3.2 for adaptive order-statistic thresholds is unresolved (OQ-06). Historical v1.6 is not a guarantee-matched baseline (T05-Q10).
 
 ## 5a. Evidence status by dimension (M1DQ-E v1.9 / v2.0)
 
@@ -120,6 +133,18 @@ The working question in the register ("Can an admission procedure improve useful
 | External validity | **unverified** |
 | Scientific claim approval | **NO** |
 
+## 5c. Evidence status by dimension (M1DQ-E v1.6)
+
+| Dimension | Status |
+|---|---|
+| Computational reproduction | YES (T05) |
+| Arithmetic verification | YES (Claude T05 + ChatGPT) |
+| Source fidelity | ADAPTED |
+| Mathematical validity | PARTIAL: fixed-policy calculations supported; adaptive guarantee unresolved |
+| Historical pre-specification | **unverified** |
+| External validity | **unverified** |
+| Scientific claim approval | **NO** |
+
 ## 6. Do-not-cite list
 
 Do not cite these as experimental evidence until their artefacts are recovered:
@@ -131,7 +156,8 @@ Do not cite these as experimental evidence until their artefacts are recovered:
 
 ## 7. Next actions (awaiting researcher approval)
 
-1. T05 — not started; awaits separate instruction.
-2. P1.4 validity audit: remaining reproduction (M1DQ-E v1.6) pending approval (P-RM1-04).
+1. T06 — not started; awaits separate instruction. P1.3 consolidation is subject to final scientific review.
+2. P1.4 validity audit: the four priority reproductions (v1.3, v1.6, v1.9, v2.0) are complete (P-RM1-04).
 3. Any comparison against stronger calibration mechanisms needs a separately approved specification (sample size from the feasibility bound, family and FWER scope fixed in advance, estimand stated) — T03 §8, R01-Q3/Q5; future baseline requirements `RM1-T04::FB-01…08` (recorded, not implemented).
-4. Define D4 and confirm the D2/D4 investigation scope.
+4. Define D4 and confirm the D2/D4 investigation scope. D5 is registered as PROVISIONAL only.
+5. A future SGR or exhaustive-search comparator needs an approved specification: published conventions, an optimised enumeration comparator (T05-Q09), a clarified adaptive guarantee, and matched estimand and FWER scope (T05-Q10; FB-01…08).

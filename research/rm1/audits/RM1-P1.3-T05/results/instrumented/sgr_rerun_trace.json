@@ -1,0 +1,358 @@
+{
+  "M1c|no_acquire": {
+    "margin": 0.05000000000000002,
+    "steps": 9,
+    "visited": [
+      {
+        "iter": 1,
+        "index_1based": 325,
+        "threshold": -1e+100,
+        "n": 260,
+        "k": 12,
+        "upper": 0.09894625413668436,
+        "pass": false
+      },
+      {
+        "iter": 2,
+        "index_1based": 487,
+        "threshold": 0.0942921113254708,
+        "n": 164,
+        "k": 6,
+        "upper": 0.10348437828058216,
+        "pass": false
+      },
+      {
+        "iter": 3,
+        "index_1based": 568,
+        "threshold": 0.1947575792277372,
+        "n": 83,
+        "k": 1,
+        "upper": 0.10192897079880713,
+        "pass": false
+      },
+      {
+        "iter": 4,
+        "index_1based": 609,
+        "threshold": 0.2867174890067079,
+        "n": 42,
+        "k": 0,
+        "upper": 0.14499574921655609,
+        "pass": false
+      },
+      {
+        "iter": 5,
+        "index_1based": 629,
+        "threshold": 0.3669748990520788,
+        "n": 22,
+        "k": 0,
+        "upper": 0.2584827642765765,
+        "pass": false
+      },
+      {
+        "iter": 6,
+        "index_1based": 639,
+        "threshold": 0.4154092829894943,
+        "n": 12,
+        "k": 0,
+        "upper": 0.42205174256997624,
+        "pass": false
+      },
+      {
+        "iter": 7,
+        "index_1based": 644,
+        "threshold": 0.4533382958057308,
+        "n": 7,
+        "k": 0,
+        "upper": 0.6093303770591395,
+        "pass": false
+      },
+      {
+        "iter": 8,
+        "index_1based": 647,
+        "threshold": 0.5078578506182704,
+        "n": 4,
+        "k": 0,
+        "upper": 0.8069513024519553,
+        "pass": false
+      },
+      {
+        "iter": 9,
+        "index_1based": 648,
+        "threshold": 0.5215618426535328,
+        "n": 3,
+        "k": 0,
+        "upper": 0.8884278416529718,
+        "pass": false
+      }
+    ],
+    "raw_final_pass": false,
+    "deployed_theta": 1e+100
+  },
+  "M1c|always_acquire": {
+    "margin": 0.05000000000000002,
+    "steps": 9,
+    "visited": [
+      {
+        "iter": 1,
+        "index_1based": 325,
+        "threshold": -1e+100,
+        "n": 283,
+        "k": 8,
+        "upper": 0.07133134402616416,
+        "pass": false
+      },
+      {
+        "iter": 2,
+        "index_1based": 487,
+        "threshold": 0.0979706121724119,
+        "n": 164,
+        "k": 3,
+        "upper": 0.07486622621281037,
+        "pass": false
+      },
+      {
+        "iter": 3,
+        "index_1based": 568,
+        "threshold": 0.19876012872364804,
+        "n": 83,
+        "k": 1,
+        "upper": 0.10192897079880713,
+        "pass": false
+      },
+      {
+        "iter": 4,
+        "index_1based": 609,
+        "threshold": 0.27185370871238335,
+        "n": 42,
+        "k": 0,
+        "upper": 0.14499574921655609,
+        "pass": false
+      },
+      {
+        "iter": 5,
+        "index_1based": 629,
+        "threshold": 0.31629658699469354,
+        "n": 22,
+        "k": 0,
+        "upper": 0.2584827642765765,
+        "pass": false
+      },
+      {
+        "iter": 6,
+        "index_1based": 639,
+        "threshold": 0.3669748990520788,
+        "n": 12,
+        "k": 0,
+        "upper": 0.42205174256997624,
+        "pass": false
+      },
+      {
+        "iter": 7,
+        "index_1based": 644,
+        "threshold": 0.3940412158688993,
+        "n": 7,
+        "k": 0,
+        "upper": 0.6093303770591395,
+        "pass": false
+      },
+      {
+        "iter": 8,
+        "index_1based": 647,
+        "threshold": 0.4355502352116243,
+        "n": 4,
+        "k": 0,
+        "upper": 0.8069513024519553,
+        "pass": false
+      },
+      {
+        "iter": 9,
+        "index_1based": 648,
+        "threshold": 0.44090177645626916,
+        "n": 3,
+        "k": 0,
+        "upper": 0.8884278416529718,
+        "pass": false
+      }
+    ],
+    "raw_final_pass": false,
+    "deployed_theta": 1e+100
+  },
+  "E2_cumulative|no_acquire": {
+    "margin": -0.1,
+    "steps": 9,
+    "visited": [
+      {
+        "iter": 1,
+        "index_1based": 325,
+        "threshold": 0.06052327890185785,
+        "n": 326,
+        "k": 6,
+        "upper": 0.052985220966687605,
+        "pass": false
+      },
+      {
+        "iter": 2,
+        "index_1based": 487,
+        "threshold": 0.22293029944037115,
+        "n": 164,
+        "k": 2,
+        "upper": 0.06431649619529602,
+        "pass": false
+      },
+      {
+        "iter": 3,
+        "index_1based": 568,
+        "threshold": 0.33311427172619235,
+        "n": 83,
+        "k": 1,
+        "upper": 0.10192897079880713,
+        "pass": false
+      },
+      {
+        "iter": 4,
+        "index_1based": 609,
+        "threshold": 0.4081084074607406,
+        "n": 42,
+        "k": 0,
+        "upper": 0.14499574921655609,
+        "pass": false
+      },
+      {
+        "iter": 5,
+        "index_1based": 629,
+        "threshold": 0.4972956346646801,
+        "n": 22,
+        "k": 0,
+        "upper": 0.2584827642765765,
+        "pass": false
+      },
+      {
+        "iter": 6,
+        "index_1based": 639,
+        "threshold": 0.553583201633943,
+        "n": 12,
+        "k": 0,
+        "upper": 0.42205174256997624,
+        "pass": false
+      },
+      {
+        "iter": 7,
+        "index_1based": 644,
+        "threshold": 0.5873269351878847,
+        "n": 7,
+        "k": 0,
+        "upper": 0.6093303770591395,
+        "pass": false
+      },
+      {
+        "iter": 8,
+        "index_1based": 647,
+        "threshold": 0.6685001128529338,
+        "n": 4,
+        "k": 0,
+        "upper": 0.8069513024519553,
+        "pass": false
+      },
+      {
+        "iter": 9,
+        "index_1based": 648,
+        "threshold": 0.7109722392173813,
+        "n": 3,
+        "k": 0,
+        "upper": 0.8884278416529718,
+        "pass": false
+      }
+    ],
+    "raw_final_pass": false,
+    "deployed_theta": 1e+100
+  },
+  "E2_cumulative|always_acquire": {
+    "margin": -0.1,
+    "steps": 9,
+    "visited": [
+      {
+        "iter": 1,
+        "index_1based": 325,
+        "threshold": 0.08270399317660462,
+        "n": 326,
+        "k": 2,
+        "upper": 0.032790454957950625,
+        "pass": true
+      },
+      {
+        "iter": 2,
+        "index_1based": 163,
+        "threshold": -1e+100,
+        "n": 448,
+        "k": 6,
+        "upper": 0.03874364879103743,
+        "pass": true
+      },
+      {
+        "iter": 3,
+        "index_1based": 82,
+        "threshold": -1e+100,
+        "n": 448,
+        "k": 6,
+        "upper": 0.03874364879103743,
+        "pass": true
+      },
+      {
+        "iter": 4,
+        "index_1based": 41,
+        "threshold": -1e+100,
+        "n": 448,
+        "k": 6,
+        "upper": 0.03874364879103743,
+        "pass": true
+      },
+      {
+        "iter": 5,
+        "index_1based": 21,
+        "threshold": -1e+100,
+        "n": 448,
+        "k": 6,
+        "upper": 0.03874364879103743,
+        "pass": true
+      },
+      {
+        "iter": 6,
+        "index_1based": 11,
+        "threshold": -1e+100,
+        "n": 448,
+        "k": 6,
+        "upper": 0.03874364879103743,
+        "pass": true
+      },
+      {
+        "iter": 7,
+        "index_1based": 6,
+        "threshold": -1e+100,
+        "n": 448,
+        "k": 6,
+        "upper": 0.03874364879103743,
+        "pass": true
+      },
+      {
+        "iter": 8,
+        "index_1based": 3,
+        "threshold": -1e+100,
+        "n": 448,
+        "k": 6,
+        "upper": 0.03874364879103743,
+        "pass": true
+      },
+      {
+        "iter": 9,
+        "index_1based": 2,
+        "threshold": -1e+100,
+        "n": 448,
+        "k": 6,
+        "upper": 0.03874364879103743,
+        "pass": true
+      }
+    ],
+    "raw_final_pass": true,
+    "deployed_theta": -1e+100
+  }
+}

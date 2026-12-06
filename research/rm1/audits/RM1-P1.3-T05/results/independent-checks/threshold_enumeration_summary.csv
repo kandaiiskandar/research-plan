@@ -1,0 +1,5 @@
+environment,mode,n_thresholds,n_passing,max_cov_passing,theta_maxcov_passing,n_at_maxcov,min_U,n_at_minU,k_at_minU,theta_at_minU,max_n,n_ge_zero_event_min
+E2_cumulative,always_acquire,449,321,0.6892307692307692,-1e+100,448.0,0.027041205600188085,240,0,0.1625977813020331,448,321
+E2_cumulative,no_acquire,416,80,0.58,0.0279919129910636,377.0,0.039480523940918895,270,2,0.113430536804525,415,288
+M1c,always_acquire,284,0,,,,0.059119370224685885,209,3,0.0652951855098386,283,156
+M1c,no_acquire,261,0,,,,0.07646101818056888,112,1,0.1475051034298894,260,133

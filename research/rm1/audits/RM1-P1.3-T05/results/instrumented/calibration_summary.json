@@ -1,0 +1,38 @@
+{
+  "M1c|no_acquire": {
+    "margin": 0.05000000000000002,
+    "m": 650,
+    "base_admitted": 260,
+    "non_admitted_block_minus1e100": 390,
+    "distinct_admitted_confidence_values": 260,
+    "tied_admitted_values": 0,
+    "steps_floor_log2m": 9
+  },
+  "M1c|always_acquire": {
+    "margin": 0.05000000000000002,
+    "m": 650,
+    "base_admitted": 283,
+    "non_admitted_block_minus1e100": 367,
+    "distinct_admitted_confidence_values": 283,
+    "tied_admitted_values": 0,
+    "steps_floor_log2m": 9
+  },
+  "E2_cumulative|no_acquire": {
+    "margin": -0.1,
+    "m": 650,
+    "base_admitted": 415,
+    "non_admitted_block_minus1e100": 235,
+    "distinct_admitted_confidence_values": 415,
+    "tied_admitted_values": 0,
+    "steps_floor_log2m": 9
+  },
+  "E2_cumulative|always_acquire": {
+    "margin": -0.1,
+    "m": 650,
+    "base_admitted": 448,
+    "non_admitted_block_minus1e100": 202,
+    "distinct_admitted_confidence_values": 448,
+    "tied_admitted_values": 0,
+    "steps_floor_log2m": 9
+  }
+}

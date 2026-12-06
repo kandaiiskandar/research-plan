@@ -1,0 +1,5 @@
+environment,mode,family,certified,theta_indep,U,n,k,theta_hist,match
+E2_cumulative,always_acquire,32,21,0.0029191133650027,0.042667873953569024,448.0,6.0,0.002919113365002751,True
+E2_cumulative,no_acquire,32,3,0.1053133560111746,0.04967844275109762,281.0,3.0,0.1053133560111746,True
+M1c,always_acquire,32,0,,,,,1000000000.0,True
+M1c,no_acquire,32,0,,,,,1000000000.0,True

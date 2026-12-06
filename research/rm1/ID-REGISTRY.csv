@@ -41,9 +41,9 @@ M1DQ-A18.3::B5-uncertainty-mask,M1DQ-A18.3,B5,ordinary uncertainty-aware context
 M1DQ-A18.3::B6,M1DQ-A18.3,B6,cost-sensitive/conformal (HOLD),Drive Doc 1eputi1jzHRHLe96eu3laPrOos26B-BuKD2iHFFnr1AA §3,planned comparator; unimplemented,,
 M1DQ-A18.3::B7,M1DQ-A18.3,B7,human expert defer/referral (optional),Drive Doc 1eputi1jzHRHLe96eu3laPrOos26B-BuKD2iHFFnr1AA §3,planned comparator; unimplemented,,
 QT::B4,QT,B4,calibrated selective rejector (action-adapted comparator),Drive Doc 1pYiEn-VpAyzTkxfLFZ4cr58DBflKr9U4-bijdkwLN_Y §4,reported,M1DQ-P4::B4-*; M1DQ-A18.3::B4,
-M1DQ-E::v1.4/sgr_adapted,M1DQ-E,v1.4/sgr_adapted,"SGR adaptation, bisection-direction defect",research/rm1/evidence/m1dq/ (recovered bundle),active,M1DQ-A::A10/sgr_original,k-rule contradiction TR-25
-M1DQ-E::v1.5/sgr_best_visited,M1DQ-E,v1.5/sgr_best_visited,SGR variant returning best passing visited candidate,research/rm1/evidence/m1dq/ (recovered bundle),active,M1DQ-A::A10/sgr_original,k-rule contradiction TR-25
-M1DQ-E::v1.6/sgr_literal,M1DQ-E,v1.6/sgr_literal,"literal Algorithm 1 port, final iterate, k=floor(log2 m)",research/rm1/evidence/m1dq/ (recovered bundle),active,M1DQ-A::A10/sgr_original,k-rule contradiction TR-25
+M1DQ-E::v1.4/sgr_adapted,M1DQ-E,v1.4/sgr_adapted,"SGR adaptation, bisection-direction defect",research/rm1/evidence/m1dq/ (recovered bundle),active,M1DQ-A::A10/sgr_original,k-rule contradiction TR-25; T05: reversed direction confirmed from saved trace (CL-26)
+M1DQ-E::v1.5/sgr_best_visited,M1DQ-E,v1.5/sgr_best_visited,SGR variant returning best passing visited candidate,research/rm1/evidence/m1dq/ (recovered bundle),active,M1DQ-A::A10/sgr_original,k-rule contradiction TR-25; T05: direction corrected; best-passing return; <= pass test
+M1DQ-E::v1.6/sgr_literal,M1DQ-E,v1.6/sgr_literal,"literal Algorithm 1 port, final iterate, k=floor(log2 m)",research/rm1/evidence/m1dq/ (recovered bundle),active,M1DQ-A::A10/sgr_original,"k-rule contradiction TR-25; T05: ADAPTED, not literal (CL-27; T05-Q01); k-rule contradiction CX-01 RESOLVED"
 M1DQ-A::A10/sgr_original,M1DQ-A,A10 sgr_original,"independent SGR reproduction, k=ceil(log2 m) per report",Drive Doc 1PmfsPk6qFumsau0A1i_vjwAX4rYlw3nude3oHbDyNms,reported only; code UNRECOVERED,M1DQ-E::v1.*/sgr_*,
 M1DQ-E::v0.1,M1DQ-E,M1d-Q v0.1,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
 M1DQ-E::v0.2,M1DQ-E,M1d-Q v0.2,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
@@ -288,3 +288,36 @@ RM1-T04::H-F1,RM1-T04,H-F1,untested environment hypothesis,research/rm1/audits/R
 RM1-T04::H-F2,RM1-T04,H-F2,untested environment hypothesis,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-environment-comparison.md §4,active,,
 RM1-T04::H-F3,RM1-T04,H-F3,untested environment hypothesis,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-environment-comparison.md §4,active,,
 RM1-T04::H-F4,RM1-T04,H-F4,untested environment hypothesis,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-environment-comparison.md §4,active,,
+RM1-T05::Q01,RM1-T05,T05-Q01,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q02,RM1-T05,T05-Q02,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q03,RM1-T05,T05-Q03,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q04,RM1-T05,T05-Q04,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q05,RM1-T05,T05-Q05,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q06,RM1-T05,T05-Q06,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q07,RM1-T05,T05-Q07,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q08,RM1-T05,T05-Q08,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q09,RM1-T05,T05-Q09,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q10,RM1-T05,T05-Q10,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::CL-26,RM1-T05,CL-26,candidate limitation classification: historical reversed binary-search direction,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::CL-27,RM1-T05,CL-27,candidate limitation classification: incorrect iteration and midpoint conventions,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::CL-28,RM1-T05,CL-28,candidate limitation classification: repeated evaluation of identical threshold policies,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::CL-29,RM1-T05,CL-29,candidate limitation classification: unresolved adaptive threshold validity,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::CL-30,RM1-T05,CL-30,candidate limitation classification: binary-search miss under non-monotonic certification bounds,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::CL-31,RM1-T05,CL-31,candidate limitation classification: calibration-dependent finite-grid threshold construction,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::CL-32,RM1-T05,CL-32,candidate limitation classification: cross-version evaluation reuse,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::TR-42,RM1-T05,TR-42,traceability claim: v1.6 exact reproduction,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-43,RM1-T05,TR-43,"traceability claim: v1.6 bound recomputation (1,660)",research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-44,RM1-T05,TR-44,traceability claim: published SGR convention ceil(log2 m) and v1.6 deviations,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-45,RM1-T05,TR-45,traceability claim: v1.6 SGR outcomes by configuration,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-46,RM1-T05,TR-46,traceability claim: E2 no_acquire bisection miss (historical floor),research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-47,RM1-T05,TR-47,traceability claim: corrected-convention replay (supplementary numerical analysis),research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-48,RM1-T05,TR-48,traceability claim: repeated evaluations in E2 always_acquire,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-49,RM1-T05,TR-49,traceability claim: cross-version evaluation reuse (confirmed),research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-50,RM1-T05,TR-50,traceability claim: T05 manifest 39/39 verified,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::S1,RM1-T05,S1,T05 source-correspondence discrepancy: S1 iteration count,research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-sgr-source-correspondence.md,active,,
+RM1-T05::S2,RM1-T05,S2,T05 source-correspondence discrepancy: S2 midpoint rounding,research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-sgr-source-correspondence.md,active,,
+RM1-T05::S3,RM1-T05,S3,T05 source-correspondence discrepancy: S3 per-test allocation,research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-sgr-source-correspondence.md,active,,
+RM1-T05::S8,RM1-T05,S8,T05 source-correspondence discrepancy: S8 zero-coverage fallback,research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-sgr-source-correspondence.md,active,,
+RM1-T05::S12,RM1-T05,S12,T05 source-correspondence discrepancy: S12 documentation attribution,research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-sgr-source-correspondence.md,active,,
+RM1::D5,RM1,D5,Efficient Non-Monotonic Risk-Constrained Policy Search (research candidate),research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §6,PROVISIONAL,,"not the selected PhD contribution; complements D1, D2, D4 (D4 undefined, AI-01)"
+LIT::GEY2017,LIT,GEY2017,"Geifman & El-Yaniv (2017) Selective Classification for Deep Neural Networks (SGR, Algorithm 1)",arXiv:1705.08500v2 (sha256 91899dfc…2022b); NeurIPS 30,active,,primary source for T05; not stored in repository

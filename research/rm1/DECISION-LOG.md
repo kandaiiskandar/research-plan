@@ -99,6 +99,28 @@ Status values:
 - **Authorised:** a path-specific commit of `audits/RM1-P1.3-T04/`, `audits/RM1-P1.3-T04-FINAL/` and the RM1 registers and STATE.md. No push. T05 not started.
 - **Evidence:** `audits/RM1-P1.3-T04/` (manifest 38/38), `audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md`
 
+### D-RM1-011 — RM1-P1.3-T05 accepted with qualifications; evidence registration; D5 provisional
+- **Date:** 2026-12-06 · **Decider:** researcher + ChatGPT scientific review · **Status:** DECIDED (recorded by Claude)
+- **Decision:** RM1-P1.3-T05 is accepted with qualifications T05-Q01…Q10 as a controlled historical reproduction and SGR baseline-verification deliverable for M1d-Q v1.6. v1.4 and v1.5 were inspected statically.
+- **Status by dimension (v1.6):**
+  - computational reproduction: YES;
+  - arithmetic verification: YES;
+  - source fidelity: ADAPTED;
+  - mathematical validity: PARTIAL (fixed-policy calculations supported; adaptive guarantee unresolved);
+  - historical pre-specification: UNVERIFIED;
+  - external validity: UNVERIFIED;
+  - scientific claim approval: NO.
+- **Supplementary analysis:** a corrected-convention replay over the saved threshold counts (ceil(log2 m), ceiling midpoint, δ/10) also misses the numerically passing region in E2 no_acquire. ChatGPT's values were independently confirmed by Claude. It is not a new historical result and not a source-faithful SGR reproduction.
+- **Registered:**
+  - RM1-T05::CL-26…32. CL-30 is a *potential* mechanism-level limitation, not an established research gap.
+  - TR-42…TR-50.
+  - CX-01 RESOLVED; CX-08; OQ-06…OQ-08; OQ-03 updated.
+  - **RM1::D5 PROVISIONAL** — Efficient Non-Monotonic Risk-Constrained Policy Search. Not the selected PhD contribution.
+- **Baseline:** historical v1.6 stays in Category E. It is not to be adopted as a guarantee-matched baseline without a separate approved specification (T05-Q10).
+- **P1.3:** the historical reproduction tasks (T03–T05) are completed with qualifications. P1.3 consolidation remains subject to final scientific review. **RM1 not achieved.**
+- **Authorised:** a path-specific commit of `audits/RM1-P1.3-T05/`, `audits/RM1-P1.3-T05-FINAL/` and the RM1 registers and STATE.md. No push. T06 not started.
+- **Evidence:** `audits/RM1-P1.3-T05/` (manifest 39/39), `audits/RM1-P1.3-T05-FINAL/`
+
 ---
 
 ### Pending decisions (PROPOSED)
@@ -108,5 +130,5 @@ Status values:
 | ~~P-RM1-01~~ | ~~Approve commit of `research/rm1/`~~ — resolved by D-RM1-007 | RM1-P1.3-T02 |
 | P-RM1-02 | Define `RM1::D4`; confirm the D2/D4 scope | AI-01 |
 | P-RM1-03 | Pursue recovery of the Phase 4 / A10 / v2.1 bundles, or formally close them as UNRECOVERED? | U-01…U-13 |
-| P-RM1-04 | Authorise P1.4 independent reproduction (M1DQ-E v1.9/v2.0, v1.6, v1.3) in a pinned environment? — **v1.9 and v2.0 done in T03 (D-RM1-008/009); v1.3 done in T04 (D-RM1-010); v1.6 remains pending** | T01 §7.1 |
+| P-RM1-04 | Authorise P1.4 independent reproduction (M1DQ-E v1.9/v2.0, v1.6, v1.3) in a pinned environment? — **v1.9 and v2.0 done in T03 (D-RM1-008/009); v1.3 done in T04 (D-RM1-010); v1.6 done in T05 (D-RM1-011) — all four complete** | T01 §7.1 |
 | P-RM1-05 | Rule that Drive working documents cite the Git commit they describe | T01 shared-state proposal |
