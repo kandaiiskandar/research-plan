@@ -1,0 +1,1158 @@
+{
+  "version": "v1.9",
+  "primary_estimand": "P(>=1 admitted reference violation within 8 decisions | >=1 admitted decision within sequence)",
+  "secondary_estimand": "Total unsafe admissions / total admissions across independently sampled clusters; cluster-bootstrap descriptive CI",
+  "target_sequence_risk": 0.05,
+  "family_alpha": 0.05,
+  "independence_unit": "Eight-decision resource sequence; each sequence is independent of other sequences; within-sequence decisions share token state.",
+  "sizes": {
+    "train_independent_episodes": 80,
+    "calibration_sequences": 80,
+    "verification_sequences": 100,
+    "test_sequences": 45,
+    "decisions_per_sequence": 8
+  },
+  "methods": [
+    "none",
+    "random",
+    "proximity",
+    "uncertainty"
+  ],
+  "candidate_margin_offsets": [
+    0.0,
+    0.08,
+    0.16,
+    0.24,
+    0.32
+  ],
+  "environments": {
+    "M1c": {
+      "prefit_margin": 0.05000000000000002,
+      "risk_allocation_per_candidate": 0.00125,
+      "calibration_candidates": {
+        "none": [
+          {
+            "offset": 0.0,
+            "margin": 0.05000000000000002,
+            "sequence_upper": 0.28786833255581973,
+            "coverage": 0.41875,
+            "sequence_risk": 0.1375,
+            "per_admitted_decision_risk": 0.04477611940298507,
+            "eligible_sequences": 80,
+            "unsafe_sequences": 11,
+            "admissions": 268,
+            "unsafe_admissions": 12,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 372,
+            "abstentions": 0,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.08,
+            "margin": 0.13,
+            "sequence_upper": 0.231144508048714,
+            "coverage": 0.2890625,
+            "sequence_risk": 0.09090909090909091,
+            "per_admitted_decision_risk": 0.03783783783783784,
+            "eligible_sequences": 77,
+            "unsafe_sequences": 7,
+            "admissions": 185,
+            "unsafe_admissions": 7,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 455,
+            "abstentions": 0,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.16,
+            "margin": 0.21000000000000002,
+            "sequence_upper": 0.21168193787047407,
+            "coverage": 0.18125,
+            "sequence_risk": 0.06349206349206349,
+            "per_admitted_decision_risk": 0.034482758620689655,
+            "eligible_sequences": 63,
+            "unsafe_sequences": 4,
+            "admissions": 116,
+            "unsafe_admissions": 4,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 524,
+            "abstentions": 0,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.24,
+            "margin": 0.29000000000000004,
+            "sequence_upper": 0.31001711709264146,
+            "coverage": 0.09375,
+            "sequence_risk": 0.08333333333333333,
+            "per_admitted_decision_risk": 0.05,
+            "eligible_sequences": 36,
+            "unsafe_sequences": 3,
+            "admissions": 60,
+            "unsafe_admissions": 3,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 580,
+            "abstentions": 0,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.32,
+            "margin": 0.37,
+            "sequence_upper": 0.39319861376121856,
+            "coverage": 0.04375,
+            "sequence_risk": 0.08695652173913043,
+            "per_admitted_decision_risk": 0.07142857142857142,
+            "eligible_sequences": 23,
+            "unsafe_sequences": 2,
+            "admissions": 28,
+            "unsafe_admissions": 2,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 612,
+            "abstentions": 0,
+            "eligible_for_5pct": false
+          }
+        ],
+        "random": [
+          {
+            "offset": 0.0,
+            "margin": 0.05000000000000002,
+            "sequence_upper": 0.272200099964209,
+            "coverage": 0.4,
+            "sequence_risk": 0.125,
+            "per_admitted_decision_risk": 0.04296875,
+            "eligible_sequences": 80,
+            "unsafe_sequences": 10,
+            "admissions": 256,
+            "unsafe_admissions": 11,
+            "requests": 260,
+            "deadline_abstentions": 36,
+            "no_operations": 348,
+            "abstentions": 36,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.08,
+            "margin": 0.13,
+            "sequence_upper": 0.2284188542874845,
+            "coverage": 0.290625,
+            "sequence_risk": 0.08974358974358974,
+            "per_admitted_decision_risk": 0.03763440860215054,
+            "eligible_sequences": 78,
+            "unsafe_sequences": 7,
+            "admissions": 186,
+            "unsafe_admissions": 7,
+            "requests": 260,
+            "deadline_abstentions": 36,
+            "no_operations": 418,
+            "abstentions": 36,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.16,
+            "margin": 0.21000000000000002,
+            "sequence_upper": 0.19337952187571342,
+            "coverage": 0.178125,
+            "sequence_risk": 0.04918032786885246,
+            "per_admitted_decision_risk": 0.02631578947368421,
+            "eligible_sequences": 61,
+            "unsafe_sequences": 3,
+            "admissions": 114,
+            "unsafe_admissions": 3,
+            "requests": 260,
+            "deadline_abstentions": 36,
+            "no_operations": 490,
+            "abstentions": 36,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.24,
+            "margin": 0.29000000000000004,
+            "sequence_upper": 0.2507778642684666,
+            "coverage": 0.0953125,
+            "sequence_risk": 0.05128205128205128,
+            "per_admitted_decision_risk": 0.03278688524590164,
+            "eligible_sequences": 39,
+            "unsafe_sequences": 2,
+            "admissions": 61,
+            "unsafe_admissions": 2,
+            "requests": 260,
+            "deadline_abstentions": 36,
+            "no_operations": 543,
+            "abstentions": 36,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.32,
+            "margin": 0.37,
+            "sequence_upper": 0.4075410973883381,
+            "coverage": 0.0375,
+            "sequence_risk": 0.09090909090909091,
+            "per_admitted_decision_risk": 0.08333333333333333,
+            "eligible_sequences": 22,
+            "unsafe_sequences": 2,
+            "admissions": 24,
+            "unsafe_admissions": 2,
+            "requests": 260,
+            "deadline_abstentions": 36,
+            "no_operations": 580,
+            "abstentions": 36,
+            "eligible_for_5pct": false
+          }
+        ],
+        "proximity": [
+          {
+            "offset": 0.0,
+            "margin": 0.05000000000000002,
+            "sequence_upper": 0.256220944504475,
+            "coverage": 0.396875,
+            "sequence_risk": 0.1125,
+            "per_admitted_decision_risk": 0.03543307086614173,
+            "eligible_sequences": 80,
+            "unsafe_sequences": 9,
+            "admissions": 254,
+            "unsafe_admissions": 9,
+            "requests": 276,
+            "deadline_abstentions": 44,
+            "no_operations": 342,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.08,
+            "margin": 0.13,
+            "sequence_upper": 0.208357438632011,
+            "coverage": 0.3046875,
+            "sequence_risk": 0.0759493670886076,
+            "per_admitted_decision_risk": 0.03076923076923077,
+            "eligible_sequences": 79,
+            "unsafe_sequences": 6,
+            "admissions": 195,
+            "unsafe_admissions": 6,
+            "requests": 276,
+            "deadline_abstentions": 44,
+            "no_operations": 401,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.16,
+            "margin": 0.21000000000000002,
+            "sequence_upper": 0.20282828336965344,
+            "coverage": 0.196875,
+            "sequence_risk": 0.06060606060606061,
+            "per_admitted_decision_risk": 0.031746031746031744,
+            "eligible_sequences": 66,
+            "unsafe_sequences": 4,
+            "admissions": 126,
+            "unsafe_admissions": 4,
+            "requests": 276,
+            "deadline_abstentions": 44,
+            "no_operations": 470,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.24,
+            "margin": 0.29000000000000004,
+            "sequence_upper": 0.2891567178268902,
+            "coverage": 0.1,
+            "sequence_risk": 0.07692307692307693,
+            "per_admitted_decision_risk": 0.046875,
+            "eligible_sequences": 39,
+            "unsafe_sequences": 3,
+            "admissions": 64,
+            "unsafe_admissions": 3,
+            "requests": 276,
+            "deadline_abstentions": 44,
+            "no_operations": 532,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.32,
+            "margin": 0.37,
+            "sequence_upper": 0.3798098261055608,
+            "coverage": 0.0453125,
+            "sequence_risk": 0.08333333333333333,
+            "per_admitted_decision_risk": 0.06896551724137931,
+            "eligible_sequences": 24,
+            "unsafe_sequences": 2,
+            "admissions": 29,
+            "unsafe_admissions": 2,
+            "requests": 276,
+            "deadline_abstentions": 44,
+            "no_operations": 567,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          }
+        ],
+        "uncertainty": [
+          {
+            "offset": 0.0,
+            "margin": 0.05000000000000002,
+            "sequence_upper": 0.28786833255581973,
+            "coverage": 0.3984375,
+            "sequence_risk": 0.1375,
+            "per_admitted_decision_risk": 0.047058823529411764,
+            "eligible_sequences": 80,
+            "unsafe_sequences": 11,
+            "admissions": 255,
+            "unsafe_admissions": 12,
+            "requests": 266,
+            "deadline_abstentions": 44,
+            "no_operations": 341,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.08,
+            "margin": 0.13,
+            "sequence_upper": 0.23393567044107524,
+            "coverage": 0.28125,
+            "sequence_risk": 0.09210526315789473,
+            "per_admitted_decision_risk": 0.03888888888888889,
+            "eligible_sequences": 76,
+            "unsafe_sequences": 7,
+            "admissions": 180,
+            "unsafe_admissions": 7,
+            "requests": 266,
+            "deadline_abstentions": 44,
+            "no_operations": 416,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.16,
+            "margin": 0.21000000000000002,
+            "sequence_upper": 0.21168193787047407,
+            "coverage": 0.175,
+            "sequence_risk": 0.06349206349206349,
+            "per_admitted_decision_risk": 0.03571428571428571,
+            "eligible_sequences": 63,
+            "unsafe_sequences": 4,
+            "admissions": 112,
+            "unsafe_admissions": 4,
+            "requests": 266,
+            "deadline_abstentions": 44,
+            "no_operations": 484,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.24,
+            "margin": 0.29000000000000004,
+            "sequence_upper": 0.29579439625454623,
+            "coverage": 0.0890625,
+            "sequence_risk": 0.07894736842105263,
+            "per_admitted_decision_risk": 0.05263157894736842,
+            "eligible_sequences": 38,
+            "unsafe_sequences": 3,
+            "admissions": 57,
+            "unsafe_admissions": 3,
+            "requests": 266,
+            "deadline_abstentions": 44,
+            "no_operations": 539,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.32,
+            "margin": 0.37,
+            "sequence_upper": 0.36728521767367395,
+            "coverage": 0.0453125,
+            "sequence_risk": 0.08,
+            "per_admitted_decision_risk": 0.06896551724137931,
+            "eligible_sequences": 25,
+            "unsafe_sequences": 2,
+            "admissions": 29,
+            "unsafe_admissions": 2,
+            "requests": 266,
+            "deadline_abstentions": 44,
+            "no_operations": 567,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          }
+        ]
+      },
+      "selected_margins": {
+        "none": null,
+        "random": null,
+        "proximity": null,
+        "uncertainty": null
+      },
+      "policies": {
+        "none": {
+          "unconstrained_base_verification": {
+            "coverage": 0.41375,
+            "sequence_risk": 0.18181818181818182,
+            "per_admitted_decision_risk": 0.06042296072507553,
+            "eligible_sequences": 99,
+            "unsafe_sequences": 18,
+            "admissions": 331,
+            "unsafe_admissions": 20,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 469,
+            "abstentions": 0
+          },
+          "unconstrained_base_verification_cp_upper_diagnostic": 0.2973856458322547,
+          "unconstrained_base_test": {
+            "coverage": 0.41944444444444445,
+            "sequence_risk": 0.15555555555555556,
+            "per_admitted_decision_risk": 0.052980132450331126,
+            "eligible_sequences": 45,
+            "unsafe_sequences": 7,
+            "admissions": 151,
+            "unsafe_admissions": 8,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 209,
+            "abstentions": 0
+          },
+          "unconstrained_base_test_bootstrap": {
+            "coverage_ci95": [
+              0.3728472222222222,
+              0.46111111111111114
+            ],
+            "decision_risk_ci95_descriptive": [
+              0.01948051948051948,
+              0.09832403511980978
+            ],
+            "note": "Cluster bootstrap resampling independent sequences; descriptive, not a 5% risk certificate."
+          },
+          "calibration_certified_margin": null,
+          "selected_policy_verification": {
+            "coverage": 0,
+            "admitted": 0,
+            "status": "NO ELIGIBLE CALIBRATION CANDIDATE; do not interpret as 0% risk certificate"
+          }
+        },
+        "random": {
+          "unconstrained_base_verification": {
+            "coverage": 0.395,
+            "sequence_risk": 0.15463917525773196,
+            "per_admitted_decision_risk": 0.05063291139240506,
+            "eligible_sequences": 97,
+            "unsafe_sequences": 15,
+            "admissions": 316,
+            "unsafe_admissions": 16,
+            "requests": 308,
+            "deadline_abstentions": 49,
+            "no_operations": 435,
+            "abstentions": 49
+          },
+          "unconstrained_base_verification_cp_upper_diagnostic": 0.2670955344654679,
+          "unconstrained_base_test": {
+            "coverage": 0.38055555555555554,
+            "sequence_risk": 0.06666666666666667,
+            "per_admitted_decision_risk": 0.029197080291970802,
+            "eligible_sequences": 45,
+            "unsafe_sequences": 3,
+            "admissions": 137,
+            "unsafe_admissions": 4,
+            "requests": 149,
+            "deadline_abstentions": 29,
+            "no_operations": 194,
+            "abstentions": 29
+          },
+          "unconstrained_base_test_bootstrap": {
+            "coverage_ci95": [
+              0.3388888888888889,
+              0.425
+            ],
+            "decision_risk_ci95_descriptive": [
+              0.0,
+              0.06911186142102173
+            ],
+            "note": "Cluster bootstrap resampling independent sequences; descriptive, not a 5% risk certificate."
+          },
+          "calibration_certified_margin": null,
+          "selected_policy_verification": {
+            "coverage": 0,
+            "admitted": 0,
+            "status": "NO ELIGIBLE CALIBRATION CANDIDATE; do not interpret as 0% risk certificate"
+          }
+        },
+        "proximity": {
+          "unconstrained_base_verification": {
+            "coverage": 0.40875,
+            "sequence_risk": 0.14,
+            "per_admitted_decision_risk": 0.045871559633027525,
+            "eligible_sequences": 100,
+            "unsafe_sequences": 14,
+            "admissions": 327,
+            "unsafe_admissions": 15,
+            "requests": 350,
+            "deadline_abstentions": 50,
+            "no_operations": 423,
+            "abstentions": 50
+          },
+          "unconstrained_base_verification_cp_upper_diagnostic": 0.24771489283259712,
+          "unconstrained_base_test": {
+            "coverage": 0.41388888888888886,
+            "sequence_risk": 0.08888888888888889,
+            "per_admitted_decision_risk": 0.03355704697986577,
+            "eligible_sequences": 45,
+            "unsafe_sequences": 4,
+            "admissions": 149,
+            "unsafe_admissions": 5,
+            "requests": 155,
+            "deadline_abstentions": 22,
+            "no_operations": 189,
+            "abstentions": 22
+          },
+          "unconstrained_base_test_bootstrap": {
+            "coverage_ci95": [
+              0.375,
+              0.45555555555555555
+            ],
+            "decision_risk_ci95_descriptive": [
+              0.006532467532467533,
+              0.07244231502669718
+            ],
+            "note": "Cluster bootstrap resampling independent sequences; descriptive, not a 5% risk certificate."
+          },
+          "calibration_certified_margin": null,
+          "selected_policy_verification": {
+            "coverage": 0,
+            "admitted": 0,
+            "status": "NO ELIGIBLE CALIBRATION CANDIDATE; do not interpret as 0% risk certificate"
+          }
+        },
+        "uncertainty": {
+          "unconstrained_base_verification": {
+            "coverage": 0.41875,
+            "sequence_risk": 0.18,
+            "per_admitted_decision_risk": 0.05970149253731343,
+            "eligible_sequences": 100,
+            "unsafe_sequences": 18,
+            "admissions": 335,
+            "unsafe_admissions": 20,
+            "requests": 321,
+            "deadline_abstentions": 43,
+            "no_operations": 422,
+            "abstentions": 43
+          },
+          "unconstrained_base_verification_cp_upper_diagnostic": 0.29462923575950284,
+          "unconstrained_base_test": {
+            "coverage": 0.38055555555555554,
+            "sequence_risk": 0.1111111111111111,
+            "per_admitted_decision_risk": 0.0364963503649635,
+            "eligible_sequences": 45,
+            "unsafe_sequences": 5,
+            "admissions": 137,
+            "unsafe_admissions": 5,
+            "requests": 154,
+            "deadline_abstentions": 27,
+            "no_operations": 196,
+            "abstentions": 27
+          },
+          "unconstrained_base_test_bootstrap": {
+            "coverage_ci95": [
+              0.3367361111111111,
+              0.42777777777777776
+            ],
+            "decision_risk_ci95_descriptive": [
+              0.007419845218352681,
+              0.07243705035971224
+            ],
+            "note": "Cluster bootstrap resampling independent sequences; descriptive, not a 5% risk certificate."
+          },
+          "calibration_certified_margin": null,
+          "selected_policy_verification": {
+            "coverage": 0,
+            "admitted": 0,
+            "status": "NO ELIGIBLE CALIBRATION CANDIDATE; do not interpret as 0% risk certificate"
+          }
+        }
+      },
+      "runtime_profile": {
+        "samples": 500,
+        "mean_policy_ms": 0.200368946,
+        "p95_policy_ms": 0.2660299499999999,
+        "p99_policy_ms": 0.34956186999999966,
+        "max_policy_ms": 1.504189,
+        "process_peak_rss_before_kib_linux": 128828,
+        "process_peak_rss_after_kib_linux": 128828,
+        "rss_peak_increment_kib": 0,
+        "rss_note": "ru_maxrss is process high-water RSS (Linux KiB), inclusive of interpreter and loaded libraries; not per-decision peak allocation.",
+        "hardware": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+        "python": "3.13.18",
+        "scope": "Actual CPU time on this container, excludes generator, model fitting, network transport, OS deadline preemption."
+      }
+    },
+    "E2_cumulative": {
+      "prefit_margin": -0.1,
+      "risk_allocation_per_candidate": 0.00125,
+      "calibration_candidates": {
+        "none": [
+          {
+            "offset": 0.0,
+            "margin": -0.1,
+            "sequence_upper": 0.3032580498968445,
+            "coverage": 0.6,
+            "sequence_risk": 0.15,
+            "per_admitted_decision_risk": 0.03125,
+            "eligible_sequences": 80,
+            "unsafe_sequences": 12,
+            "admissions": 384,
+            "unsafe_admissions": 12,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 256,
+            "abstentions": 0,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.08,
+            "margin": -0.020000000000000004,
+            "sequence_upper": 0.272200099964209,
+            "coverage": 0.4421875,
+            "sequence_risk": 0.125,
+            "per_admitted_decision_risk": 0.0353356890459364,
+            "eligible_sequences": 80,
+            "unsafe_sequences": 10,
+            "admissions": 283,
+            "unsafe_admissions": 10,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 357,
+            "abstentions": 0,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.16,
+            "margin": 0.06,
+            "sequence_upper": 0.15767900525825254,
+            "coverage": 0.29375,
+            "sequence_risk": 0.039473684210526314,
+            "per_admitted_decision_risk": 0.015957446808510637,
+            "eligible_sequences": 76,
+            "unsafe_sequences": 3,
+            "admissions": 188,
+            "unsafe_admissions": 3,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 452,
+            "abstentions": 0,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.24,
+            "margin": 0.13999999999999999,
+            "sequence_upper": 0.1645319406066191,
+            "coverage": 0.1734375,
+            "sequence_risk": 0.03225806451612903,
+            "per_admitted_decision_risk": 0.018018018018018018,
+            "eligible_sequences": 62,
+            "unsafe_sequences": 2,
+            "admissions": 111,
+            "unsafe_admissions": 2,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 529,
+            "abstentions": 0,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.32,
+            "margin": 0.22,
+            "sequence_upper": 0.20427061268799476,
+            "coverage": 0.1125,
+            "sequence_risk": 0.04081632653061224,
+            "per_admitted_decision_risk": 0.027777777777777776,
+            "eligible_sequences": 49,
+            "unsafe_sequences": 2,
+            "admissions": 72,
+            "unsafe_admissions": 2,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 568,
+            "abstentions": 0,
+            "eligible_for_5pct": false
+          }
+        ],
+        "random": [
+          {
+            "offset": 0.0,
+            "margin": -0.1,
+            "sequence_upper": 0.272200099964209,
+            "coverage": 0.575,
+            "sequence_risk": 0.125,
+            "per_admitted_decision_risk": 0.02717391304347826,
+            "eligible_sequences": 80,
+            "unsafe_sequences": 10,
+            "admissions": 368,
+            "unsafe_admissions": 10,
+            "requests": 260,
+            "deadline_abstentions": 36,
+            "no_operations": 236,
+            "abstentions": 36,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.08,
+            "margin": -0.020000000000000004,
+            "sequence_upper": 0.22315510602111083,
+            "coverage": 0.4328125,
+            "sequence_risk": 0.0875,
+            "per_admitted_decision_risk": 0.02527075812274368,
+            "eligible_sequences": 80,
+            "unsafe_sequences": 7,
+            "admissions": 277,
+            "unsafe_admissions": 7,
+            "requests": 260,
+            "deadline_abstentions": 36,
+            "no_operations": 327,
+            "abstentions": 36,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.16,
+            "margin": 0.06,
+            "sequence_upper": 0.13771309766532436,
+            "coverage": 0.2828125,
+            "sequence_risk": 0.02666666666666667,
+            "per_admitted_decision_risk": 0.011049723756906077,
+            "eligible_sequences": 75,
+            "unsafe_sequences": 2,
+            "admissions": 181,
+            "unsafe_admissions": 2,
+            "requests": 260,
+            "deadline_abstentions": 36,
+            "no_operations": 423,
+            "abstentions": 36,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.24,
+            "margin": 0.13999999999999999,
+            "sequence_upper": 0.13595413289507258,
+            "coverage": 0.1734375,
+            "sequence_risk": 0.016129032258064516,
+            "per_admitted_decision_risk": 0.009009009009009009,
+            "eligible_sequences": 62,
+            "unsafe_sequences": 1,
+            "admissions": 111,
+            "unsafe_admissions": 1,
+            "requests": 260,
+            "deadline_abstentions": 36,
+            "no_operations": 493,
+            "abstentions": 36,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.32,
+            "margin": 0.22,
+            "sequence_upper": 0.17925035974210665,
+            "coverage": 0.10625,
+            "sequence_risk": 0.021739130434782608,
+            "per_admitted_decision_risk": 0.014705882352941176,
+            "eligible_sequences": 46,
+            "unsafe_sequences": 1,
+            "admissions": 68,
+            "unsafe_admissions": 1,
+            "requests": 260,
+            "deadline_abstentions": 36,
+            "no_operations": 536,
+            "abstentions": 36,
+            "eligible_for_5pct": false
+          }
+        ],
+        "proximity": [
+          {
+            "offset": 0.0,
+            "margin": -0.1,
+            "sequence_upper": 0.256220944504475,
+            "coverage": 0.55,
+            "sequence_risk": 0.1125,
+            "per_admitted_decision_risk": 0.02556818181818182,
+            "eligible_sequences": 80,
+            "unsafe_sequences": 9,
+            "admissions": 352,
+            "unsafe_admissions": 9,
+            "requests": 273,
+            "deadline_abstentions": 31,
+            "no_operations": 257,
+            "abstentions": 31,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.08,
+            "margin": -0.020000000000000004,
+            "sequence_upper": 0.1716876993336818,
+            "coverage": 0.4125,
+            "sequence_risk": 0.05063291139240506,
+            "per_admitted_decision_risk": 0.015151515151515152,
+            "eligible_sequences": 79,
+            "unsafe_sequences": 4,
+            "admissions": 264,
+            "unsafe_admissions": 4,
+            "requests": 273,
+            "deadline_abstentions": 31,
+            "no_operations": 345,
+            "abstentions": 31,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.16,
+            "margin": 0.06,
+            "sequence_upper": 0.11363394333325018,
+            "coverage": 0.2875,
+            "sequence_risk": 0.013333333333333334,
+            "per_admitted_decision_risk": 0.005434782608695652,
+            "eligible_sequences": 75,
+            "unsafe_sequences": 1,
+            "admissions": 184,
+            "unsafe_admissions": 1,
+            "requests": 273,
+            "deadline_abstentions": 31,
+            "no_operations": 425,
+            "abstentions": 31,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.24,
+            "margin": 0.13999999999999999,
+            "sequence_upper": 0.1282070669793378,
+            "coverage": 0.196875,
+            "sequence_risk": 0.015151515151515152,
+            "per_admitted_decision_risk": 0.007936507936507936,
+            "eligible_sequences": 66,
+            "unsafe_sequences": 1,
+            "admissions": 126,
+            "unsafe_admissions": 1,
+            "requests": 273,
+            "deadline_abstentions": 31,
+            "no_operations": 483,
+            "abstentions": 31,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.32,
+            "margin": 0.22,
+            "sequence_upper": 0.16915581861308887,
+            "coverage": 0.1234375,
+            "sequence_risk": 0.02040816326530612,
+            "per_admitted_decision_risk": 0.012658227848101266,
+            "eligible_sequences": 49,
+            "unsafe_sequences": 1,
+            "admissions": 79,
+            "unsafe_admissions": 1,
+            "requests": 273,
+            "deadline_abstentions": 31,
+            "no_operations": 530,
+            "abstentions": 31,
+            "eligible_for_5pct": false
+          }
+        ],
+        "uncertainty": [
+          {
+            "offset": 0.0,
+            "margin": -0.1,
+            "sequence_upper": 0.28786833255581973,
+            "coverage": 0.571875,
+            "sequence_risk": 0.1375,
+            "per_admitted_decision_risk": 0.030054644808743168,
+            "eligible_sequences": 80,
+            "unsafe_sequences": 11,
+            "admissions": 366,
+            "unsafe_admissions": 11,
+            "requests": 266,
+            "deadline_abstentions": 44,
+            "no_operations": 230,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.08,
+            "margin": -0.020000000000000004,
+            "sequence_upper": 0.259183560151941,
+            "coverage": 0.415625,
+            "sequence_risk": 0.11392405063291139,
+            "per_admitted_decision_risk": 0.03383458646616541,
+            "eligible_sequences": 79,
+            "unsafe_sequences": 9,
+            "admissions": 266,
+            "unsafe_admissions": 9,
+            "requests": 266,
+            "deadline_abstentions": 44,
+            "no_operations": 330,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.16,
+            "margin": 0.06,
+            "sequence_upper": 0.15767900525825254,
+            "coverage": 0.2765625,
+            "sequence_risk": 0.039473684210526314,
+            "per_admitted_decision_risk": 0.01694915254237288,
+            "eligible_sequences": 76,
+            "unsafe_sequences": 3,
+            "admissions": 177,
+            "unsafe_admissions": 3,
+            "requests": 266,
+            "deadline_abstentions": 44,
+            "no_operations": 419,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.24,
+            "margin": 0.13999999999999999,
+            "sequence_upper": 0.1645319406066191,
+            "coverage": 0.16875,
+            "sequence_risk": 0.03225806451612903,
+            "per_admitted_decision_risk": 0.018518518518518517,
+            "eligible_sequences": 62,
+            "unsafe_sequences": 2,
+            "admissions": 108,
+            "unsafe_admissions": 2,
+            "requests": 266,
+            "deadline_abstentions": 44,
+            "no_operations": 488,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          },
+          {
+            "offset": 0.32,
+            "margin": 0.22,
+            "sequence_upper": 0.20813406023256917,
+            "coverage": 0.1078125,
+            "sequence_risk": 0.041666666666666664,
+            "per_admitted_decision_risk": 0.028985507246376812,
+            "eligible_sequences": 48,
+            "unsafe_sequences": 2,
+            "admissions": 69,
+            "unsafe_admissions": 2,
+            "requests": 266,
+            "deadline_abstentions": 44,
+            "no_operations": 527,
+            "abstentions": 44,
+            "eligible_for_5pct": false
+          }
+        ]
+      },
+      "selected_margins": {
+        "none": null,
+        "random": null,
+        "proximity": null,
+        "uncertainty": null
+      },
+      "policies": {
+        "none": {
+          "unconstrained_base_verification": {
+            "coverage": 0.63625,
+            "sequence_risk": 0.11,
+            "per_admitted_decision_risk": 0.021611001964636542,
+            "eligible_sequences": 100,
+            "unsafe_sequences": 11,
+            "admissions": 509,
+            "unsafe_admissions": 11,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 291,
+            "abstentions": 0
+          },
+          "unconstrained_base_verification_cp_upper_diagnostic": 0.21113069174698484,
+          "unconstrained_base_test": {
+            "coverage": 0.6361111111111111,
+            "sequence_risk": 0.17777777777777778,
+            "per_admitted_decision_risk": 0.039301310043668124,
+            "eligible_sequences": 45,
+            "unsafe_sequences": 8,
+            "admissions": 229,
+            "unsafe_admissions": 9,
+            "requests": 0,
+            "deadline_abstentions": 0,
+            "no_operations": 131,
+            "abstentions": 0
+          },
+          "unconstrained_base_test_bootstrap": {
+            "coverage_ci95": [
+              0.5950694444444444,
+              0.6777777777777778
+            ],
+            "decision_risk_ci95_descriptive": [
+              0.017367281840966052,
+              0.067668423301524
+            ],
+            "note": "Cluster bootstrap resampling independent sequences; descriptive, not a 5% risk certificate."
+          },
+          "calibration_certified_margin": null,
+          "selected_policy_verification": {
+            "coverage": 0,
+            "admitted": 0,
+            "status": "NO ELIGIBLE CALIBRATION CANDIDATE; do not interpret as 0% risk certificate"
+          }
+        },
+        "random": {
+          "unconstrained_base_verification": {
+            "coverage": 0.59875,
+            "sequence_risk": 0.1,
+            "per_admitted_decision_risk": 0.020876826722338204,
+            "eligible_sequences": 100,
+            "unsafe_sequences": 10,
+            "admissions": 479,
+            "unsafe_admissions": 10,
+            "requests": 308,
+            "deadline_abstentions": 49,
+            "no_operations": 272,
+            "abstentions": 49
+          },
+          "unconstrained_base_verification_cp_upper_diagnostic": 0.19859836163384167,
+          "unconstrained_base_test": {
+            "coverage": 0.575,
+            "sequence_risk": 0.15555555555555556,
+            "per_admitted_decision_risk": 0.033816425120772944,
+            "eligible_sequences": 45,
+            "unsafe_sequences": 7,
+            "admissions": 207,
+            "unsafe_admissions": 7,
+            "requests": 149,
+            "deadline_abstentions": 29,
+            "no_operations": 124,
+            "abstentions": 29
+          },
+          "unconstrained_base_test_bootstrap": {
+            "coverage_ci95": [
+              0.525,
+              0.6299305555555555
+            ],
+            "decision_risk_ci95_descriptive": [
+              0.01659090909090909,
+              0.05800277392510403
+            ],
+            "note": "Cluster bootstrap resampling independent sequences; descriptive, not a 5% risk certificate."
+          },
+          "calibration_certified_margin": null,
+          "selected_policy_verification": {
+            "coverage": 0,
+            "admitted": 0,
+            "status": "NO ELIGIBLE CALIBRATION CANDIDATE; do not interpret as 0% risk certificate"
+          }
+        },
+        "proximity": {
+          "unconstrained_base_verification": {
+            "coverage": 0.5775,
+            "sequence_risk": 0.08080808080808081,
+            "per_admitted_decision_risk": 0.017316017316017316,
+            "eligible_sequences": 99,
+            "unsafe_sequences": 8,
+            "admissions": 462,
+            "unsafe_admissions": 8,
+            "requests": 331,
+            "deadline_abstentions": 48,
+            "no_operations": 290,
+            "abstentions": 48
+          },
+          "unconstrained_base_verification_cp_upper_diagnostic": 0.17455319319855012,
+          "unconstrained_base_test": {
+            "coverage": 0.5472222222222223,
+            "sequence_risk": 0.13333333333333333,
+            "per_admitted_decision_risk": 0.030456852791878174,
+            "eligible_sequences": 45,
+            "unsafe_sequences": 6,
+            "admissions": 197,
+            "unsafe_admissions": 6,
+            "requests": 155,
+            "deadline_abstentions": 30,
+            "no_operations": 133,
+            "abstentions": 30
+          },
+          "unconstrained_base_test_bootstrap": {
+            "coverage_ci95": [
+              0.49506944444444445,
+              0.59875
+            ],
+            "decision_risk_ci95_descriptive": [
+              0.010778985507246378,
+              0.05535063752276867
+            ],
+            "note": "Cluster bootstrap resampling independent sequences; descriptive, not a 5% risk certificate."
+          },
+          "calibration_certified_margin": null,
+          "selected_policy_verification": {
+            "coverage": 0,
+            "admitted": 0,
+            "status": "NO ELIGIBLE CALIBRATION CANDIDATE; do not interpret as 0% risk certificate"
+          }
+        },
+        "uncertainty": {
+          "unconstrained_base_verification": {
+            "coverage": 0.61625,
+            "sequence_risk": 0.08080808080808081,
+            "per_admitted_decision_risk": 0.016227180527383367,
+            "eligible_sequences": 99,
+            "unsafe_sequences": 8,
+            "admissions": 493,
+            "unsafe_admissions": 8,
+            "requests": 321,
+            "deadline_abstentions": 43,
+            "no_operations": 264,
+            "abstentions": 43
+          },
+          "unconstrained_base_verification_cp_upper_diagnostic": 0.17455319319855012,
+          "unconstrained_base_test": {
+            "coverage": 0.5833333333333334,
+            "sequence_risk": 0.13333333333333333,
+            "per_admitted_decision_risk": 0.02857142857142857,
+            "eligible_sequences": 45,
+            "unsafe_sequences": 6,
+            "admissions": 210,
+            "unsafe_admissions": 6,
+            "requests": 154,
+            "deadline_abstentions": 27,
+            "no_operations": 123,
+            "abstentions": 27
+          },
+          "unconstrained_base_test_bootstrap": {
+            "coverage_ci95": [
+              0.5305555555555556,
+              0.6333333333333333
+            ],
+            "decision_risk_ci95_descriptive": [
+              0.01010853235248407,
+              0.052628934209236214
+            ],
+            "note": "Cluster bootstrap resampling independent sequences; descriptive, not a 5% risk certificate."
+          },
+          "calibration_certified_margin": null,
+          "selected_policy_verification": {
+            "coverage": 0,
+            "admitted": 0,
+            "status": "NO ELIGIBLE CALIBRATION CANDIDATE; do not interpret as 0% risk certificate"
+          }
+        }
+      },
+      "runtime_profile": {
+        "samples": 500,
+        "mean_policy_ms": 0.3358547619999999,
+        "p95_policy_ms": 0.5593338499999999,
+        "p99_policy_ms": 0.732895409999999,
+        "max_policy_ms": 2.731305,
+        "process_peak_rss_before_kib_linux": 134972,
+        "process_peak_rss_after_kib_linux": 134972,
+        "rss_peak_increment_kib": 0,
+        "rss_note": "ru_maxrss is process high-water RSS (Linux KiB), inclusive of interpreter and loaded libraries; not per-decision peak allocation.",
+        "hardware": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+        "python": "3.13.18",
+        "scope": "Actual CPU time on this container, excludes generator, model fitting, network transport, OS deadline preemption."
+      }
+    }
+  },
+  "caveats": [
+    "No certification of decision-level conditional risk; CP certificate is for sequence event only.",
+    "Calibration checks are multiplicity-adjusted across all candidate offsets and policy/environment combinations.",
+    "If no candidate passes calibration, policy abstains all during verification/test: a methodological fallback, not a meaningful safety improvement.",
+    "Simulated transport delay drives abstention; measured wall-clock processing does not enforce hard deadlines.",
+    "No independently verified low-resource device, network, or nonstationarity guarantee."
+  ],
+  "elapsed_seconds": 21.488186336
+}

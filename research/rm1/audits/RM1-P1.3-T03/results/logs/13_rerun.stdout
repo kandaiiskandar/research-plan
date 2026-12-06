@@ -1,0 +1,4 @@
+Working M1c
+[('none', 0.414, None), ('random', 0.395, None), ('proximity', 0.409, None), ('uncertainty', 0.419, None)]
+Working E2_cumulative
+[('none', 0.636, None), ('random', 0.599, None), ('proximity', 0.578, None), ('uncertainty', 0.616, None)]

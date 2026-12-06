@@ -229,3 +229,19 @@ M1DQ-A18.3::Pass3,M1DQ-A18.3,A18.3 Pass3,A18.3 independent reference design / fi
 M1DQ-A18.3::Pass4,M1DQ-A18.3,A18.3 Pass4,A18.3 independent reference design / fisheries action contract,Drive 19mIRgEqDIwgT-pU7_MzUHyAcl1cMyHsPyeGbEiP5DUg,PROTOCOL_ONLY,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
 M1DQ-A18.3::Pass5,M1DQ-A18.3,A18.3 Pass5,A18.3 independent reference design / fisheries action contract,Drive 1eputi1jzHRHLe96eu3laPrOos26B-BuKD2iHFFnr1AA,PROTOCOL_ONLY,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
 M1DQ-A18.3::Plan,M1DQ-A18.3,A18.3 Plan,A18.3 independent reference design / fisheries action contract,Drive 1nWixcl8PvJ_DlA_ePVomeqDSEolqE0_eUEbAP5v6aZY,PROTOCOL_ONLY,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+RM1-R01::TR-28,RM1-R01,TR-28,traceability claim: 0/40 candidates pass unadjusted exact binomial test at α=0.05,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues RM1-T01::TR-01…27 numbering
+RM1-R01::TR-29,RM1-R01,TR-29,"traceability claim: strongest candidate E2/proximity/+0.16: k=1,n=75,p=0.10560,U95=6.1695 %",research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues RM1-T01::TR-01…27 numbering
+RM1-R01::TR-30,RM1-R01,TR-30,"traceability claim: minimum eligible n by k (0–3) and α (0.05, 0.00125)",research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues RM1-T01::TR-01…27 numbering
+RM1-R01::TR-31,RM1-R01,TR-31,traceability claim: 12/28 unadjusted failure decomposition,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues RM1-T01::TR-01…27 numbering
+RM1-R01::TR-32,RM1-R01,TR-32,traceability claim: T03 manifest 36/36 verified locally,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues RM1-T01::TR-01…27 numbering
+RM1-R01::Q01,RM1-R01,Q1,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q02,RM1-R01,Q2,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q03,RM1-R01,Q3,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q04,RM1-R01,Q4,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q05,RM1-R01,Q5,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q06,RM1-R01,Q6,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q07,RM1-R01,Q7,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q08,RM1-R01,Q8,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q09,RM1-R01,R01-Q09,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-FINAL/final-review-acceptance.md §3,active,,
+RM1-R01::Q10,RM1-R01,R01-Q10,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-FINAL/final-review-acceptance.md §3,active,,
+RM1-R01::Q11,RM1-R01,R01-Q11,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-FINAL/final-review-acceptance.md §3,active,,

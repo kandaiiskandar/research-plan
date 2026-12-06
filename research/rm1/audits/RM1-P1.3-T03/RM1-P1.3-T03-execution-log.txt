@@ -1,0 +1,95 @@
+RM1-P1.3-T03 execution log
+Workspace: /home/claude/t03 (isolated; outside the repository). Source commit 602040704ff11bd0f9a87602e71bd455ce800087.
+
+--- archive hash verification
+m1dq-risk-coverage-deadline-v1.9.zip: OK
+m1dq-risk-target-power-baseline-v2.0.zip: OK
+
+--- harness log
+=== [10_test_v18] 2026-12-06T08:22:31Z cwd=/home/claude/t03/run_v19 cmd: OPENBLAS_NUM_THREADS=1 python -m unittest -q test_v18.py
+    exit=127  2026-12-06T08:22:31Z
+=== [11_test_v19] 2026-12-06T08:22:31Z cwd=/home/claude/t03/run_v19 cmd: OPENBLAS_NUM_THREADS=1 python -m unittest -q test_v19.py
+    exit=127  2026-12-06T08:22:31Z
+=== [12_evaluate_v19] 2026-12-06T08:22:31Z cwd=/home/claude/t03/run_v19 cmd: OPENBLAS_NUM_THREADS=1 python evaluate_v19.py
+    exit=127  2026-12-06T08:22:31Z
+=== [20_test_v20] 2026-12-06T08:22:31Z cwd=/home/claude/t03/run_v20 cmd: OPENBLAS_NUM_THREADS=1 python -m unittest -q test_v20.py
+    exit=127  2026-12-06T08:22:31Z
+=== [21_power_v20] 2026-12-06T08:22:31Z cwd=/home/claude/t03/run_v20 cmd: OPENBLAS_NUM_THREADS=1 python power_and_baseline_v20.py
+    exit=127  2026-12-06T08:22:31Z
+--- NOTE 2026-12-06T08:22:40Z: attempts above failed in the harness (/usr/bin/time absent, exit 127) before any Python ran; rerun below with a Python resource wrapper. No code or data changed.
+=== [10_test_v18] 2026-12-06T08:22:40Z cwd=/home/claude/t03/run_v19 cmd: OPENBLAS_NUM_THREADS=1 python -m unittest -q test_v18.py
+    exit=0  2026-12-06T08:22:42Z
+    [harness] wall_seconds=2.545 children_max_rss_kib=127912 user_s=2.41 sys_s=0.07 exit=0
+=== [11_test_v19] 2026-12-06T08:22:42Z cwd=/home/claude/t03/run_v19 cmd: OPENBLAS_NUM_THREADS=1 python -m unittest -q test_v19.py
+    exit=0  2026-12-06T08:22:43Z
+    [harness] wall_seconds=0.884 children_max_rss_kib=113836 user_s=0.84 sys_s=0.04 exit=0
+=== [12_evaluate_v19] 2026-12-06T08:22:43Z cwd=/home/claude/t03/run_v19 cmd: OPENBLAS_NUM_THREADS=1 python evaluate_v19.py
+    exit=0  2026-12-06T08:23:05Z
+    [harness] wall_seconds=21.503 children_max_rss_kib=133780 user_s=21.17 sys_s=0.08 exit=0
+=== [20_test_v20] 2026-12-06T08:23:05Z cwd=/home/claude/t03/run_v20 cmd: OPENBLAS_NUM_THREADS=1 python -m unittest -q test_v20.py
+    exit=0  2026-12-06T08:23:07Z
+    [harness] wall_seconds=1.832 children_max_rss_kib=110016 user_s=1.76 sys_s=0.05 exit=0
+=== [21_power_v20] 2026-12-06T08:23:07Z cwd=/home/claude/t03/run_v20 cmd: OPENBLAS_NUM_THREADS=1 python power_and_baseline_v20.py
+    exit=0  2026-12-06T08:23:09Z
+    [harness] wall_seconds=1.857 children_max_rss_kib=110104 user_s=1.79 sys_s=0.04 exit=0
+=== [13_evaluate_v19_rerun_no_PYTHONHASHSEED] 2026-12-06T08:23:16Z cwd=/home/claude/t03/run_v19_rerun_nohashseed cmd: OPENBLAS_NUM_THREADS=1 python evaluate_v19.py (determinism check)
+    exit=0 [harness] wall_seconds=22.429 children_max_rss_kib=134972 user_s=22.15 sys_s=0.10 exit=0
+
+--- 10_test_v18 stdout
+--- 10_test_v18 stderr
+----------------------------------------------------------------------
+Ran 16 tests in 0.856s
+
+OK
+
+[harness] wall_seconds=2.545 children_max_rss_kib=127912 user_s=2.41 sys_s=0.07 exit=0
+--- 11_test_v19 stdout
+--- 11_test_v19 stderr
+----------------------------------------------------------------------
+Ran 14 tests in 0.190s
+
+OK
+
+[harness] wall_seconds=0.884 children_max_rss_kib=113836 user_s=0.84 sys_s=0.04 exit=0
+--- 12_evaluate_v19 stdout
+Working M1c
+[('none', 0.414, None), ('random', 0.395, None), ('proximity', 0.409, None), ('uncertainty', 0.419, None)]
+Working E2_cumulative
+[('none', 0.636, None), ('random', 0.599, None), ('proximity', 0.578, None), ('uncertainty', 0.616, None)]
+--- 12_evaluate_v19 stderr
+
+[harness] wall_seconds=21.503 children_max_rss_kib=133780 user_s=21.17 sys_s=0.08 exit=0
+--- 13_rerun stdout
+Working M1c
+[('none', 0.414, None), ('random', 0.395, None), ('proximity', 0.409, None), ('uncertainty', 0.419, None)]
+Working E2_cumulative
+[('none', 0.636, None), ('random', 0.599, None), ('proximity', 0.578, None), ('uncertainty', 0.616, None)]
+--- 13_rerun stderr
+
+[harness] wall_seconds=22.429 children_max_rss_kib=134972 user_s=22.15 sys_s=0.10 exit=0
+--- 20_test_v20 stdout
+Sample sizes: {'single_prespecified_check': 59, 'two_primary_checks_bonferroni': 72, 'eight_final_checks_bonferroni': 99, 'forty_calibration_candidates_bonferroni': 131}
+two_primary_checks_bonferroni n=80 zero upper 0.0451
+forty_calibration_candidates_bonferroni n=80 zero upper 0.0802
+--- 20_test_v20 stderr
+----------------------------------------------------------------------
+Ran 6 tests in 1.107s
+
+OK
+
+[harness] wall_seconds=1.832 children_max_rss_kib=110016 user_s=1.76 sys_s=0.05 exit=0
+--- 21_power_v20 stdout
+Sample sizes: {'single_prespecified_check': 59, 'two_primary_checks_bonferroni': 72, 'eight_final_checks_bonferroni': 99, 'forty_calibration_candidates_bonferroni': 131}
+two_primary_checks_bonferroni n=80 zero upper 0.0451
+forty_calibration_candidates_bonferroni n=80 zero upper 0.0802
+--- 21_power_v20 stderr
+
+[harness] wall_seconds=1.857 children_max_rss_kib=110104 user_s=1.79 sys_s=0.04 exit=0
+
+--- comparison summary
+901 ('M1DQ-E::v1.9', 'EXACT')
+17 ('M1DQ-E::v1.9', 'EXPECTED_MACHINE_DEPENDENT')
+905 ('M1DQ-E::v1.9 (rerun without PYTHONHASHSEED vs primary reproduction)', 'EXACT')
+13 ('M1DQ-E::v1.9 (rerun without PYTHONHASHSEED vs primary reproduction)', 'EXPECTED_MACHINE_DEPENDENT')
+421 ('M1DQ-E::v2.0', 'EXACT')
+421 ('M1DQ-E::v2.0 (test_roundtrip output vs primary reproduction)', 'EXACT')

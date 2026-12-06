@@ -1,0 +1,3 @@
+Sample sizes: {'single_prespecified_check': 59, 'two_primary_checks_bonferroni': 72, 'eight_final_checks_bonferroni': 99, 'forty_calibration_candidates_bonferroni': 131}
+two_primary_checks_bonferroni n=80 zero upper 0.0451
+forty_calibration_candidates_bonferroni n=80 zero upper 0.0802

@@ -28,8 +28,8 @@ Seeded on 2026-12-06 from `audits/RM1-P1.3-T01/RM1-P1.3-T01-evidence-traceabilit
 | TR-10 | M1DQ-E v1.2 conditional-risk verification | 0 of 12 policy x env checks certified; e.g. M1c no_acquire upper 7.67% | 4 / 163 | Drive 1mxZsSTNgo6R39k0PeD6gO2w8denviYFA results_v12.json (/results/<env>/<policy>/verification/certificate) | VERIFIED_FROM_ARTEFACT + CP RECOMPUTED (beta.ppf(1-0.05/12,5,159)=0.076718) | YES | RECOMPUTED | NO | NO | NO |
 | TR-11 | M1DQ-E v1.3 finite-grid calibration | M1c: no eligible candidate for 6/6 policies; E2: 3/6 pass (always 17/685, U=4.50%) | 17 / 685 | Drive 1RuI8ESDpHkW42uD5YCLrRXPnsqsyyDIc results_v13.json + report table (/environments/E2_cumulative/policies/always_acquire/verification) | VERIFIED_FROM_ARTEFACT (E2 always row); other rows REPORT_IN_RECOVERED_BUNDLE | YES | READ_FROM_ARTEFACT | NO | NO | NO |
 | TR-12 | M1DQ-E v1.6 literal SGR vs finite-grid CP (E2, always acquire) | SGR 15/580 U=4.49% PASS; grid 15/572 U=4.55% PASS; M1c 0 admissions both | 15 / 580 | Drive 1pu2j1zwXMAk559nQS_OahqCN-8W1Pyi- results_v16.json (/environments/E2_cumulative/published_method/always_acquire/results/*/verification) | VERIFIED_FROM_ARTEFACT | YES | READ_FROM_ARTEFACT | NO | NO | NO |
-| TR-13 | M1DQ-E v1.9 certified configuration set | EMPTY for all 4 methods x 2 environments | 0 / 8 | Drive 1R9YUPiFrlSolwhOew5QLD8XACpMR9aB_ results_v19.json (/environments/*/selected_margins = null) | VERIFIED_FROM_ARTEFACT | YES | READ_FROM_ARTEFACT | NO | NO | NO |
-| TR-14 | Best achievable CP upper bound in v1.9 calibration (zero events) | 8.02% | 0 / 80 | recomputed; also v2.0 results_v20.json (sample_size_calculations.forty_calibration_candidates_bonferroni.zero_event_upper_n80=0.0802) | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude) + CONFIRMED (ChatGPT, 8.0162 %) | NO | NO | NO |
+| TR-13 | M1DQ-E v1.9 certified configuration set | EMPTY for all 4 methods x 2 environments | 0 / 8 | Drive 1R9YUPiFrlSolwhOew5QLD8XACpMR9aB_ results_v19.json (/environments/*/selected_margins = null) | VERIFIED_FROM_ARTEFACT; REPRODUCED_EXACTLY (T03) | YES | RECOMPUTED (T03, R01) + CONFIRMED (ChatGPT) | YES (T03 exact re-execution) | PARTIAL (R01 proof, under assumptions) | NO |
+| TR-14 | Best achievable CP upper bound in v1.9 calibration (zero events) | 8.02% | 0 / 80 | recomputed; also v2.0 results_v20.json (sample_size_calculations.forty_calibration_candidates_bonferroni.zero_event_upper_n80=0.0802) | VERIFIED_RECOMPUTED; REPRODUCED_EXACTLY (T03) | YES | RECOMPUTED (Claude T03, R01) + CONFIRMED (ChatGPT T03, R01; 8.0162 %) | YES (T03 exact re-execution of v2.0) | PARTIAL (exact binomial formula; IID assumption) | NO |
 | TR-15 | Minimum zero-event sample sizes | 59 / 72 / 99 / 131 for alpha .05 / .025 / .00625 / .00125 | – / – | Drive 1H5mQgUbsPYkMX8fSaSIxtGJ2qkj1KsCb results_v20.json (sample_size_calculations.*.minimum_n_zero_events) | VERIFIED_FROM_ARTEFACT | YES | READ_FROM_ARTEFACT | NO | NO | NO |
 | TR-16 | v1.9 policy-logic runtime | mean ~0.18 ms; p99 0.38-0.41 ms; RSS increment 0 KiB | – / 500 repeats | Drive results_v19.json (/environments/*/runtime_profile) | VERIFIED_FROM_ARTEFACT | YES | READ_FROM_ARTEFACT | NO | NO | NO |
 | TR-17 | Phase 4 Stage B coverage / conditional violation | B2 80.312%/2.023%; B2Q 69.937%/2.324%; G identical to B2Q; B4 70.750%/2.385% | – / 1600 | Drive Doc 1bGRHnqOvPeoeorrGyfzhG4aV4TSQv-5pyVY3GONygZI §5 (report text) | REPORTED_ONLY_CODE_AND_DATA_UNRECOVERED | NO (report only) | NO | NO | NO | NO |
@@ -43,6 +43,11 @@ Seeded on 2026-12-06 from `audits/RM1-P1.3-T01/RM1-P1.3-T01-evidence-traceabilit
 | TR-25 | SGR iteration count rule | v1.6 code: k=floor(log2 m); A10 doc: k=ceil(log2 m); v1.4 doc: ceil(log2 700)=10 | – / – | Drive v1.6 evaluate_v16.py line 27; A10 Doc; v1.4 md (code + docs) | CONTRADICTION_UNRESOLVED | n/a | NO | NO | NO | NO |
 | TR-26 | v2.1 pilot verification table | e.g. M1c no-acquisition 61.5% coverage / 10.4% risk | – / 1280 per env | Drive Doc 1kNj5dUqexdqAENyUe0zi4NdH5Cr1W-etis-S-8O0doA §3 (user-supplied summary table) | REPORTED_ONLY; RAW_UNAVAILABLE_SINCE_2026-11-21 | NO (report only) | NO | NO | NO | NO |
 | TR-27 | Independent weather events behind window CAUTION | 85-123 events (17-25/yr) | – / – | P0 / P3 documents only (P4D-03) | REPORTED_ONLY (no saved computation) | NO (report only) | NO | NO | NO | NO |
+| TR-28 | Candidates passing the unadjusted exact binomial test (α = 0.05), v1.9 calibration | 0 of 40 | 0 / 40 | research/rm1/audits/RM1-P1.3-T03-R01/unadjusted-candidate-analysis.csv (pass_unadjusted_alpha_0.05) | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude R01) + CONFIRMED (ChatGPT) | n/a (from saved T03 counts) | PARTIAL | NO |
+| TR-29 | Strongest v1.9 candidate (min p) | E2_cumulative / proximity / +0.16: k=1, n=75, risk 1.3333 %, p=0.105595, unadjusted U95=6.1695 % | 1 / 75 | research/rm1/audits/RM1-P1.3-T03-R01/unadjusted-candidate-analysis.csv (row E2_cumulative,proximity,0.16) | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude R01) + CONFIRMED (ChatGPT) | n/a | PARTIAL | NO |
+| TR-30 | Minimum eligible n to pass with k violations (one-sided exact binomial, target 5 %) | α=0.05: 59/93/124/153; α=0.00125: 131/176/215/251 (k=0–3) | – / – | research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §2 | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude R01) + CONFIRMED (ChatGPT) | n/a | YES (exact formula) | NO |
+| TR-31 | Unadjusted failure decomposition of 40 candidates | 12 infeasible even with k=0 (n=22–49); 28 feasible only at k=0, all observed k≥1 (n=61–80) | 12+28 / 40 | research/rm1/audits/RM1-P1.3-T03-R01/unadjusted-candidate-analysis.csv (zero_event_feasible_unadjusted, violating_sequences_k) | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude R01) + CONFIRMED (ChatGPT) | n/a | PARTIAL | NO |
+| TR-32 | T03 audit manifest verified locally | 36/36 OK, 0 unlisted (29 under results/) | 36 / 36 | research/rm1/audits/RM1-P1.3-T03/SHA256SUMS.txt (sha256 5c7672d2…31967) | VERIFIED_FROM_ARTEFACT | YES | n/a | n/a | n/a | NO |
 
 ## Notes carried from the source file
 
@@ -64,6 +69,11 @@ Seeded on 2026-12-06 from `audits/RM1-P1.3-T01/RM1-P1.3-T01-evidence-traceabilit
 - **TR-26** — The v2.2 audit itself had no raw data
 - **TR-27** — Open discrepancy P4D-03
 
+- **TR-13** — The 8 verification outcomes are NOT_EXECUTED_NO_SELECTION (no candidate selected), not failed statistical tests.
+- **TR-28–TR-31** — Computed from saved T03 counts only; no experiment re-run. Sample-size infeasibility at α=0.00125 is sufficient, not exclusive (R01-Q1).
+
 ## Change log
 
 - 2026-12-06 — initial seed (RM1-P1.3-T02). TR-14 annotated with the ChatGPT arithmetic confirmation reported in the T02 task text.
+
+- 2026-12-06 — RM1-P1.3-T03 / T03-R01 final review (D-RM1-008, D-RM1-009): TR-13, TR-14 annotated as reproduced exactly; TR-28–TR-32 added.

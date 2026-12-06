@@ -51,6 +51,30 @@ Status values:
 - **Evidence:** `audits/RM1-P1.3-T02/RM1-P1.3-T02-evidence-preservation-report.md`
 - **Resolves:** P-RM1-01.
 
+### D-RM1-008 — RM1-P1.3-T03 accepted with qualifications
+- **Date:** 2026-12-06 · **Decider:** researcher + ChatGPT scientific review · **Status:** DECIDED (recorded by Claude)
+- **Decision:** RM1-P1.3-T03 accepted as a controlled historical reproduction deliverable, with qualifications R01-Q1…Q8 (`audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md` §3).
+- **Nature:** review acceptance only. No operational safety claim is approved. **RM1 not established.**
+- **Evidence:** `audits/RM1-P1.3-T03/` (manifest 36/36)
+
+### D-RM1-009 — RM1-P1.3-T03-R01 accepted; final review of T03 + R01
+- **Date:** 2026-12-06 · **Decider:** researcher + ChatGPT scientific review · **Status:** DECIDED (recorded by Claude)
+- **Decision:**
+  - T03 and T03-R01 accepted as controlled historical reproduction and statistical verification deliverables, with qualifications Q1–Q8 and supplementary Q09–Q11.
+  - The conditional-risk proof is accepted under its explicit assumptions.
+  - v1.9 is mathematically consistent with an LTT-Bonferroni conditional-risk procedure under those assumptions. It is **not** a source-faithful reproduction of the published LTT experiments.
+  - The eight v1.9 verification outcomes are NOT_EXECUTED_NO_SELECTION.
+- **Status by dimension:**
+  - computational reproduction: supported;
+  - arithmetic verification: supported;
+  - mathematical validity under assumptions: supported;
+  - historical pre-specification: **unverified**;
+  - external validity: **unverified**;
+  - scientific claim approval: **NO**.
+- **Not approved:** any original computational mechanism, real-world safety claim or research novelty.
+- **Authorised:** register updates (R01 §6), TR-28…TR-32, `STATE.md` update, and a path-specific commit of the T03, T03-R01 and final-acceptance directories plus registers. No push. T04 not started.
+- **Evidence:** `audits/RM1-P1.3-T03-R01/` (manifest 4/4), `audits/RM1-P1.3-T03-FINAL/final-review-acceptance.md`
+
 ---
 
 ### Pending decisions (PROPOSED)
@@ -60,5 +84,5 @@ Status values:
 | ~~P-RM1-01~~ | ~~Approve commit of `research/rm1/`~~ — resolved by D-RM1-007 | RM1-P1.3-T02 |
 | P-RM1-02 | Define `RM1::D4`; confirm the D2/D4 scope | AI-01 |
 | P-RM1-03 | Pursue recovery of the Phase 4 / A10 / v2.1 bundles, or formally close them as UNRECOVERED? | U-01…U-13 |
-| P-RM1-04 | Authorise P1.4 independent reproduction (M1DQ-E v1.9/v2.0, v1.6, v1.3) in a pinned environment? | T01 §7.1 |
+| P-RM1-04 | Authorise P1.4 independent reproduction (M1DQ-E v1.9/v2.0, v1.6, v1.3) in a pinned environment? — **v1.9 and v2.0 done in T03 (D-RM1-008/009); v1.6 and v1.3 remain pending** | T01 §7.1 |
 | P-RM1-05 | Rule that Drive working documents cite the Git commit they describe | T01 shared-state proposal |

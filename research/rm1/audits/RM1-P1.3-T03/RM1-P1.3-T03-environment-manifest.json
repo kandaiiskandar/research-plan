@@ -1,0 +1,136 @@
+{
+  "task": "RM1-P1.3-T03",
+  "created_utc": "2026-12-06",
+  "source_commit": {
+    "repository": "research-test-2",
+    "branch": "j1/manuscript-v2-evidence-review",
+    "commit": "602040704ff11bd0f9a87602e71bd455ce800087"
+  },
+  "input_archives": {
+    "m1dq-risk-coverage-deadline-v1.9.zip": {
+      "sha256": "40aa04434f8a9f5074444ff2d9c931993fdf42b854f310aca9b7a96d68ecfa33",
+      "repo_path": "research/rm1/evidence/m1dq/m1dq-risk-coverage-deadline-v1.9.zip",
+      "verified_against": "committed research/rm1/evidence/m1dq/SHA256SUMS.txt (repository working copy, committed HEAD blob and the copy transferred to the execution workspace all identical)",
+      "result": "OK"
+    },
+    "m1dq-risk-target-power-baseline-v2.0.zip": {
+      "sha256": "173a0e32a665d8fe9927092e6e09814b4b0d57c9e09efde4bc35616553019af5",
+      "repo_path": "research/rm1/evidence/m1dq/m1dq-risk-target-power-baseline-v2.0.zip",
+      "verified_against": "committed research/rm1/evidence/m1dq/SHA256SUMS.txt (repository working copy, committed HEAD blob and the copy transferred to the execution workspace all identical)",
+      "result": "OK"
+    }
+  },
+  "extracted_source_sha256": {
+    "v1.9": {
+      "dependence-aware-risk-coverage-calibration-and-real-deadline-profiling-v1.9.md": "a14853499cba733443adb93446cac02b0a26970213117dc66f1069198b3808fa",
+      "evaluate_v07.py": "f3769bb87b386e203aef98ea6f5c4a9faba9fbad138285613948a038ae7555a3",
+      "evaluate_v08.py": "6edbe13ff796953a7c3b3176a032e2de5fc7998fddc0f48c116bec4e32292373",
+      "evaluate_v09.py": "78e9f2f0c2c714011fadccb96780e49ef2432a7de45b5dc1342497da66d0ca4b",
+      "evaluate_v10.py": "fb0d045c140c4cec3b369371361a125b5d4ab9c6bbd566788abb5d66f9a7b050",
+      "evaluate_v11.py": "ab3245e2efc483874ffc41dd772b31c7073b64e2a796edbaffbd094e0096675d",
+      "evaluate_v12.py": "e944c12b17545c6e13b081af57030fd5776f3a6ee2f4c9174216eee319204278",
+      "evaluate_v13.py": "956a1b5bcd4d9e1c8c7451abc975ad90f650dff913027044bd274b1af9797ce1",
+      "evaluate_v14.py": "8d2d29079678030fff39ff87d96ff37a5c4f31d91b0611c3677248035bd6f985",
+      "evaluate_v15.py": "d95916ec5be6ac39d7a57db7db97c3882e0a31f08fc150be74af44d410ea8e57",
+      "evaluate_v16.py": "77b30768596424600dc8d2d29971bab4c5d4729f717d4814805d92a6beb950af",
+      "evaluate_v17.py": "dc4f9bf8e82d0ba6595a18820fbf4cc75d748cabdadfb0cec064b257da044ce6",
+      "evaluate_v18.py": "e7533435c5b5fb97c5266f67f5021ae2d885271a9bc7b39ed26a71ad6fe2e5b9",
+      "evaluate_v19.py": "60128261303c1657114ae11b533725b2b01111bd5da7fcb01c7e52b6e8d156f1",
+      "m1dq-wire-schema-v0.4.json": "32e06dff99b9cec09692e6fbb5250ef3162e928de62dd1cb8465cfca6d6b3345",
+      "m1dq_generator_v04.py": "af8a83be6dc3828e49eac8e3b9d9c46adf7cd83c57a878beead7e7b7c7cb5685",
+      "results_v19.json": "2c537918592f2cfbe73b805098683bb2c49f8f8a1da7ad56ae69f8ab27d15424",
+      "test_v18.py": "2b0765b8e335efab8f69ec66a3ba21044a15367ba6cd72fad3865f64e08497cf",
+      "test_v19.py": "913a1d0b96c19b1186ae23e9a84fb16d29e9a1134d60b112d8e8c0ef15a35362",
+      "tests_v19.log": "b22d4b5beb3faa1487e213fa7f06812737131181888b8fd9a7bbc30b86a697fb"
+    },
+    "v2.0": {
+      "evaluate_v18.py": "e7533435c5b5fb97c5266f67f5021ae2d885271a9bc7b39ed26a71ad6fe2e5b9",
+      "evaluate_v19.py": "60128261303c1657114ae11b533725b2b01111bd5da7fcb01c7e52b6e8d156f1",
+      "m1dq-wire-schema-v0.4.json": "32e06dff99b9cec09692e6fbb5250ef3162e928de62dd1cb8465cfca6d6b3345",
+      "m1dq_generator_v04.py": "af8a83be6dc3828e49eac8e3b9d9c46adf7cd83c57a878beead7e7b7c7cb5685",
+      "power_and_baseline_v20.py": "7bdcb1ce6ea638849de598f35793a19c91f6fd015da3ff1025cd5bf0cff856ed",
+      "results_v19.json": "2c537918592f2cfbe73b805098683bb2c49f8f8a1da7ad56ae69f8ab27d15424",
+      "results_v20.json": "ec47d5c6dba82de0d76ae331b2cf58b19713b42230239ef5d7787c7d0ab584ef",
+      "risk-target-power-and-resource-baseline-challenge-v2.0.md": "a7d15aa781bb9c83edfc68d898ebf9c870ed84a3f350738501608143b290d14a",
+      "test_v20.py": "bc91b5c4474fd31feb99b61e8cf295eaa219dcf811095dc2b3f1dce1b13a69c4"
+    }
+  },
+  "reproduction_environment": {
+    "host": "Anthropic cloud agent workspace (isolated from the repository)",
+    "os": "Ubuntu 24.04.5 LTS",
+    "kernel": "6.18.44-fc-v1252",
+    "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+    "architecture": "x86_64",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "logical_cpus": 2,
+    "memory_total_bytes": 8413540352,
+    "python": "3.13.18",
+    "python_build": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]",
+    "venv": "/home/claude/t03/venv (python3.13 -m venv; pip install numpy scipy jsonschema, unpinned)",
+    "pip_freeze": [
+      "attrs==26.1.0",
+      "jsonschema==4.26.0",
+      "jsonschema-specifications==2025.9.1",
+      "numpy==2.5.5",
+      "referencing==0.37.0",
+      "rpds-py==2026.9.1",
+      "scipy==1.18.1"
+    ],
+    "blas": "scipy-openblas 0.3.34 (numpy/scipy wheels)"
+  },
+  "original_environment": {
+    "source": "results_v19.json runtime_profile.hardware/python (both environments)",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "python": "3.13.5",
+    "numpy_version": "UNKNOWN (not recorded)",
+    "scipy_version": "UNKNOWN (not recorded)",
+    "jsonschema_version": "UNKNOWN (not recorded)",
+    "origin_note": "ChatGPT sandbox (/mnt/data paths in source)"
+  },
+  "reconstructed_environment_statement": "Original dependency versions were not recorded; the environment is reconstructed with current releases (numpy 2.5.5, scipy 1.18.1, jsonschema 4.26.0) on x86_64 Python 3.13.18. Architecture and Python minor version match the original; patch versions and glibc differ.",
+  "execution_directories": {
+    "v1.9": "/home/claude/t03/run_v19 (copy of extracted sources without results_v19.json)",
+    "v1.9_rerun": "/home/claude/t03/run_v19_rerun_nohashseed",
+    "v2.0": "/home/claude/t03/run_v20 (copy of extracted sources without results_v20.json; archived results_v19.json kept as the script input)"
+  },
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 PYTHONHASHSEED=0 python -m unittest -q test_v18.py   (cwd run_v19)",
+    "OPENBLAS_NUM_THREADS=1 PYTHONHASHSEED=0 python -m unittest -q test_v19.py   (cwd run_v19)",
+    "OPENBLAS_NUM_THREADS=1 PYTHONHASHSEED=0 python evaluate_v19.py               (cwd run_v19)",
+    "OPENBLAS_NUM_THREADS=1 python evaluate_v19.py                                (cwd run_v19_rerun_nohashseed; determinism check)",
+    "OPENBLAS_NUM_THREADS=1 PYTHONHASHSEED=0 python -m unittest -q test_v20.py   (cwd run_v20)",
+    "OPENBLAS_NUM_THREADS=1 PYTHONHASHSEED=0 python power_and_baseline_v20.py      (cwd run_v20)"
+  ],
+  "original_commands": {
+    "v1.9": [
+      "OPENBLAS_NUM_THREADS=1 python -m unittest -q test_v19.py",
+      "OPENBLAS_NUM_THREADS=1 python evaluate_v19.py",
+      "python build_report.py (script NOT in bundle; not run)"
+    ],
+    "v2.0": [
+      "OPENBLAS_NUM_THREADS=1 python -m unittest -q test_v20.py",
+      "OPENBLAS_NUM_THREADS=1 python power_and_baseline_v20.py"
+    ]
+  },
+  "random_seeds": {
+    "generator_master_seed": "71027 (evaluate_v07/v10/v16 SEED) via SHA-256 keyed numpy default_rng per (seed, split, episode, stream, index)",
+    "splits": "train=0, calibration=1, selection(verification)=2, evaluation(test)=3 (m1dq_generator_v04.SPLITS)",
+    "request_coin": "keyed_rng(71027, split, idx, \"v10_request_coin\")",
+    "cluster_bootstrap": "117 (evaluate_v19.cluster_ci)",
+    "PYTHONHASHSEED": "0 in primary run (harness addition); unset in rerun; outputs identical"
+  },
+  "required_input_files": {
+    "v1.9": "evaluate_v07..v19.py, m1dq_generator_v04.py, m1dq-wire-schema-v0.4.json",
+    "v2.0": "power_and_baseline_v20.py, results_v19.json (archived v1.9 output; read by main())"
+  },
+  "deviations": [
+    "D1 Harness: first wrapper attempt failed (/usr/bin/time absent, exit 127) before any Python ran; replaced by a Python timing wrapper (harness/timed.py). No code change.",
+    "D2 Harness: PYTHONHASHSEED=0 added to the primary run; a rerun without it produced identical scientific output.",
+    "D3 Execution directory: sources copied to run_* directories without the historical results file so the original code writes its output there; historical files untouched.",
+    "D4 Environment: dependency versions reconstructed (original unrecorded).",
+    "D5 build_report.py (named in the v1.9 report) is not in the bundle; not executed.",
+    "D6 test_v18.py additionally executed (dependency of v1.9; part of the same bundle)."
+  ],
+  "source_code_modifications": "NONE"
+}

@@ -1,0 +1,583 @@
+{
+  "version": "v2.0",
+  "basis": "v1.9 archived episode/sequence results; fresh exact statistical power calculations. No new simulation or hardware tests.",
+  "target_is_illustrative_not_domain_approved": 0.05,
+  "sample_size_calculations": {
+    "single_prespecified_check": {
+      "alpha": 0.05,
+      "minimum_n_zero_events": 59,
+      "zero_event_upper_n80": 0.0367541977799823,
+      "power": [
+        {
+          "n": 100,
+          "alpha": 0.05,
+          "p_true": 0.01,
+          "max_failures_for_pass": 1,
+          "pass_probability": 0.7357619789229564
+        },
+        {
+          "n": 100,
+          "alpha": 0.05,
+          "p_true": 0.02,
+          "max_failures_for_pass": 1,
+          "pass_probability": 0.40327171078200386
+        },
+        {
+          "n": 100,
+          "alpha": 0.05,
+          "p_true": 0.03,
+          "max_failures_for_pass": 1,
+          "pass_probability": 0.19462212006583543
+        },
+        {
+          "n": 250,
+          "alpha": 0.05,
+          "p_true": 0.01,
+          "max_failures_for_pass": 6,
+          "pass_probability": 0.9862985521447963
+        },
+        {
+          "n": 250,
+          "alpha": 0.05,
+          "p_true": 0.02,
+          "max_failures_for_pass": 6,
+          "pass_probability": 0.7636729598602923
+        },
+        {
+          "n": 250,
+          "alpha": 0.05,
+          "p_true": 0.03,
+          "max_failures_for_pass": 6,
+          "pass_probability": 0.37502481954968436
+        },
+        {
+          "n": 500,
+          "alpha": 0.05,
+          "p_true": 0.01,
+          "max_failures_for_pass": 16,
+          "pass_probability": 0.9999826994897504
+        },
+        {
+          "n": 500,
+          "alpha": 0.05,
+          "p_true": 0.02,
+          "max_failures_for_pass": 16,
+          "pass_probability": 0.9742586465452202
+        },
+        {
+          "n": 500,
+          "alpha": 0.05,
+          "p_true": 0.03,
+          "max_failures_for_pass": 16,
+          "pass_probability": 0.6656043657008646
+        },
+        {
+          "n": 1000,
+          "alpha": 0.05,
+          "p_true": 0.01,
+          "max_failures_for_pass": 38,
+          "pass_probability": 0.9999999999980527
+        },
+        {
+          "n": 1000,
+          "alpha": 0.05,
+          "p_true": 0.02,
+          "max_failures_for_pass": 38,
+          "pass_probability": 0.9999095230260149
+        },
+        {
+          "n": 1000,
+          "alpha": 0.05,
+          "p_true": 0.03,
+          "max_failures_for_pass": 38,
+          "pass_probability": 0.9380787921730179
+        },
+        {
+          "n": 2000,
+          "alpha": 0.05,
+          "p_true": 0.01,
+          "max_failures_for_pass": 83,
+          "pass_probability": 1.0
+        },
+        {
+          "n": 2000,
+          "alpha": 0.05,
+          "p_true": 0.02,
+          "max_failures_for_pass": 83,
+          "pass_probability": 0.9999999994528672
+        },
+        {
+          "n": 2000,
+          "alpha": 0.05,
+          "p_true": 0.03,
+          "max_failures_for_pass": 83,
+          "pass_probability": 0.9983123806337855
+        }
+      ]
+    },
+    "two_primary_checks_bonferroni": {
+      "alpha": 0.025,
+      "minimum_n_zero_events": 72,
+      "zero_event_upper_n80": 0.045064035067692285,
+      "power": [
+        {
+          "n": 100,
+          "alpha": 0.025,
+          "p_true": 0.01,
+          "max_failures_for_pass": 0,
+          "pass_probability": 0.3660323412732295
+        },
+        {
+          "n": 100,
+          "alpha": 0.025,
+          "p_true": 0.02,
+          "max_failures_for_pass": 0,
+          "pass_probability": 0.1326195558947532
+        },
+        {
+          "n": 100,
+          "alpha": 0.025,
+          "p_true": 0.03,
+          "max_failures_for_pass": 0,
+          "pass_probability": 0.04755250792540575
+        },
+        {
+          "n": 250,
+          "alpha": 0.025,
+          "p_true": 0.01,
+          "max_failures_for_pass": 5,
+          "pass_probability": 0.9588168159301517
+        },
+        {
+          "n": 250,
+          "alpha": 0.025,
+          "p_true": 0.02,
+          "max_failures_for_pass": 5,
+          "pass_probability": 0.6159666229530176
+        },
+        {
+          "n": 250,
+          "alpha": 0.025,
+          "p_true": 0.03,
+          "max_failures_for_pass": 5,
+          "pass_probability": 0.23727616228230874
+        },
+        {
+          "n": 500,
+          "alpha": 0.025,
+          "p_true": 0.01,
+          "max_failures_for_pass": 15,
+          "pass_probability": 0.999938541434184
+        },
+        {
+          "n": 500,
+          "alpha": 0.025,
+          "p_true": 0.02,
+          "max_failures_for_pass": 15,
+          "pass_probability": 0.9530029019903539
+        },
+        {
+          "n": 500,
+          "alpha": 0.025,
+          "p_true": 0.03,
+          "max_failures_for_pass": 15,
+          "pass_probability": 0.5680974954490858
+        },
+        {
+          "n": 1000,
+          "alpha": 0.025,
+          "p_true": 0.01,
+          "max_failures_for_pass": 36,
+          "pass_probability": 0.9999999999689378
+        },
+        {
+          "n": 1000,
+          "alpha": 0.025,
+          "p_true": 0.02,
+          "max_failures_for_pass": 36,
+          "pass_probability": 0.999635177571919
+        },
+        {
+          "n": 1000,
+          "alpha": 0.025,
+          "p_true": 0.03,
+          "max_failures_for_pass": 36,
+          "pass_probability": 0.8838231122093091
+        },
+        {
+          "n": 2000,
+          "alpha": 0.025,
+          "p_true": 0.01,
+          "max_failures_for_pass": 80,
+          "pass_probability": 1.0
+        },
+        {
+          "n": 2000,
+          "alpha": 0.025,
+          "p_true": 0.02,
+          "max_failures_for_pass": 80,
+          "pass_probability": 0.9999999946170717
+        },
+        {
+          "n": 2000,
+          "alpha": 0.025,
+          "p_true": 0.03,
+          "max_failures_for_pass": 80,
+          "pass_probability": 0.995006696002381
+        }
+      ]
+    },
+    "eight_final_checks_bonferroni": {
+      "alpha": 0.00625,
+      "minimum_n_zero_events": 99,
+      "zero_event_upper_n80": 0.0614692633728425,
+      "power": [
+        {
+          "n": 100,
+          "alpha": 0.00625,
+          "p_true": 0.01,
+          "max_failures_for_pass": 0,
+          "pass_probability": 0.3660323412732295
+        },
+        {
+          "n": 100,
+          "alpha": 0.00625,
+          "p_true": 0.02,
+          "max_failures_for_pass": 0,
+          "pass_probability": 0.1326195558947532
+        },
+        {
+          "n": 100,
+          "alpha": 0.00625,
+          "p_true": 0.03,
+          "max_failures_for_pass": 0,
+          "pass_probability": 0.04755250792540575
+        },
+        {
+          "n": 250,
+          "alpha": 0.00625,
+          "p_true": 0.01,
+          "max_failures_for_pass": 4,
+          "pass_probability": 0.8921876269036251
+        },
+        {
+          "n": 250,
+          "alpha": 0.00625,
+          "p_true": 0.02,
+          "max_failures_for_pass": 4,
+          "pass_probability": 0.4387190186642854
+        },
+        {
+          "n": 250,
+          "alpha": 0.00625,
+          "p_true": 0.03,
+          "max_failures_for_pass": 4,
+          "pass_probability": 0.12820171530324392
+        },
+        {
+          "n": 500,
+          "alpha": 0.00625,
+          "p_true": 0.01,
+          "max_failures_for_pass": 13,
+          "pass_probability": 0.9993536520548897
+        },
+        {
+          "n": 500,
+          "alpha": 0.00625,
+          "p_true": 0.02,
+          "max_failures_for_pass": 13,
+          "pass_probability": 0.8666792031418978
+        },
+        {
+          "n": 500,
+          "alpha": 0.00625,
+          "p_true": 0.03,
+          "max_failures_for_pass": 13,
+          "pass_probability": 0.3602968457602421
+        },
+        {
+          "n": 1000,
+          "alpha": 0.00625,
+          "p_true": 0.01,
+          "max_failures_for_pass": 33,
+          "pass_probability": 0.9999999983886603
+        },
+        {
+          "n": 1000,
+          "alpha": 0.00625,
+          "p_true": 0.02,
+          "max_failures_for_pass": 33,
+          "pass_probability": 0.9975697743962454
+        },
+        {
+          "n": 1000,
+          "alpha": 0.00625,
+          "p_true": 0.03,
+          "max_failures_for_pass": 33,
+          "pass_probability": 0.7472062287598922
+        },
+        {
+          "n": 2000,
+          "alpha": 0.00625,
+          "p_true": 0.01,
+          "max_failures_for_pass": 75,
+          "pass_probability": 1.0
+        },
+        {
+          "n": 2000,
+          "alpha": 0.00625,
+          "p_true": 0.02,
+          "max_failures_for_pass": 75,
+          "pass_probability": 0.9999998106509519
+        },
+        {
+          "n": 2000,
+          "alpha": 0.00625,
+          "p_true": 0.03,
+          "max_failures_for_pass": 75,
+          "pass_probability": 0.9758520358533722
+        }
+      ]
+    },
+    "forty_calibration_candidates_bonferroni": {
+      "alpha": 0.00125,
+      "minimum_n_zero_events": 131,
+      "zero_event_upper_n80": 0.08016194039003283,
+      "power": [
+        {
+          "n": 100,
+          "alpha": 0.00125,
+          "p_true": 0.01,
+          "max_failures_for_pass": -1,
+          "pass_probability": 0.0
+        },
+        {
+          "n": 100,
+          "alpha": 0.00125,
+          "p_true": 0.02,
+          "max_failures_for_pass": -1,
+          "pass_probability": 0.0
+        },
+        {
+          "n": 100,
+          "alpha": 0.00125,
+          "p_true": 0.03,
+          "max_failures_for_pass": -1,
+          "pass_probability": 0.0
+        },
+        {
+          "n": 250,
+          "alpha": 0.00125,
+          "p_true": 0.01,
+          "max_failures_for_pass": 2,
+          "pass_probability": 0.5431689733157259
+        },
+        {
+          "n": 250,
+          "alpha": 0.00125,
+          "p_true": 0.02,
+          "max_failures_for_pass": 2,
+          "pass_probability": 0.12211375992564552
+        },
+        {
+          "n": 250,
+          "alpha": 0.00125,
+          "p_true": 0.03,
+          "max_failures_for_pass": 2,
+          "pass_probability": 0.018986252495546842
+        },
+        {
+          "n": 500,
+          "alpha": 0.00125,
+          "p_true": 0.01,
+          "max_failures_for_pass": 11,
+          "pass_probability": 0.9947919557458287
+        },
+        {
+          "n": 500,
+          "alpha": 0.00125,
+          "p_true": 0.02,
+          "max_failures_for_pass": 11,
+          "pass_probability": 0.6979347246811094
+        },
+        {
+          "n": 500,
+          "alpha": 0.00125,
+          "p_true": 0.03,
+          "max_failures_for_pass": 11,
+          "pass_probability": 0.18072245832546582
+        },
+        {
+          "n": 1000,
+          "alpha": 0.00125,
+          "p_true": 0.01,
+          "max_failures_for_pass": 29,
+          "pass_probability": 0.9999997940011149
+        },
+        {
+          "n": 1000,
+          "alpha": 0.00125,
+          "p_true": 0.02,
+          "max_failures_for_pass": 29,
+          "pass_probability": 0.9793034813267605
+        },
+        {
+          "n": 1000,
+          "alpha": 0.00125,
+          "p_true": 0.03,
+          "max_failures_for_pass": 29,
+          "pass_probability": 0.4746081304904995
+        },
+        {
+          "n": 2000,
+          "alpha": 0.00125,
+          "p_true": 0.01,
+          "max_failures_for_pass": 71,
+          "pass_probability": 1.0
+        },
+        {
+          "n": 2000,
+          "alpha": 0.00125,
+          "p_true": 0.02,
+          "max_failures_for_pass": 71,
+          "pass_probability": 0.9999974166429044
+        },
+        {
+          "n": 2000,
+          "alpha": 0.00125,
+          "p_true": 0.03,
+          "max_failures_for_pass": 71,
+          "pass_probability": 0.931106694093381
+        }
+      ]
+    }
+  },
+  "archived_baseline_rows": [
+    {
+      "environment": "M1c",
+      "policy": "none",
+      "verification_coverage": 0.41375,
+      "verification_sequence_risk": 0.18181818181818182,
+      "verification_decision_risk": 0.06042296072507553,
+      "verification_requests": 0,
+      "verification_abstentions": 0,
+      "verification_eligible_sequences": 99,
+      "verification_unsafe_sequences": 18,
+      "heldout_coverage": 0.41944444444444445,
+      "heldout_seqrisk": 0.15555555555555556,
+      "heldout_requests": 0
+    },
+    {
+      "environment": "M1c",
+      "policy": "random",
+      "verification_coverage": 0.395,
+      "verification_sequence_risk": 0.15463917525773196,
+      "verification_decision_risk": 0.05063291139240506,
+      "verification_requests": 308,
+      "verification_abstentions": 49,
+      "verification_eligible_sequences": 97,
+      "verification_unsafe_sequences": 15,
+      "heldout_coverage": 0.38055555555555554,
+      "heldout_seqrisk": 0.06666666666666667,
+      "heldout_requests": 149
+    },
+    {
+      "environment": "M1c",
+      "policy": "proximity",
+      "verification_coverage": 0.40875,
+      "verification_sequence_risk": 0.14,
+      "verification_decision_risk": 0.045871559633027525,
+      "verification_requests": 350,
+      "verification_abstentions": 50,
+      "verification_eligible_sequences": 100,
+      "verification_unsafe_sequences": 14,
+      "heldout_coverage": 0.41388888888888886,
+      "heldout_seqrisk": 0.08888888888888889,
+      "heldout_requests": 155
+    },
+    {
+      "environment": "M1c",
+      "policy": "uncertainty",
+      "verification_coverage": 0.41875,
+      "verification_sequence_risk": 0.18,
+      "verification_decision_risk": 0.05970149253731343,
+      "verification_requests": 321,
+      "verification_abstentions": 43,
+      "verification_eligible_sequences": 100,
+      "verification_unsafe_sequences": 18,
+      "heldout_coverage": 0.38055555555555554,
+      "heldout_seqrisk": 0.1111111111111111,
+      "heldout_requests": 154
+    },
+    {
+      "environment": "E2_cumulative",
+      "policy": "none",
+      "verification_coverage": 0.63625,
+      "verification_sequence_risk": 0.11,
+      "verification_decision_risk": 0.021611001964636542,
+      "verification_requests": 0,
+      "verification_abstentions": 0,
+      "verification_eligible_sequences": 100,
+      "verification_unsafe_sequences": 11,
+      "heldout_coverage": 0.6361111111111111,
+      "heldout_seqrisk": 0.17777777777777778,
+      "heldout_requests": 0
+    },
+    {
+      "environment": "E2_cumulative",
+      "policy": "random",
+      "verification_coverage": 0.59875,
+      "verification_sequence_risk": 0.1,
+      "verification_decision_risk": 0.020876826722338204,
+      "verification_requests": 308,
+      "verification_abstentions": 49,
+      "verification_eligible_sequences": 100,
+      "verification_unsafe_sequences": 10,
+      "heldout_coverage": 0.575,
+      "heldout_seqrisk": 0.15555555555555556,
+      "heldout_requests": 149
+    },
+    {
+      "environment": "E2_cumulative",
+      "policy": "proximity",
+      "verification_coverage": 0.5775,
+      "verification_sequence_risk": 0.08080808080808081,
+      "verification_decision_risk": 0.017316017316017316,
+      "verification_requests": 331,
+      "verification_abstentions": 48,
+      "verification_eligible_sequences": 99,
+      "verification_unsafe_sequences": 8,
+      "heldout_coverage": 0.5472222222222223,
+      "heldout_seqrisk": 0.13333333333333333,
+      "heldout_requests": 155
+    },
+    {
+      "environment": "E2_cumulative",
+      "policy": "uncertainty",
+      "verification_coverage": 0.61625,
+      "verification_sequence_risk": 0.08080808080808081,
+      "verification_decision_risk": 0.016227180527383367,
+      "verification_requests": 321,
+      "verification_abstentions": 43,
+      "verification_eligible_sequences": 99,
+      "verification_unsafe_sequences": 8,
+      "heldout_coverage": 0.5833333333333334,
+      "heldout_seqrisk": 0.13333333333333333,
+      "heldout_requests": 154
+    }
+  ],
+  "preregistration_recommendation": {
+    "primary_estimand": "P(reference violation | substantive action admitted), across independent operational sessions as clusters; statistical method must account for within-session dependence",
+    "secondary_estimand": "P(at least one admitted violation per session | at least one admission in session)",
+    "domain_requirement": "domain experts must select acceptable threshold and realistic session definition",
+    "comparators": "never-acquire cheap deterministic; always-acquire with matched resource controls; budgeted random; boundary proximity; published selective-risk control; proposed method only after baseline freeze",
+    "key_hypotheses": "coverage at risk limit with practical deadline, device memory, energy/bandwidth; baseline dominance not presumed"
+  },
+  "caveats": [
+    "CP zero-event calculations use independent eligible sequences; if actual eligibility fraction <1, more total sequences are required.",
+    "Bonferroni budgets assume prespecified number of simultaneous claims; changing family later invalidates these planning numbers.",
+    "Pass probabilities presume independent identically distributed Bernoulli sequence outcomes, fixed policies and true p; not shift-robust.",
+    "Archived v1.9 method rows are not cost-matched, and no v2.0 baseline advantage can be claimed.",
+    "Strict conditional-on-admission decision risk needs methods respecting within-session dependence, not naive independent per-decision CP."
+  ]
+}
