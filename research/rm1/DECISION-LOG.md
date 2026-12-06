@@ -75,6 +75,30 @@ Status values:
 - **Authorised:** register updates (R01 §6), TR-28…TR-32, `STATE.md` update, and a path-specific commit of the T03, T03-R01 and final-acceptance directories plus registers. No push. T04 not started.
 - **Evidence:** `audits/RM1-P1.3-T03-R01/` (manifest 4/4), `audits/RM1-P1.3-T03-FINAL/final-review-acceptance.md`
 
+### D-RM1-010 — RM1-P1.3-T04 accepted with qualifications; evidence registration
+- **Date:** 2026-12-06 · **Decider:** researcher + ChatGPT scientific review · **Status:** DECIDED (recorded by Claude)
+- **Decision:** RM1-P1.3-T04 is accepted with qualifications T04-Q01…Q09 as a controlled historical reproduction and baseline-verification deliverable for M1d-Q v1.3.
+- **Status by dimension (v1.3):**
+  - computational reproduction: YES;
+  - arithmetic verification: YES;
+  - mathematical validity: PARTIAL, qualified by policy family;
+  - historical pre-specification: UNVERIFIED;
+  - external validity: UNVERIFIED;
+  - scientific claim approval: NO.
+- **Key qualifications:**
+  - The calibration-dependent families (boundary_50, uncertainty_50, selective_reject) lack the fixed-family guarantee. It is not claimed that their FWER exceeds the target.
+  - 28 adjusted E2 passes = 19 in code-fixed families + 9 numerical certification-rule passes.
+  - Historical verification is not unconditionally independent confirmatory evidence.
+  - Seven verification outcomes are NOT_EXECUTED_NO_SELECTION.
+- **Registered:**
+  - RM1-T04::CL-18…25 (none is an original mechanism-level limitation);
+  - future baseline requirements FB-01…08 (recorded, not implemented);
+  - TR-33…TR-41;
+  - CX-07, OQ-02…OQ-05.
+- **Not approved:** any original mechanism, operational safety claim or research novelty. **RM1 not achieved.**
+- **Authorised:** a path-specific commit of `audits/RM1-P1.3-T04/`, `audits/RM1-P1.3-T04-FINAL/` and the RM1 registers and STATE.md. No push. T05 not started.
+- **Evidence:** `audits/RM1-P1.3-T04/` (manifest 38/38), `audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md`
+
 ---
 
 ### Pending decisions (PROPOSED)
@@ -84,5 +108,5 @@ Status values:
 | ~~P-RM1-01~~ | ~~Approve commit of `research/rm1/`~~ — resolved by D-RM1-007 | RM1-P1.3-T02 |
 | P-RM1-02 | Define `RM1::D4`; confirm the D2/D4 scope | AI-01 |
 | P-RM1-03 | Pursue recovery of the Phase 4 / A10 / v2.1 bundles, or formally close them as UNRECOVERED? | U-01…U-13 |
-| P-RM1-04 | Authorise P1.4 independent reproduction (M1DQ-E v1.9/v2.0, v1.6, v1.3) in a pinned environment? — **v1.9 and v2.0 done in T03 (D-RM1-008/009); v1.6 and v1.3 remain pending** | T01 §7.1 |
+| P-RM1-04 | Authorise P1.4 independent reproduction (M1DQ-E v1.9/v2.0, v1.6, v1.3) in a pinned environment? — **v1.9 and v2.0 done in T03 (D-RM1-008/009); v1.3 done in T04 (D-RM1-010); v1.6 remains pending** | T01 §7.1 |
 | P-RM1-05 | Rule that Drive working documents cite the Git commit they describe | T01 shared-state proposal |

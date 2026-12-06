@@ -1,0 +1,51 @@
+{
+  "zero_event_min_n": {
+    "49": 135,
+    "245": 166
+  },
+  "min_n_by_k": {
+    "0.05": [
+      59,
+      93,
+      124,
+      153
+    ],
+    "0.05/12": [
+      107,
+      150,
+      187,
+      221
+    ],
+    "0.05/49": [
+      135,
+      181,
+      220,
+      256
+    ],
+    "0.05/245": [
+      166,
+      215,
+      257,
+      295
+    ]
+  },
+  "max_cp_diff_vs_original": 6.661338147750939e-16,
+  "rule_disagreements": 0,
+  "eligible_n_nonincreasing_in_margin_all_series": true,
+  "empirical_risk_monotone_series": 0,
+  "series": 20,
+  "outcome_counts": {
+    "E2_cumulative": {
+      "CERTIFIED": 28,
+      "INSUFFICIENT_EVIDENCE (k exceeds certifiable maximum for n)": 69,
+      "SAMPLE_SIZE_INFEASIBLE (n below zero-event minimum)": 253,
+      "ZERO_ELIGIBILITY": 140
+    },
+    "M1c": {
+      "CERTIFIED": 0,
+      "INSUFFICIENT_EVIDENCE (k exceeds certifiable maximum for n)": 107,
+      "SAMPLE_SIZE_INFEASIBLE (n below zero-event minimum)": 254,
+      "ZERO_ELIGIBILITY": 129
+    }
+  }
+}

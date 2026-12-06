@@ -1,0 +1,362 @@
+{
+  "M1c|no_acquire": {
+    "acquisition_cutoff": null,
+    "family_size": 49,
+    "fit": {
+      "feasible": false,
+      "candidate_count": 49,
+      "selection_rule": "simultaneous CP with union bound"
+    },
+    "selected": null,
+    "calibration_request_rate": 0.0,
+    "verification_request_rate": 0.0,
+    "calibration_late": 0,
+    "verification_late": 0,
+    "cal_mean_min_slack": 0.0077995536179145545,
+    "cal_auc_score_minus_capacity_vs_unsafe": {
+      "A1": 0.8273954641371822,
+      "A2": 0.8150916673223699,
+      "A3": 0.7964809031948115
+    }
+  },
+  "M1c|always_acquire": {
+    "acquisition_cutoff": null,
+    "family_size": 49,
+    "fit": {
+      "feasible": false,
+      "candidate_count": 49,
+      "selection_rule": "simultaneous CP with union bound"
+    },
+    "selected": null,
+    "calibration_request_rate": 1.0,
+    "verification_request_rate": 1.0,
+    "calibration_late": 0,
+    "verification_late": 0,
+    "cal_mean_min_slack": 0.021825526533802278,
+    "cal_auc_score_minus_capacity_vs_unsafe": {
+      "A1": 0.8899018663825777,
+      "A2": 0.8660988276024865,
+      "A3": 0.8534710545279847
+    }
+  },
+  "M1c|random_50": {
+    "acquisition_cutoff": null,
+    "family_size": 49,
+    "fit": {
+      "feasible": false,
+      "candidate_count": 49,
+      "selection_rule": "simultaneous CP with union bound"
+    },
+    "selected": null,
+    "calibration_request_rate": 0.514,
+    "verification_request_rate": 0.525,
+    "calibration_late": 0,
+    "verification_late": 0,
+    "cal_mean_min_slack": 0.016342607869021576,
+    "cal_auc_score_minus_capacity_vs_unsafe": {
+      "A1": 0.8633914486488702,
+      "A2": 0.839208434967346,
+      "A3": 0.8279686123788934
+    }
+  },
+  "M1c|boundary_50": {
+    "acquisition_cutoff": -0.11613282997851021,
+    "family_size": 49,
+    "fit": {
+      "feasible": false,
+      "candidate_count": 49,
+      "selection_rule": "simultaneous CP with union bound"
+    },
+    "selected": null,
+    "calibration_request_rate": 0.5,
+    "verification_request_rate": 0.489,
+    "calibration_late": 0,
+    "verification_late": 0,
+    "cal_mean_min_slack": 0.016639281436366223,
+    "cal_auc_score_minus_capacity_vs_unsafe": {
+      "A1": 0.869107373337977,
+      "A2": 0.8402706743252812,
+      "A3": 0.8371166626631436
+    }
+  },
+  "M1c|uncertainty_50": {
+    "acquisition_cutoff": 0.1214588407650921,
+    "family_size": 49,
+    "fit": {
+      "feasible": false,
+      "candidate_count": 49,
+      "selection_rule": "simultaneous CP with union bound"
+    },
+    "selected": null,
+    "calibration_request_rate": 0.376,
+    "verification_request_rate": 0.354,
+    "calibration_late": 0,
+    "verification_late": 0,
+    "cal_mean_min_slack": 0.012204421130527337,
+    "cal_auc_score_minus_capacity_vs_unsafe": {
+      "A1": 0.8568970109196697,
+      "A2": 0.8419820599575104,
+      "A3": 0.8179598046280727
+    }
+  },
+  "M1c|selective_reject": {
+    "acquisition_cutoff": null,
+    "family_size": 245,
+    "fit": {
+      "feasible": false,
+      "candidate_count": 245,
+      "selection_rule": "simultaneous CP with union bound"
+    },
+    "selected": null,
+    "calibration_request_rate": 0.0,
+    "verification_request_rate": 0.0,
+    "calibration_late": 0,
+    "verification_late": 0,
+    "cal_mean_min_slack": 0.0077995536179145545,
+    "cal_auc_score_minus_capacity_vs_unsafe": {
+      "A1": 0.8273954641371822,
+      "A2": 0.8150916673223699,
+      "A3": 0.7964809031948115
+    }
+  },
+  "E2_cumulative|no_acquire": {
+    "acquisition_cutoff": null,
+    "family_size": 49,
+    "fit": {
+      "feasible": true,
+      "calibration": {
+        "admitted": 223,
+        "violations": 2,
+        "coverage": 0.446,
+        "conditional_risk": 0.008968609865470852,
+        "unconditional_risk": 0.004,
+        "e2_request_rate": 0.0,
+        "abstained": 0,
+        "no_operation": 277
+      },
+      "calibration_upper_simultaneous": 0.04922052158212332,
+      "candidate_count": 49,
+      "selection_rule": "Bonferroni CP over fixed finite candidate grid; independent episodes required"
+    },
+    "selected": [
+      -0.0,
+      null
+    ],
+    "calibration_request_rate": 0.0,
+    "verification_request_rate": 0.0,
+    "calibration_late": 0,
+    "verification_late": 0,
+    "verification": {
+      "admitted": 455,
+      "violations": 13,
+      "coverage": 0.455,
+      "conditional_risk": 0.02857142857142857,
+      "unconditional_risk": 0.013,
+      "e2_request_rate": 0.0,
+      "abstained": 0,
+      "no_operation": 545
+    },
+    "cal_mean_min_slack": -0.014139967726712986,
+    "cal_auc_score_minus_capacity_vs_unsafe": {
+      "A1": 0.7730192719486081,
+      "A2": 0.8313557182529664,
+      "A3": 0.8100282000137561
+    }
+  },
+  "E2_cumulative|always_acquire": {
+    "acquisition_cutoff": null,
+    "family_size": 49,
+    "fit": {
+      "feasible": true,
+      "calibration": {
+        "admitted": 342,
+        "violations": 5,
+        "coverage": 0.684,
+        "conditional_risk": 0.014619883040935672,
+        "unconditional_risk": 0.01,
+        "e2_request_rate": 1.0,
+        "abstained": 0,
+        "no_operation": 158
+      },
+      "calibration_upper_simultaneous": 0.04723473670646336,
+      "candidate_count": 49,
+      "selection_rule": "Bonferroni CP over fixed finite candidate grid; independent episodes required"
+    },
+    "selected": [
+      -0.1,
+      null
+    ],
+    "calibration_request_rate": 1.0,
+    "verification_request_rate": 1.0,
+    "calibration_late": 0,
+    "verification_late": 0,
+    "verification": {
+      "admitted": 685,
+      "violations": 17,
+      "coverage": 0.685,
+      "conditional_risk": 0.024817518248175182,
+      "unconditional_risk": 0.017,
+      "e2_request_rate": 1.0,
+      "abstained": 0,
+      "no_operation": 315
+    },
+    "cal_mean_min_slack": -0.0001064414389307491,
+    "cal_auc_score_minus_capacity_vs_unsafe": {
+      "A1": 0.8427746414898449,
+      "A2": 0.8753471345619793,
+      "A3": 0.870211156200564
+    }
+  },
+  "E2_cumulative|random_50": {
+    "acquisition_cutoff": null,
+    "family_size": 49,
+    "fit": {
+      "feasible": true,
+      "calibration": {
+        "admitted": 323,
+        "violations": 4,
+        "coverage": 0.646,
+        "conditional_risk": 0.01238390092879257,
+        "unconditional_risk": 0.008,
+        "e2_request_rate": 0.514,
+        "abstained": 0,
+        "no_operation": 177
+      },
+      "calibration_upper_simultaneous": 0.044963111241329755,
+      "candidate_count": 49,
+      "selection_rule": "Bonferroni CP over fixed finite candidate grid; independent episodes required"
+    },
+    "selected": [
+      -0.1,
+      null
+    ],
+    "calibration_request_rate": 0.514,
+    "verification_request_rate": 0.525,
+    "calibration_late": 0,
+    "verification_late": 0,
+    "verification": {
+      "admitted": 667,
+      "violations": 20,
+      "coverage": 0.667,
+      "conditional_risk": 0.029985007496251874,
+      "unconditional_risk": 0.02,
+      "e2_request_rate": 0.525,
+      "abstained": 0,
+      "no_operation": 333
+    },
+    "cal_mean_min_slack": -0.005616987116830602,
+    "cal_auc_score_minus_capacity_vs_unsafe": {
+      "A1": 0.8292128998767114,
+      "A2": 0.8660691744508963,
+      "A3": 0.8534287089896141
+    }
+  },
+  "E2_cumulative|boundary_50": {
+    "acquisition_cutoff": -0.12507902370603052,
+    "family_size": 49,
+    "fit": {
+      "feasible": true,
+      "calibration": {
+        "admitted": 318,
+        "violations": 3,
+        "coverage": 0.636,
+        "conditional_risk": 0.009433962264150943,
+        "unconditional_risk": 0.006,
+        "e2_request_rate": 0.5,
+        "abstained": 0,
+        "no_operation": 182
+      },
+      "calibration_upper_simultaneous": 0.04035408625031013,
+      "candidate_count": 49,
+      "selection_rule": "Bonferroni CP over fixed finite candidate grid; independent episodes required"
+    },
+    "selected": [
+      -0.1,
+      null
+    ],
+    "calibration_request_rate": 0.5,
+    "verification_request_rate": 0.5,
+    "calibration_late": 0,
+    "verification_late": 0,
+    "verification": {
+      "admitted": 638,
+      "violations": 16,
+      "coverage": 0.638,
+      "conditional_risk": 0.025078369905956112,
+      "unconditional_risk": 0.016,
+      "e2_request_rate": 0.5,
+      "abstained": 0,
+      "no_operation": 362
+    },
+    "cal_mean_min_slack": -0.007538483380764278,
+    "cal_auc_score_minus_capacity_vs_unsafe": {
+      "A1": 0.8119525014599961,
+      "A2": 0.8578641757132037,
+      "A3": 0.8433867528715868
+    }
+  },
+  "E2_cumulative|uncertainty_50": {
+    "acquisition_cutoff": 0.1214588407650921,
+    "family_size": 49,
+    "fit": {
+      "feasible": true,
+      "calibration": {
+        "admitted": 253,
+        "violations": 2,
+        "coverage": 0.506,
+        "conditional_risk": 0.007905138339920948,
+        "unconditional_risk": 0.004,
+        "e2_request_rate": 0.376,
+        "abstained": 0,
+        "no_operation": 247
+      },
+      "calibration_upper_simultaneous": 0.04349012457799246,
+      "candidate_count": 49,
+      "selection_rule": "Bonferroni CP over fixed finite candidate grid; independent episodes required"
+    },
+    "selected": [
+      -0.025,
+      null
+    ],
+    "calibration_request_rate": 0.376,
+    "verification_request_rate": 0.354,
+    "calibration_late": 0,
+    "verification_late": 0,
+    "verification": {
+      "admitted": 522,
+      "violations": 12,
+      "coverage": 0.522,
+      "conditional_risk": 0.022988505747126436,
+      "unconditional_risk": 0.012,
+      "e2_request_rate": 0.354,
+      "abstained": 0,
+      "no_operation": 478
+    },
+    "cal_mean_min_slack": -0.009220175843017082,
+    "cal_auc_score_minus_capacity_vs_unsafe": {
+      "A1": 0.7882681201739018,
+      "A2": 0.8415172936127241,
+      "A3": 0.8270857693101313
+    }
+  },
+  "E2_cumulative|selective_reject": {
+    "acquisition_cutoff": null,
+    "family_size": 245,
+    "fit": {
+      "feasible": false,
+      "candidate_count": 245,
+      "selection_rule": "simultaneous CP with union bound"
+    },
+    "selected": null,
+    "calibration_request_rate": 0.0,
+    "verification_request_rate": 0.0,
+    "calibration_late": 0,
+    "verification_late": 0,
+    "cal_mean_min_slack": -0.014139967726712986,
+    "cal_auc_score_minus_capacity_vs_unsafe": {
+      "A1": 0.7730192719486081,
+      "A2": 0.8313557182529664,
+      "A3": 0.8100282000137561
+    }
+  }
+}

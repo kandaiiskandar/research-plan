@@ -1,0 +1,79 @@
+{
+  "task": "RM1-P1.3-T04",
+  "date": "2026-12-06",
+  "executor": "Claude (cloud workspace, Anthropic)",
+  "input_bundle": {
+    "path": "research/rm1/evidence/m1dq/m1dq-risk-coverage-information-parity-v1.3.zip",
+    "sha256": "c14f4a84c0111f40482eb1d99bb4a3d2a5db493afdc23b40dfd8281ac697ba52",
+    "expected_sha256": "c14f4a84c0111f40482eb1d99bb4a3d2a5db493afdc23b40dfd8281ac697ba52",
+    "matches_committed_manifest": true,
+    "repo_commit": "08fb64c202f9513e479d46673e3967ab46ab4186",
+    "files_in_bundle": 14
+  },
+  "bundle_member_sha256": {
+    "evaluate_v07.py": "f3769bb87b386e203aef98ea6f5c4a9faba9fbad138285613948a038ae7555a3",
+    "evaluate_v08.py": "6edbe13ff796953a7c3b3176a032e2de5fc7998fddc0f48c116bec4e32292373",
+    "evaluate_v09.py": "78e9f2f0c2c714011fadccb96780e49ef2432a7de45b5dc1342497da66d0ca4b",
+    "evaluate_v10.py": "fb0d045c140c4cec3b369371361a125b5d4ab9c6bbd566788abb5d66f9a7b050",
+    "evaluate_v11.py": "ab3245e2efc483874ffc41dd772b31c7073b64e2a796edbaffbd094e0096675d",
+    "evaluate_v12.py": "e944c12b17545c6e13b081af57030fd5776f3a6ee2f4c9174216eee319204278",
+    "evaluate_v13.py": "956a1b5bcd4d9e1c8c7451abc975ad90f650dff913027044bd274b1af9797ce1",
+    "m1dq-wire-schema-v0.4.json": "32e06dff99b9cec09692e6fbb5250ef3162e928de62dd1cb8465cfca6d6b3345",
+    "m1dq_generator_v04.py": "af8a83be6dc3828e49eac8e3b9d9c46adf7cd83c57a878beead7e7b7c7cb5685",
+    "results_v13.json": "563bac6bc9401071d52bd641a537861cd1c1568caf97c36aeb33975194a1c3a0",
+    "risk-coverage-feasibility-and-information-parity-benchmark-v1.3.md": "675eb25b0adbb681e6c8a4a27337e456f1a498650ed79426e25ed345413688e1",
+    "run.log": "ed6b645ad87bae3b855c57f600c4d91f3e5802d5bb63371b8b4fcb74a0f7000e",
+    "test_v13.py": "42feb18b6d15b28a2aa458f61c0550dd98d41610e75a1c672a862cc62b1a9060",
+    "tests.log": "fc80ae08d04eb8c9960c31382146b3b770d201952d2e50eff56806c623524859"
+  },
+  "bundle_members_unchanged_after_all_runs": true,
+  "execution_environment": {
+    "os": "Ubuntu 24.04.5 LTS (Linux 6.18.44-fc-v1252, x86_64, glibc 2.39)",
+    "python": "3.13.18 (venv /home/claude/t03/venv, created for T03)",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "jsonschema": "4.26.0",
+      "attrs": "26.1.0",
+      "jsonschema-specifications": "2025.9.1",
+      "referencing": "0.37.0",
+      "rpds-py": "2026.9.1"
+    },
+    "env_vars": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONHASHSEED": "0 (primary); unset (rerun 04)"
+    }
+  },
+  "independent_check_environment": "Claude Science Python kernel on the same cloud machine (service interpreter with numpy, scipy, pandas); does not import v1.3 code",
+  "original_environment": {
+    "path_in_logs": "/mnt/data/phd_synthesis/m1dq_v13/",
+    "python": "UNKNOWN (not recorded in bundle)",
+    "numpy_scipy_versions": "UNKNOWN",
+    "os": "UNKNOWN",
+    "note": "tests.log shows Python unittest output format and ResourceWarnings; no version information is recorded"
+  },
+  "seeds": {
+    "effective": 71027,
+    "source": "evaluate_v10.SEED (inherited through evaluate_v11.SEED and core.SEED; recorded in results_v13.json 'seed')",
+    "declared_but_unused": "evaluate_v13.SEED = 71313 (never referenced)",
+    "rng": "keyed_rng(seed, split, episode, stream, index): numpy default_rng seeded from SHA-256 of the JSON key; splits calibration / selection (=verification) / evaluation (=test)"
+  },
+  "commands": {
+    "01": "python -m unittest -v test_v13.py  (copy of bundle with historical results_v13.json)",
+    "02": "python -c 'import evaluate_v13 as v; v.run(n_cal=500,n_ver=1000,n_test=400)'  (report section 8)",
+    "03": "python -m unittest -v test_v13.py  (on reproduced results)",
+    "04": "as 02, PYTHONHASHSEED unset, separate copy",
+    "05": "python evaluate_v13.py  (documented default entry point: 80/180/80 smoke run)",
+    "06": "python -m unittest -v test_v13.py (on smoke results)",
+    "07": "python tools/candidate_harness.py run_v13_harness results/instrumented  (supplementary instrumentation; imports unmodified v1.3 modules)",
+    "08-09": "independent statistics (results/independent-checks/independent_stats_t04.py)",
+    "10": "python tools/compare.py"
+  },
+  "deviations": [
+    "D1: /usr/bin/time absent; the T03 Python harness tools/timed.py (subprocess + resource) wraps each command, as in T03.",
+    "D2: The reported experiment is run(500,1000,400), invoked with python -c, because python evaluate_v13.py defaults to an 80/180/80 smoke run (report section 8 states the explicit call).",
+    "D3: The default entry point was also executed (05) in a separate copy to document its behaviour; its output fails the original test test_report_scopes (requires 1,000 verification episodes). Expected; not a reproduction failure.",
+    "D4: Candidate-level quantities are not saved by v1.3. They were produced by a supplementary harness (07) that calls the original functions without modifying any source file (source hashes checked before and after inside the harness).",
+    "D5: Execution in a copy of the bundle with the historical results_v13.json renamed to results_v13.historical.json, so the reproduction cannot read the historical output."
+  ]
+}

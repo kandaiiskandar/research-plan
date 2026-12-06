@@ -48,6 +48,15 @@ Seeded on 2026-12-06 from `audits/RM1-P1.3-T01/RM1-P1.3-T01-evidence-traceabilit
 | TR-30 | Minimum eligible n to pass with k violations (one-sided exact binomial, target 5 %) | α=0.05: 59/93/124/153; α=0.00125: 131/176/215/251 (k=0–3) | – / – | research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §2 | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude R01) + CONFIRMED (ChatGPT) | n/a | YES (exact formula) | NO |
 | TR-31 | Unadjusted failure decomposition of 40 candidates | 12 infeasible even with k=0 (n=22–49); 28 feasible only at k=0, all observed k≥1 (n=61–80) | 12+28 / 40 | research/rm1/audits/RM1-P1.3-T03-R01/unadjusted-candidate-analysis.csv (zero_event_feasible_unadjusted, violating_sequences_k) | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude R01) + CONFIRMED (ChatGPT) | n/a | PARTIAL | NO |
 | TR-32 | T03 audit manifest verified locally | 36/36 OK, 0 unlisted (29 under results/) | 36 / 36 | research/rm1/audits/RM1-P1.3-T03/SHA256SUMS.txt (sha256 5c7672d2…31967) | VERIFIED_FROM_ARTEFACT | YES | n/a | n/a | n/a | NO |
+| TR-33 | M1DQ-E v1.3 exact reproduction | 5,533 / 5,534 JSON leaves identical (exception: elapsed_s); rerun without PYTHONHASHSEED identical; 12/12 original tests | 5533 / 5534 | research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-result-comparison.csv | REPRODUCED_EXACTLY | YES | n/a | YES (T04) | n/a | NO |
+| TR-34 | v1.3 candidate-level recomputation | 980 / 980 certification decisions agree; maximum absolute CP difference 6.66e-16 | 980 / 980 | research/rm1/audits/RM1-P1.3-T04/results/independent-checks/candidate_level_independent.csv (newly instrumented counts) | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude T04) + CONFIRMED (ChatGPT) | YES | PARTIAL (by family, T04-Q01) | NO |
+| TR-35 | v1.3 adjusted calibration passes | M1c 0 / 490; E2 28 / 490 = 19 code-fixed (no_acquire 2, always_acquire 8, random_50 9) + 9 calibration-dependent numerical certification-rule passes (boundary_50 6, uncertainty_50 3) | 28 / 490 | research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-candidate-certification-analysis.csv (certified_by_pvalue_rule) | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude T04) + CONFIRMED (ChatGPT) | YES | PARTIAL (by family) | NO |
+| TR-36 | v1.3 unadjusted passes at α = 0.05 (exploratory; no FWER) | M1c 4 / 490; E2 117 / 490; E2 selective_reject 0 / 245 adjusted vs 36 / 245 unadjusted | 117 / 490 | research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-candidate-certification-analysis.csv (pass_unadjusted_alpha05) | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude T04) + CONFIRMED (ChatGPT) | n/a | n/a (exploratory) | NO |
+| TR-37 | v1.3 fixed-policy results (E2) | Calibration: no_acquire 0.000 (223/2, U 4.922 %), always_acquire −0.100 (342/5, 4.723 %), random_50 −0.100 (323/4, 4.496 %). Verification U(α/12): always_acquire 685/17 4.503 % pass; no_acquire 455/13 5.600 % fail; random_50 667/20 5.198 % fail (insufficient evidence) | 17 / 685 | research/rm1/audits/RM1-P1.3-T04/results/independent-checks/policy_level_certification_summary.csv | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude T04) + CONFIRMED (ChatGPT) | YES | PARTIAL (fixed-policy assumptions; verification reuse T04-Q03) | NO |
+| TR-38 | v1.3 calibration-dependent numerical passes (E2) | Calibration: boundary_50 −0.100 (318/3, U 4.035 %), uncertainty_50 −0.025 (253/2, 4.349 %) — numerical certification-rule passes, validity not established. Verification of fixed selected policy: 638/16 4.628 % pass; 522/12 4.634 % pass | 16 / 638 | research/rm1/audits/RM1-P1.3-T04/results/independent-checks/policy_level_certification_summary.csv | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude T04) + CONFIRMED (ChatGPT) | YES | NO (calibration, T04-Q01); PARTIAL (verification, T04-Q03) | NO |
+| TR-39 | Minimum eligible n, one-sided exact test, target 5 %, k = 0…3 | α 0.05: 59/93/124/153; α/12: 107/150/187/221; α/49: 135/181/220/256; α/245: 166/215/257/295 | – / – | research/rm1/audits/RM1-P1.3-T04/results/independent-checks/independent_summary.json (min_n_by_k) | VERIFIED_RECOMPUTED | YES | RECOMPUTED (Claude T04) + CONFIRMED (ChatGPT) | n/a | YES (exact formula) | NO |
+| TR-40 | v1.3 verification outcomes without selection | 7 NOT_EXECUTED_NO_SELECTION (M1c × 6; E2 selective_reject) | 7 / 12 | research/rm1/audits/RM1-P1.3-T04/results/v1.3/results_v13.reproduced.json (verification = null) | VERIFIED_FROM_ARTEFACT | YES | n/a | YES | n/a | NO |
+| TR-41 | T04 audit manifest verified | 38 / 38 OK, 0 unlisted | 38 / 38 | research/rm1/audits/RM1-P1.3-T04/SHA256SUMS.txt (sha256 8e872224…bcabc1) | VERIFIED_FROM_ARTEFACT | YES | n/a | n/a | n/a | NO |
 
 ## Notes carried from the source file
 
@@ -72,8 +81,13 @@ Seeded on 2026-12-06 from `audits/RM1-P1.3-T01/RM1-P1.3-T01-evidence-traceabilit
 - **TR-13** — The 8 verification outcomes are NOT_EXECUTED_NO_SELECTION (no candidate selected), not failed statistical tests.
 - **TR-28–TR-31** — Computed from saved T03 counts only; no experiment re-run. Sample-size infeasibility at α=0.00125 is sufficient, not exclusive (R01-Q1).
 
+- **TR-11** — Superseded in detail by TR-33–TR-40 (T04). The "E2: 3/6 pass" figure is the verification outcome; it mixes fixed-policy and calibration-dependent families (T04-Q02).
+- **TR-34–TR-38** — Candidate-level counts are newly instrumented (calls to unmodified v1.3 functions), not recovered historical outputs (T04-Q09). "Numerical certification-rule pass" is used where validity is not established.
+
 ## Change log
 
 - 2026-12-06 — initial seed (RM1-P1.3-T02). TR-14 annotated with the ChatGPT arithmetic confirmation reported in the T02 task text.
 
 - 2026-12-06 — RM1-P1.3-T03 / T03-R01 final review (D-RM1-008, D-RM1-009): TR-13, TR-14 annotated as reproduced exactly; TR-28–TR-32 added.
+
+- 2026-12-06 — RM1-P1.3-T04 final review (D-RM1-010): TR-33–TR-41 added; TR-11 note added.

@@ -245,3 +245,46 @@ RM1-R01::Q08,RM1-R01,Q8,review qualification on T03/R01,research/rm1/audits/RM1-
 RM1-R01::Q09,RM1-R01,R01-Q09,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-FINAL/final-review-acceptance.md §3,active,,
 RM1-R01::Q10,RM1-R01,R01-Q10,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-FINAL/final-review-acceptance.md §3,active,,
 RM1-R01::Q11,RM1-R01,R01-Q11,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-FINAL/final-review-acceptance.md §3,active,,
+RM1-T04::Q01,RM1-T04,T04-Q01,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q02,RM1-T04,T04-Q02,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q03,RM1-T04,T04-Q03,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q04,RM1-T04,T04-Q04,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q05,RM1-T04,T04-Q05,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q06,RM1-T04,T04-Q06,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q07,RM1-T04,T04-Q07,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q08,RM1-T04,T04-Q08,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q09,RM1-T04,T04-Q09,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::CL-18,RM1-T04,CL-18,candidate limitation classification: calibration-dependent acquisition cutoffs,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-19,RM1-T04,CL-19,candidate limitation classification: calibration-dependent rejection grid,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-20,RM1-T04,CL-20,candidate limitation classification: historical evaluation split reuse,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-21,RM1-T04,CL-21,candidate limitation classification: unmatched acquisition budgets,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-22,RM1-T04,CL-22,candidate limitation classification: multiplicity cost of larger candidate families,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-23,RM1-T04,CL-23,candidate limitation classification: environment-dependent certification outcomes,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-24,RM1-T04,CL-24,candidate limitation classification: historical E2 environment misdescription,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-25,RM1-T04,CL-25,candidate limitation classification: observed verification-versus-calibration risk difference,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::FB-01,RM1-T04,FB-01,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-02,RM1-T04,FB-02,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-03,RM1-T04,FB-03,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-04,RM1-T04,FB-04,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-05,RM1-T04,FB-05,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-06,RM1-T04,FB-06,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-07,RM1-T04,FB-07,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-08,RM1-T04,FB-08,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::X1,RM1-T04,T04-X1,T04 methodological discrepancy,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-reproduction-report.md §4,active,,
+RM1-T04::X2,RM1-T04,T04-X2,T04 methodological discrepancy,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-reproduction-report.md §4,active,,
+RM1-T04::X3,RM1-T04,T04-X3,T04 methodological discrepancy,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-reproduction-report.md §4,active,,
+RM1-T04::X4,RM1-T04,T04-X4,T04 methodological discrepancy,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-reproduction-report.md §4,active,,
+RM1-T04::X5,RM1-T04,T04-X5,T04 methodological discrepancy,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-reproduction-report.md §4,active,,
+RM1-T04::TR-33,RM1-T04,TR-33,traceability claim: v1.3 exact reproduction,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-34,RM1-T04,TR-34,traceability claim: v1.3 candidate recomputation 980/980,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-35,RM1-T04,TR-35,traceability claim: adjusted calibration passes by environment and family,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-36,RM1-T04,TR-36,traceability claim: unadjusted (exploratory) passes,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-37,RM1-T04,TR-37,traceability claim: fixed-policy calibration selections and verification,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-38,RM1-T04,TR-38,traceability claim: calibration-dependent numerical passes and their verification,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-39,RM1-T04,TR-39,traceability claim: minimum eligible n table (16 values),research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-40,RM1-T04,TR-40,traceability claim: 7 verification outcomes NOT_EXECUTED_NO_SELECTION,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-41,RM1-T04,TR-41,traceability claim: T04 manifest 38/38 verified,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::H-F1,RM1-T04,H-F1,untested environment hypothesis,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-environment-comparison.md §4,active,,
+RM1-T04::H-F2,RM1-T04,H-F2,untested environment hypothesis,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-environment-comparison.md §4,active,,
+RM1-T04::H-F3,RM1-T04,H-F3,untested environment hypothesis,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-environment-comparison.md §4,active,,
+RM1-T04::H-F4,RM1-T04,H-F4,untested environment hypothesis,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-environment-comparison.md §4,active,,

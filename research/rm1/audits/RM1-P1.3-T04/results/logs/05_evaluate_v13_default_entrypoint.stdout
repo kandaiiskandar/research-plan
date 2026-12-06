@@ -1,0 +1,14 @@
+Generating M1c
+M1c no_acquire pass False cal feasible False
+M1c always_acquire pass False cal feasible False
+M1c random_50 pass False cal feasible False
+M1c boundary_50 pass False cal feasible False
+M1c uncertainty_50 pass False cal feasible False
+M1c selective_reject pass False cal feasible False
+Generating E2_cumulative
+E2_cumulative no_acquire pass False cal feasible False
+E2_cumulative always_acquire pass False cal feasible False
+E2_cumulative random_50 pass False cal feasible False
+E2_cumulative boundary_50 pass False cal feasible False
+E2_cumulative uncertainty_50 pass False cal feasible False
+E2_cumulative selective_reject pass False cal feasible False

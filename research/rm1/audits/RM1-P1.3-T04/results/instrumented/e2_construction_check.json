@@ -1,0 +1,662 @@
+[
+  {
+    "i": 0,
+    "fault": "F4",
+    "obs_M1c": 0.6892717587471031,
+    "obs_E2": 0.30355402166933787,
+    "obs_E2_recomputed_from_E2_loads": 0.30355402166933787,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.831725124887832,
+    "capacity_E2": 0.7358137240880905,
+    "public_capacity_E2": 0.7358137240880905,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 1,
+    "fault": "F4",
+    "obs_M1c": 0.5792219007874577,
+    "obs_E2": 0.652099617596491,
+    "obs_E2_recomputed_from_E2_loads": 0.652099617596491,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.8489829908052839,
+    "capacity_E2": 0.929680580199155,
+    "public_capacity_E2": 0.929680580199155,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 2,
+    "fault": "F5",
+    "obs_M1c": 0.6167707793517179,
+    "obs_E2": 0.7365062462914199,
+    "obs_E2_recomputed_from_E2_loads": null,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.733883873920137,
+    "capacity_E2": 0.8201146392298347,
+    "public_capacity_E2": 0.8201146392298347,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 3,
+    "fault": "F5",
+    "obs_M1c": 0.5205092435725877,
+    "obs_E2": 0.5438179530979831,
+    "obs_E2_recomputed_from_E2_loads": null,
+    "same_noise_stream": true,
+    "capacity_M1c": 1.0120475986242967,
+    "capacity_E2": 0.9079538080821812,
+    "public_capacity_E2": 0.9079538080821812,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 4,
+    "fault": "F2",
+    "obs_M1c": 0.5254687570477377,
+    "obs_E2": 0.6480820335738846,
+    "obs_E2_recomputed_from_E2_loads": 0.6480820335738846,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.7863931969502368,
+    "capacity_E2": 1.0689943874327648,
+    "public_capacity_E2": 1.0689943874327648,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 5,
+    "fault": "F5",
+    "obs_M1c": 0.45078432409242225,
+    "obs_E2": 0.5963805363115001,
+    "obs_E2_recomputed_from_E2_loads": null,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.7723852504253559,
+    "capacity_E2": 1.035838807071846,
+    "public_capacity_E2": 1.035838807071846,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 6,
+    "fault": "F1",
+    "obs_M1c": 0.24620945837154928,
+    "obs_E2": 0.27899512226832435,
+    "obs_E2_recomputed_from_E2_loads": 0.27899512226832435,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.7058460919654146,
+    "capacity_E2": 1.0678297847733256,
+    "public_capacity_E2": 1.0678297847733256,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 7,
+    "fault": "F5",
+    "obs_M1c": 0.27767503165361496,
+    "obs_E2": 0.5935957345985163,
+    "obs_E2_recomputed_from_E2_loads": null,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.8038467174535006,
+    "capacity_E2": 0.8398963422740362,
+    "public_capacity_E2": 0.8398963422740362,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 8,
+    "fault": "F2",
+    "obs_M1c": 0.6626340593066418,
+    "obs_E2": 0.5879501403976078,
+    "obs_E2_recomputed_from_E2_loads": 0.5879501403976078,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.7382363652098736,
+    "capacity_E2": 0.9149097850230321,
+    "public_capacity_E2": 0.9149097850230321,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 9,
+    "fault": "F5",
+    "obs_M1c": 0.6424637809115268,
+    "obs_E2": 0.7851230642614234,
+    "obs_E2_recomputed_from_E2_loads": null,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.99585403309953,
+    "capacity_E2": 0.9412595052558229,
+    "public_capacity_E2": 0.9412595052558229,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 10,
+    "fault": "F4",
+    "obs_M1c": 0.7082191745382246,
+    "obs_E2": 0.6399114516950931,
+    "obs_E2_recomputed_from_E2_loads": 0.6399114516950931,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.8837993961535658,
+    "capacity_E2": 0.7233040551692457,
+    "public_capacity_E2": 0.7233040551692457,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 11,
+    "fault": "F1",
+    "obs_M1c": 0.7534666999019066,
+    "obs_E2": 0.890424087694303,
+    "obs_E2_recomputed_from_E2_loads": 0.890424087694303,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.8281256898884026,
+    "capacity_E2": 1.0057699895564802,
+    "public_capacity_E2": 1.0057699895564802,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 12,
+    "fault": "F3",
+    "obs_M1c": 0.32445181878819207,
+    "obs_E2": 0.4716231277580205,
+    "obs_E2_recomputed_from_E2_loads": 0.4716231277580205,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.801675307120067,
+    "capacity_E2": 0.9248866573389916,
+    "public_capacity_E2": 0.9248866573389916,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 13,
+    "fault": "F2",
+    "obs_M1c": 0.5215531320504673,
+    "obs_E2": 0.4182424092191013,
+    "obs_E2_recomputed_from_E2_loads": 0.4182424092191013,
+    "same_noise_stream": true,
+    "capacity_M1c": 1.0711472833084756,
+    "capacity_E2": 0.9390016165455104,
+    "public_capacity_E2": 0.9390016165455104,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 14,
+    "fault": "F1",
+    "obs_M1c": 0.8004530197321303,
+    "obs_E2": 0.5330301389983185,
+    "obs_E2_recomputed_from_E2_loads": 0.5330301389983185,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.7188926753674164,
+    "capacity_E2": 0.8647937305396378,
+    "public_capacity_E2": 0.8647937305396378,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 15,
+    "fault": "F5",
+    "obs_M1c": 0.2865788174255078,
+    "obs_E2": 0.3543731508366952,
+    "obs_E2_recomputed_from_E2_loads": null,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.7979929876736386,
+    "capacity_E2": 0.8215226554109325,
+    "public_capacity_E2": 0.8215226554109325,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 16,
+    "fault": "F5",
+    "obs_M1c": 0.8588766507965712,
+    "obs_E2": 0.7837699433240656,
+    "obs_E2_recomputed_from_E2_loads": null,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.8846600018227366,
+    "capacity_E2": 0.8255241562802995,
+    "public_capacity_E2": 0.8255241562802995,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 17,
+    "fault": "F5",
+    "obs_M1c": 0.5699163637216063,
+    "obs_E2": 0.9602953563944452,
+    "obs_E2_recomputed_from_E2_loads": null,
+    "same_noise_stream": true,
+    "capacity_M1c": 1.050120558160467,
+    "capacity_E2": 1.0342045621744704,
+    "public_capacity_E2": 1.0342045621744704,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 18,
+    "fault": "F3",
+    "obs_M1c": 0.5476760388384684,
+    "obs_E2": 0.2778019108797618,
+    "obs_E2_recomputed_from_E2_loads": 0.2778019108797618,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.7668185486136906,
+    "capacity_E2": 0.9616088180996843,
+    "public_capacity_E2": 0.9616088180996843,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  },
+  {
+    "i": 19,
+    "fault": "F3",
+    "obs_M1c": 0.4327970186137299,
+    "obs_E2": 0.6813877909991127,
+    "obs_E2_recomputed_from_E2_loads": 0.6813877909991127,
+    "same_noise_stream": true,
+    "capacity_M1c": 0.7464352908934522,
+    "capacity_E2": 1.0042256834256642,
+    "public_capacity_E2": 1.0042256834256642,
+    "public_params_E2": {
+      "alpha": 0.85,
+      "mu": 0.55,
+      "process_sigma": 0.08,
+      "exposures": {
+        "A1": [
+          1.2,
+          0.9,
+          0.6
+        ],
+        "A2": [
+          0.9,
+          0.6,
+          1.2
+        ],
+        "A3": [
+          0.6,
+          1.2,
+          0.9
+        ]
+      }
+    }
+  }
+]
