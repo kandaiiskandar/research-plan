@@ -1,0 +1,24 @@
+{
+  "T02": {
+    "MF": 18,
+    "MA": 12,
+    "MR": 16,
+    "SV": 10
+  },
+  "T03": {
+    "source": 57,
+    "controls": 25,
+    "mapped": 57,
+    "missing": [],
+    "unknown": [],
+    "duplicates": []
+  },
+  "T04": {
+    "source": 76,
+    "controls": 30,
+    "mapped": 76,
+    "missing": [],
+    "unknown": [],
+    "duplicates": []
+  }
+}

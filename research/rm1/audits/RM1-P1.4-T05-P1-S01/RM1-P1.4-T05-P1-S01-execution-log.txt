@@ -1,0 +1,25 @@
+RM1-P1.4-T05-P1-S01 — execution log (Claude). Times UTC, 2026-12-07. Local time UTC+8.
+
+[pre-package] Repository check via linked-computer shell: branch j1/manuscript-v2-evidence-review, HEAD ecd00c3dcdc85ec4bdbb0ca6cee16303117f9b4e, 30 staged "A " + 6 untracked.
+[pre-package] LEC source inspection: pdftotext + pdftoppm renders of pp.4, 13, 14, 20 (lec.pdf sha256 e5a25777...).
+[pre-package] arXiv API query (container curl): 2512.01556v3 latest; v4 -> 404.
+[pre-package] Compute run run_8hz3cyvrmbe2wjt7twdt0qfk9a: lec_counterexamples.py -> lec_counterexamples_output.json (E2 720 perms, E3 64 seqs, Algorithm 2 and Eq.(7) readings).
+[pre-package] Drive read-only: RFL Decision Log v1.0, T02 v1.0, T03 v1.0, T04 v1.0 (read_file_content).
+03:54 Package received: /mnt/user-data/uploads/712b51ef-RM1-P1-S01-verification-record.zip; copied to /home/claude/s01/orig_zip (read-only copy); sha256 60ca2aab...ce96; unzip to /home/claude/s01/pkg.
+03:54 sha256sum -c SHA256SUMS.txt: 8/8 OK; unlisted: SHA256SUMS.txt only.
+03:54 Scripts inspected before execution (verify.py, verify_mapping.py): no network, no shell, writes results.json / mapping_results.json only.
+03:55:11 [R1] cwd /home/claude/s01/rerun (copy): /home/claude/t03/venv/bin/python verify.py > execution.log -> exit 0, stderr empty.
+03:55:16 [R2] python verify_mapping.py > mapping_execution.log -> exit 0, stderr empty.
+03:55 Leaf diff original vs rerun results.json (see package-rerun/RERUN-DIFF.txt).
+~03:58 Compute run run_v6zqsbwg58a8fr18c3x6n33tvw: s01_independent_verify.py -> FAILED (ModuleNotFoundError: mpmath). mpmath 1.4.1 added to the compute environment.
+~03:59 Compute run run_9r5w0vfeqxkc2ctfcrfj90xkd3 (fresh kernel): s01_independent_verify.py out/ -> claude_results.json (11.3 s). VP06 step violations: none; VP12 counts as reported.
+~04:00 Compute run run_q7105x0jtzmemyhy59zm90nyne: s01_compare.py -> 61 rows, all AGREE (superseded only by wording fix below).
+~04:01 Compute run run_rbxkz3tk1fmc0qyr1syxs6mh7p: lec_routing_check.py -> lec_routing_check_output.json (E2-routing risk 1; E3-routing risk 3/10; all argmax solutions agree).
+~04:01 CIC text extraction (pdftotext -layout) for Task F; LTT Markdown read on device (grep/sed, read-only).
+~04:03 Compute run run_fmp1nr9frvmphc0k1hxm1183ky: s01_compare.py rerun after a qualification-wording fix in the VP09 row (numbers unchanged) -> 61 rows, all AGREE; final RM1-P1.4-T05-P1-S01-result-comparison.csv.
+Afterwards: deliverables assembled; SHA256SUMS.txt generated; folder copied to research/rm1/audits/RM1-P1.4-T05-P1-S01/ on the linked computer; final git status checked. No git add, commit or push.
+
+Reproduce Claude's results (from this folder):
+  python claude-independent/scripts/s01_independent_verify.py OUT        # needs numpy, scipy, mpmath; reads claude-independent/source-notes via script-relative path 'drive_extract' -> copy source-notes to scripts/drive_extract first
+  python claude-independent/scripts/s01_compare.py chatgpt-original/extracted/P1-S01/results.json OUT/claude_results.json claude-independent/raw-outputs/lec_counterexamples_output.json OUT
+  python claude-independent/scripts/lec_counterexamples.py > lec_counterexamples_output.json ; python claude-independent/scripts/lec_routing_check.py OUT/lec_routing_check_output.json

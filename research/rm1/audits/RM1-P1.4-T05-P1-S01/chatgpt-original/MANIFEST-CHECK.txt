@@ -1,0 +1,11 @@
+zip sha256: 60ca2aab9f7759cb2aeec0de78c22a18b5f6cae60923205b29ea0641c507ce96
+uploaded  : 60ca2aab9f7759cb2aeec0de78c22a18b5f6cae60923205b29ea0641c507ce96
+sha256sum -c SHA256SUMS.txt:
+README.md: OK
+verify.py: OK
+results.json: OK
+execution.log: OK
+mapping_snapshot.json: OK
+verify_mapping.py: OK
+mapping_results.json: OK
+mapping_execution.log: OK

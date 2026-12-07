@@ -1,0 +1,21 @@
+{
+  "E2_routing_exchangeable": {
+    "outcomes": 720,
+    "abstain_outcomes": 600,
+    "test_decision_identical_across_all_solutions": true,
+    "P_accept": "1/6",
+    "P_err_and_accept": "1/6",
+    "conditional_risk": "1",
+    "worst_choice_conditional_risk": "1"
+  },
+  "E3_routing_iid": {
+    "outcomes": 64,
+    "abstain_outcomes": 62,
+    "test_decision_identical_across_all_solutions": true,
+    "P_accept": "16807/100000",
+    "P_err_and_accept": "50421/1000000",
+    "conditional_risk": "3/10",
+    "worst_choice_conditional_risk": "3/10"
+  },
+  "alpha": "1/5"
+}

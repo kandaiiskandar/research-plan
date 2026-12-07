@@ -1,0 +1,12 @@
+Package rerun by Claude, 2026-12-07T03:55Z, on a copy (/home/claude/s01/rerun), Python 3.13.18 / NumPy 2.5.5 / SciPy 1.18.1.
+Commands: python verify.py > execution.log ; python verify_mapping.py > mapping_execution.log  (both exit 0, empty stderr)
+Leaf-by-leaf comparison of results.json (original vs rerun):
+  original leaves 152962, rerun leaves 152960
+  identical 152953
+  environment fields differing 4 (python, platform, numpy, scipy)
+  floats differing at <=1e-12 relative 3: VP03 N=400 q=0.5 (0.4229473043512362 vs 0.42294730435123606),
+     VP03 N=400 q=0.25 (8.003962877227718e-05 vs 8.003962877227719e-05), VP03 N=2000 q=0.25 (0.9915657699767981 vs 0.9915657699767982)
+  absent in rerun 2: source_sha256 entries (PDFs not placed beside the copy); original values equal the repository PDF hashes
+     CIC ec1e740d567a8c5cece66ad9e0b514d1df7a50f26385fd6413a5c608a36ad176, LEC e5a257772cdc8af1a151a6f5d2ff5a513ba372d85a2a20f619f259add20f24ea
+mapping_results.json: byte-identical to original.
+execution.log: differs only in the environment line and the three VP03 last digits above.
