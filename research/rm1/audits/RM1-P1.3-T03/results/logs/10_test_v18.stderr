@@ -1,0 +1,6 @@
+----------------------------------------------------------------------
+Ran 16 tests in 0.856s
+
+OK
+
+[harness] wall_seconds=2.545 children_max_rss_kib=127912 user_s=2.41 sys_s=0.07 exit=0

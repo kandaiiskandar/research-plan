@@ -1,0 +1,60 @@
+id,kind,summary_verbatim_p5_truncated_or_p6_text,status,category_or_origin_or_severity,scientific_approval,eligibility_is_not_approval
+D-007/D-010,decision,supervisor confirmation of RQ authority,OPEN,(c) supervisor authority,false,true
+D-009,decision,A18.2 and CLM-10,OPEN,(b)/(d) researcher scope,false,true
+N-017,decision,CLM-08 source vs designer split,OPEN,(b) researcher normative/domain,false,true
+N-018,decision,2.8 m medium-vessel boundary,OPEN,(b) researcher domain; (e) new evidence,false,true
+DR-01,decision request,"Should Journal 1 be an empirical case-study and limitations paper under current evidence, or defer a stronger safety/governance contribution until policy validity or real proposals are measured?",OPEN (not decided by agent),(d) paper scope,false,true
+DR-02,decision request,How should the four-layer gap argument be treated given P6D-01..P6D-04 (layer 2 contradicted; layers 3 and 4 qualified)?,OPEN,(b)/(d),false,true
+DR-03,decision request,Whether 'graduated' wording remains in titles or contribution statements given P3D-09 and the Drive wording difference (P6D-05),OPEN,(b)/(c),false,true
+P3D-01,"discrepancy (carried by reference, P5 10)",EXP-07 / FND-19 rest on one agent computation with canonical code; no P1/P2/DSC-07 verification; 98.71% numerator unsaved,OPEN,INHERITED_P4_09,false,true
+P3D-02,"discrepancy (carried by reference, P5 10)",two different populations; all-hours figures P0-only,OPEN,INHERITED_P4_09,false,true
+P3D-03,"discrepancy (carried by reference, P5 10)",rows are not executions,CORRECTED_IN_P3_RECORDS,INHERITED_P4_09,false,true
+P3D-04,"discrepancy (carried by reference, P5 10)",overstates original-code comparison,CORRECTED_IN_P3_RECORDS,INHERITED_P4_09,false,true
+P3D-05,"discrepancy (carried by reference, P5 10)",superseded,CORRECTED_IN_P3_RECORDS,INHERITED_P4_09,false,true
+P3D-06,"discrepancy (carried by reference, P5 10)","a saved documentary trace exists; it is a consistency record, not a computation",CORRECTED_IN_P3_RECORDS,INHERITED_P4_09,false,true
+P3D-07,"discrepancy (carried by reference, P5 10)",slope (i) source located; slope (ii) P0-only,OPEN,INHERITED_P4_09,false,true
+P3D-08,"discrepancy (carried by reference, P5 10)",window state numerators have no fully independent recount; only denominators are independent (P1),OPEN (carries DSC07-02),INHERITED_P4_09,false,true
+P3D-09,"discrepancy (carried by reference, P5 10)",the comparison cannot discriminate the chosen CAUTION vocabulary; C3 zero divergence is a structural identity,OPEN (evaluation design),INHERITED_P4_09,false,true
+P3D-10,"discrepancy (carried by reference, P5 10)",no empirical demonstration of the safety contract end to end; operational fail-safe not implemented,OPEN (carries DSC-P2-01..04),INHERITED_P4_09,false,true
+P3D-11,"discrepancy (carried by reference, P5 10)",documentary only,OPEN,INHERITED_P4_09,false,true
+P3D-12,"discrepancy (carried by reference, P5 10)",internal correction inside an excluded experiment,NOTED,INHERITED_P4_09,false,true
+P3D-13,"discrepancy (carried by reference, P5 10)",rounding to 1 dp,OPEN,INHERITED_P4_09,false,true
+P3D-14,"discrepancy (carried by reference, P5 10)",superseded by R1,CORRECTED_BY_R1,INHERITED_P4_09,false,true
+P3D-15,"discrepancy (carried by reference, P5 10)",no evidence,OPEN,INHERITED_P4_09,false,true
+P3D-16,"discrepancy (carried by reference, P5 10)",no data,NOTED,INHERITED_P4_09,false,true
+P3D-17,"discrepancy (carried by reference, P5 10)",holds only for caller-supplied S in Layer 3,OPEN,INHERITED_P4_09,false,true
+DSC07-01,"discrepancy (carried by reference, P5 10)",'Parity is exact' and 'parity exact over all tested fixtures' overstate what was executed against original code. Only 35 of 62 fixtures carry an original-code r,OPEN,INHERITED_P4_09,false,true
+DSC07-02,"discrepancy (carried by reference, P5 10)","Path B imports no original module, but it loads Step 3's 08_reconstruction_reference.py through importlib. The 'two independent paths' are therefore the origina",OPEN,INHERITED_P4_09,false,true
+DSC07-17,"discrepancy (carried by reference, P5 10)","The common-period numerator 383 exists only in Path B output. Path A printed 6.45% at 2 dp; 383 is the unique integer over 5,935 that rounds to 6.45%, so the pa",OPEN,INHERITED_P4_09,false,true
+DSC-P2-01,"discrepancy (carried by reference, P5 10)","The missing-input fail-safe for wind, rain rate and wave height is formally specified but not implemented. The replay removes null rows before classification, a",OPEN per D-022 (P2 11 has no status column),INHERITED_P4_09,false,true
+DSC-P2-02,"discrepancy (carried by reference, P5 10)","Physical-range validation and freshness resolution are specified, but not implemented anywhere; age_i is deliberately unspecified.",OPEN per D-022 (P2 11 has no status column),INHERITED_P4_09,false,true
+DSC-P2-03,"discrepancy (carried by reference, P5 10)",The startup refusal for an unconfigured vessel is not implemented. The failure code is documented but never raised.,OPEN per D-022 (P2 11 has no status column),INHERITED_P4_09,false,true
+DSC-P2-04,"discrepancy (carried by reference, P5 10)","The Layer 3 interface accepts EXCLUDED for w, r, o and t and treats it as inactive. It does not enforce D = {m} or D1, and it cannot distinguish a declared excl",OPEN per D-022 (P2 11 has no status column),INHERITED_P4_09,false,true
+F-053,"discrepancy (carried by reference, P5 10)",CLM rows not standalone proof; CLM-09 literature rationale not assessed,Open: carry forward (D-026),INHERITED_P4_09,false,true
+P4D-01,"discrepancy (carried by reference, P5 10)","P3 03 EXP-08 row lists no p3_check_ids, although P3 A05-*-g_w-* (tagged EXP-06) verify its window figures",OPEN,INHERITED_P4_09,false,true
+P4D-02,"discrepancy (carried by reference, P5 10)","Lock line 113 calls the wind result a 'Structural zero', but the W_C null is data-specific (g_w enters window CAUTION once in PRIMARY); the term collides with g",OPEN,INHERITED_P4_09,false,true
+P4D-03,"discrepancy (carried by reference, P5 10)","'201 days' and '85-123 independent events' occur in P0/P3 documents only; a search of the saved Step 2-4, P1, P2, DSC-07 and P3 artefacts finds them only in P3 ",OPEN,INHERITED_P4_09,false,true
+P4D-04,"discrepancy (carried by reference, P5 10)","P0 FND-23 registers PRIMARY activation/binding only; RESOLUTION values (g_o 436/253/183, g_r 14/13/1) are saved in Step 4 05 but not registered",OPEN,INHERITED_P4_09,false,true
+F-053,"discrepancy (carried by reference, P5 10)",CLM rows not standalone proof; CLM-09 literature rationale unassessed,Open: carry forward (D-026),LINKED_LEDGER,false,true
+F-058,"discrepancy (carried by reference, P5 10)",07 matrix index only; FND-32 corpus-limited; negative register not all empirical,Open: carry forward (D-028),LINKED_LEDGER,false,true
+DSC-03,"discrepancy (carried by reference, P5 10)","Wording ""structural zero"" for wind",Open (ledger F-002),LINKED_P0_V0.2,false,true
+DSC-04,"discrepancy (carried by reference, P5 10)",Counts of sourced and researcher-defined elements (RQ1 second clause),"**Addressed in v0.2: itemised in 08_Source_vs_Designer_Inventory.csv (34 elements, no predetermined count); CLM-08 withheld pending review**",LINKED_P0_V0.2,false,true
+DSC-05,"discrepancy (carried by reference, P5 10)",Medium-vessel 2.8 m UNSAFE boundary,Open (carried),LINKED_P0_V0.2,false,true
+DSC-09,"discrepancy (carried by reference, P5 10)",A18.3 reference design not in the repository,Open,LINKED_P0_V0.2,false,true
+DSC-11,"discrepancy (carried by reference, P5 10)",`g_w` activation count stated without configuration,Open,LINKED_P0_V0.2,false,true
+DSC-12,"discrepancy (carried by reference, P5 10)",Replay drop rule versus the fail-safe contract,Open (new in v0.2),LINKED_P0_V0.2,false,true
+P5D-01,"discrepancy (carried by reference, P5 10)","appendix-c 58 ('operational limit Hs ~ 1.25 m') and 609 ('1.25 m is the highest value the evidence supports as safe') vs Yaakob Tables 4, 7, 8: Boat A was run a",OPEN,NEW_P5,false,true
+P5D-02,"discrepancy (carried by reference, P5 10)",appendix-c 60 and 615 pair 38% with 'Hs <= 3 m'; Jeong p. 10 gives 38% (25/66) below 3 m and 58% (38/66) at 3 m or less,OPEN,NEW_P5,false,true
+P5D-03,"discrepancy (carried by reference, P5 10)","architecture-illustration 195-197, 203 attribute to Gao a favourable/marginal/adverse decision collapse; the examined Gao passages list seven decisions includin",OPEN,NEW_P5,false,true
+P5D-04,"discrepancy (carried by reference, P5 10)",architecture-illustration 203 and lock 81 state that Rahim's fishers do not attempt to optimise departure timing or trip duration; the examined Rahim passages d,OPEN,NEW_P5,false,true
+P5D-05,"discrepancy (carried by reference, P5 10)",Gao (2024) is an unpublished M.Sc. thesis (certification page); frozen documents cite it without noting its status,OPEN,NEW_P5,false,true
+P5D-06,"discrepancy (carried by reference, P5 10)",The quoted Ribut Petir trigger is '> 20 mm/hr persisting beyond one hour'; g_r applies > 20.0 to a single hourly value with no persistence condition; SD-05 reco,OPEN,NEW_P5,false,true
+P5D-07,"discrepancy (carried by reference, P5 10)","Yaakob p. 1 defines Zone A as < 5 nm for 0-19.9 GRT, while Table 1 gives < 10 nm for small boats (< 10 GRT); the task's 'KK Zone A' should not be read as Yaakob",OPEN,NEW_P5,false,true
+P5D-08,"discrepancy (carried by reference, P5 10)",Yaakob Table 2 reports no GRT for the tested boats; Boat B (5.03 m) is below the Table 1 small-boat length range (5.5-10.0 m),OPEN,NEW_P5,false,true
+P5D-09,"discrepancy (carried by reference, P5 10)",Jeong Table 12 text applies to LOA 'less than 10 m' as 'restrictions or cautions'; appendix-c 607 says '<= 10 m' and calls it a restriction,OPEN,NEW_P5,false,true
+P6D-01,"discrepancy (new, P6)",Indykov et al. (2025): frozen 'AT11 -> Safety = 0' contradicted; Safety has no Table 3 row and is not a common quality attribute in the synthesised model,OPEN,Medium,false,true
+P6D-02,"discrepancy (new, P6)",Flehmig et al. (2024): intermediate-level 'identical full scope' is an inference; levels driven by AI performance degradation; AI is a safety function; preliminary framework without evaluation,OPEN,Low,false,true
+P6D-03,"discrepancy (new, P6)",Dalrymple et al. (2024): disable/backup and finite-horizon safe mode confirmed; 'binary at verification level' is the project's characterisation; graded assurance spectra exist,OPEN,Low,false,true
+P6D-04,"discrepancy (new, P6)",Odriozola-Olalde et al. (2023): per-action filtering confirmed; 'no method conditions on states' overstated (state-subspace shields),OPEN,Low,false,true
+P6D-05,"discrepancy (new, P6)",Drive control document wording differs from lock on primary contribution ('graduated advisory-scope governance') and wind ('structural zero'),OPEN,Info,false,true
+P6D-06,"discrepancy (new, P6)",Flehmig et al.'s own priority statement concerns their index and cannot support this project's contribution,OPEN,Info,false,true

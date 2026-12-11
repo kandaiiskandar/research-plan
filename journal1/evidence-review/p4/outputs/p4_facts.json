@@ -1,0 +1,935 @@
+{
+ "p3_arith_sha": "f334dd5445588bc712fa3c3019aa3a4ec71003e0dcdbcb18a308e95c3cf53d42",
+ "p3_checks": 93,
+ "new_arith": [
+  {
+   "check_id": "N01-PRIMARY",
+   "finding": "FND-03",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "PRIMARY SAFE / UNSAFE percent",
+   "computed": [
+    51.3082,
+    42.879
+   ],
+   "reference": [
+    51.3082,
+    42.879
+   ],
+   "outcome": "MATCH",
+   "locator": "research_audits/A18_1_step4_20261121/04 OCC-PRIMARY-departure_window",
+   "formula": "100*n/N (4 dp)",
+   "note": "P3 checked CAUTION percent only (A01)"
+  },
+  {
+   "check_id": "N02-PRIMARY-C0C1",
+   "finding": "FND-05",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "PRIMARY C0C1 divergence percent",
+   "computed": 42.879,
+   "reference": 42.879,
+   "outcome": "MATCH",
+   "locator": "research_audits/A18_1_step4_20261121/06 POL-PRIMARY-C0C1",
+   "formula": "100*numerator/denominator",
+   "note": "P3 checked the numerator identity only (A03)"
+  },
+  {
+   "check_id": "N02-PRIMARY-C0C2",
+   "finding": "FND-05",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "PRIMARY C0C2 divergence percent",
+   "computed": 48.6918,
+   "reference": 48.6918,
+   "outcome": "MATCH",
+   "locator": "research_audits/A18_1_step4_20261121/06 POL-PRIMARY-C0C2",
+   "formula": "100*numerator/denominator",
+   "note": "P3 checked the numerator identity only (A03)"
+  },
+  {
+   "check_id": "N03-PRIMARY",
+   "finding": "FND-18",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "PRIMARY g_o / g_r binding shares (2 dp)",
+   "computed": [
+    97.55,
+    2.45
+   ],
+   "reference": [
+    97.55,
+    2.45
+   ],
+   "outcome": "MATCH",
+   "locator": "research_audits/A18_1_step4_20261121/05 DEC-PRIMARY-g_o/g_r",
+   "formula": "100*binding/CAUTION",
+   "note": "P3 checked the binding counts and their sum only (A05)"
+  },
+  {
+   "check_id": "N01-RESOLUTION",
+   "finding": "FND-03",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "RESOLUTION SAFE / UNSAFE percent",
+   "computed": [
+    54.4398,
+    41.0783
+   ],
+   "reference": [
+    54.4398,
+    41.0783
+   ],
+   "outcome": "MATCH",
+   "locator": "research_audits/A18_1_step4_20261121/04 OCC-RESOLUTION-departure_window",
+   "formula": "100*n/N (4 dp)",
+   "note": "P3 checked CAUTION percent only (A01)"
+  },
+  {
+   "check_id": "N02-RESOLUTION-C0C1",
+   "finding": "FND-05",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "RESOLUTION C0C1 divergence percent",
+   "computed": 41.0783,
+   "reference": 41.0783,
+   "outcome": "MATCH",
+   "locator": "research_audits/A18_1_step4_20261121/06 POL-RESOLUTION-C0C1",
+   "formula": "100*numerator/denominator",
+   "note": "P3 checked the numerator identity only (A03)"
+  },
+  {
+   "check_id": "N02-RESOLUTION-C0C2",
+   "finding": "FND-05",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "RESOLUTION C0C2 divergence percent",
+   "computed": 45.5602,
+   "reference": 45.5602,
+   "outcome": "MATCH",
+   "locator": "research_audits/A18_1_step4_20261121/06 POL-RESOLUTION-C0C2",
+   "formula": "100*numerator/denominator",
+   "note": "P3 checked the numerator identity only (A03)"
+  },
+  {
+   "check_id": "N03-RESOLUTION",
+   "finding": "FND-18",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "RESOLUTION g_o / g_r binding shares (2 dp)",
+   "computed": [
+    95.11,
+    4.89
+   ],
+   "reference": [
+    95.11,
+    4.89
+   ],
+   "outcome": "MATCH",
+   "locator": "research_audits/A18_1_step4_20261121/05 DEC-RESOLUTION-g_o/g_r",
+   "formula": "100*binding/CAUTION",
+   "note": "P3 checked the binding counts and their sum only (A05)"
+  },
+  {
+   "check_id": "N04-PRIMARY",
+   "finding": "FND-07",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "PRIMARY full 20-cell grid min/max (pct, n)",
+   "computed": [
+    1.1056,
+    9.5567,
+    101,
+    873
+   ],
+   "reference": [
+    1.1056,
+    9.5567,
+    101,
+    873
+   ],
+   "outcome": "MATCH",
+   "locator": "research_audits/A18_1_step4_20261121/08 SENS-019..038",
+   "formula": "min/max over all 20 grid cells",
+   "note": "P3 checked the 10 sourced cells only (A09)"
+  },
+  {
+   "check_id": "N04-RESOLUTION",
+   "finding": "FND-07",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "RESOLUTION full 20-cell grid min/max (pct, n)",
+   "computed": [
+    0.1516,
+    6.6386,
+    9,
+    394
+   ],
+   "reference": [
+    0.1516,
+    6.6386,
+    9,
+    394
+   ],
+   "outcome": "MATCH",
+   "locator": "research_audits/A18_1_step4_20261121/08 SENS-059..078",
+   "formula": "min/max over all 20 grid cells",
+   "note": "P3 checked the 10 sourced cells only (A09)"
+  },
+  {
+   "check_id": "N05",
+   "finding": "FND-15",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "I_CF percent",
+   "computed": 2.4849,
+   "reference": 2.4849,
+   "outcome": "MATCH",
+   "locator": "research_audits/A18_2_CFB_v0_1_20261121/audit_status.json; P3 A16-a182-B2 (227)",
+   "formula": "100*227/9135",
+   "note": "simulated heuristic; D-009 undecided"
+  },
+  {
+   "check_id": "N06",
+   "finding": "FND-37",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "RES joined / rejected-null-wave / usable (Step 4 POP-02 vs P1)",
+   "computed": [
+    28512,
+    11,
+    28501
+   ],
+   "reference": [
+    28512,
+    11,
+    28501
+   ],
+   "outcome": "MATCH",
+   "locator": "research_audits/A18_1_step4_20261121/03 POP-02; p1/03 P1-04/P1-05",
+   "formula": "equality of saved counts",
+   "note": "P1 is an independent stdlib recount (T-P1)"
+  },
+  {
+   "check_id": "N07",
+   "finding": "FND-37",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "RES null-wave-height groups (start, end, hours)",
+   "computed": [
+    [
+     "2021-10-01T00:00",
+     "2021-10-01T10:00",
+     "11"
+    ]
+   ],
+   "reference": [
+    [
+     "2021-10-01T00:00",
+     "2021-10-01T10:00",
+     "11"
+    ]
+   ],
+   "outcome": "MATCH",
+   "locator": "p1/08_MISSINGNESS_AND_DSC12.csv row D03 wave_height",
+   "formula": "one contiguous group expected per FND-37",
+   "note": "P1 independent recount"
+  },
+  {
+   "check_id": "N08",
+   "finding": "ALL",
+   "kind": "NEW_P4_ARITH",
+   "quantity": "P0 v0.2 register sizes (FND, CLM, EXP)",
+   "computed": [
+    38,
+    13,
+    21
+   ],
+   "reference": [
+    38,
+    13,
+    21
+   ],
+   "outcome": "MATCH",
+   "locator": "P0 v0.2 04/06/03",
+   "formula": "row counts",
+   "note": ""
+  }
+ ],
+ "text_locators": [
+  {
+   "check_id": "T01",
+   "finding": "FND-38",
+   "kind": "TEXT_LOCATOR",
+   "path": "scripts/canonical_figures.py",
+   "line_range": "127-127",
+   "pattern": "dropna(subset=[\"wave\", \"wind\", \"precip\"])",
+   "found_at": "127",
+   "outcome": "FOUND",
+   "file_sha256": "56c8d4c295b0df7d904728cdeaaa30063d83d8d71f99db4f6f47d76b3c03eb8b"
+  },
+  {
+   "check_id": "T02",
+   "finding": "FND-30",
+   "kind": "TEXT_LOCATOR",
+   "path": "scripts/canonical_figures.py",
+   "line_range": "135-135",
+   "pattern": "d[\"wind\"] > W_CAUTION",
+   "found_at": "135",
+   "outcome": "FOUND",
+   "file_sha256": "56c8d4c295b0df7d904728cdeaaa30063d83d8d71f99db4f6f47d76b3c03eb8b"
+  },
+  {
+   "check_id": "T03",
+   "finding": "FND-30",
+   "kind": "TEXT_LOCATOR",
+   "path": "scripts/canonical_figures.py",
+   "line_range": "137-137",
+   "pattern": "d[\"precip\"] > R_CAUTION",
+   "found_at": "137",
+   "outcome": "FOUND",
+   "file_sha256": "56c8d4c295b0df7d904728cdeaaa30063d83d8d71f99db4f6f47d76b3c03eb8b"
+  },
+  {
+   "check_id": "T04",
+   "finding": "FND-30",
+   "kind": "TEXT_LOCATOR",
+   "path": "scripts/canonical_figures.py",
+   "line_range": "138-138",
+   "pattern": "d[\"wave\"] >= lo",
+   "found_at": "138",
+   "outcome": "FOUND",
+   "file_sha256": "56c8d4c295b0df7d904728cdeaaa30063d83d8d71f99db4f6f47d76b3c03eb8b"
+  },
+  {
+   "check_id": "T05",
+   "finding": "FND-21",
+   "kind": "TEXT_LOCATOR",
+   "path": "scripts/canonical_figures.py",
+   "line_range": "140-140",
+   "pattern": "g_m = np.full(len(d), SAFE)",
+   "found_at": "140",
+   "outcome": "FOUND",
+   "file_sha256": "56c8d4c295b0df7d904728cdeaaa30063d83d8d71f99db4f6f47d76b3c03eb8b"
+  },
+  {
+   "check_id": "T06",
+   "finding": "FND-26",
+   "kind": "TEXT_LOCATOR",
+   "path": "scripts/canonical_figures.py",
+   "line_range": "141-141",
+   "pattern": "np.max(np.column_stack([g_w, g_r, g_m, g_o, g_t]), axis=1)",
+   "found_at": "141",
+   "outcome": "FOUND",
+   "file_sha256": "56c8d4c295b0df7d904728cdeaaa30063d83d8d71f99db4f6f47d76b3c03eb8b"
+  },
+  {
+   "check_id": "T07",
+   "finding": "FND-33",
+   "kind": "TEXT_LOCATOR",
+   "path": "scripts/canonical_gt.py",
+   "line_range": "92-94",
+   "pattern": "t.dt.hour",
+   "found_at": "93",
+   "outcome": "FOUND",
+   "file_sha256": "b330bf9f94e848aad282a71d226c85c7e73f4ec8c0f2f8c88bfd7112b6e9a577"
+  },
+  {
+   "check_id": "T08",
+   "finding": "FND-33",
+   "kind": "TEXT_LOCATOR",
+   "path": "scripts/canonical_gt.py",
+   "line_range": "105-105",
+   "pattern": "SAFE if (a <= hi < b) else UNSAFE",
+   "found_at": "105",
+   "outcome": "FOUND",
+   "file_sha256": "b330bf9f94e848aad282a71d226c85c7e73f4ec8c0f2f8c88bfd7112b6e9a577"
+  },
+  {
+   "check_id": "T09",
+   "finding": "FND-22",
+   "kind": "TEXT_LOCATOR",
+   "path": "scripts/canonical_gt.py",
+   "line_range": "97-97",
+   "pattern": "fail-safe default",
+   "found_at": "97",
+   "outcome": "FOUND",
+   "file_sha256": "b330bf9f94e848aad282a71d226c85c7e73f4ec8c0f2f8c88bfd7112b6e9a577"
+  },
+  {
+   "check_id": "T10",
+   "finding": "FND-28",
+   "kind": "TEXT_LOCATOR",
+   "path": "scripts/historical_replay.py",
+   "line_range": "246-246",
+   "pattern": "A_AI[s] <= A_AI[s]",
+   "found_at": "246",
+   "outcome": "FOUND",
+   "file_sha256": "3b1105b7cc03839b3d162f4c6ecef60dd439102ea5a9d4c139c4cc19c043d806"
+  },
+  {
+   "check_id": "T11",
+   "finding": "FND-26",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/canonical/appendix-c-formalisation.md",
+   "line_range": "675-679",
+   "pattern": "Theorem C.1 (Totality of f over ideal domains)",
+   "found_at": "677",
+   "outcome": "FOUND",
+   "file_sha256": "c4867f48003fec806189905499bbc8d55993f3e0d312a998f552e20028499f4e"
+  },
+  {
+   "check_id": "T12",
+   "finding": "FND-26",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/canonical/appendix-c-formalisation.md",
+   "line_range": "706-712",
+   "pattern": "Theorem C.1b (Operational Totality)",
+   "found_at": "709",
+   "outcome": "FOUND",
+   "file_sha256": "c4867f48003fec806189905499bbc8d55993f3e0d312a998f552e20028499f4e"
+  },
+  {
+   "check_id": "T13",
+   "finding": "FND-26",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/canonical/appendix-c-formalisation.md",
+   "line_range": "730-736",
+   "pattern": "Corollary C.1b.1 (Fail-safe)",
+   "found_at": "733",
+   "outcome": "FOUND",
+   "file_sha256": "c4867f48003fec806189905499bbc8d55993f3e0d312a998f552e20028499f4e"
+  },
+  {
+   "check_id": "T14",
+   "finding": "FND-27",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/canonical/appendix-c-formalisation.md",
+   "line_range": "842-846",
+   "pattern": "Theorem C.2 (Monotonicity of A_AI)",
+   "found_at": "844",
+   "outcome": "FOUND",
+   "file_sha256": "c4867f48003fec806189905499bbc8d55993f3e0d312a998f552e20028499f4e"
+  },
+  {
+   "check_id": "T15",
+   "finding": "FND-27",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/canonical/appendix-c-formalisation.md",
+   "line_range": "874-878",
+   "pattern": "Corollary C.2 (Strict Monotonicity)",
+   "found_at": "876",
+   "outcome": "FOUND",
+   "file_sha256": "c4867f48003fec806189905499bbc8d55993f3e0d312a998f552e20028499f4e"
+  },
+  {
+   "check_id": "T16",
+   "finding": "FND-28",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/canonical/appendix-c-formalisation.md",
+   "line_range": "906-910",
+   "pattern": "Theorem C.3 (Safety Dominance Property)",
+   "found_at": "908",
+   "outcome": "FOUND",
+   "file_sha256": "c4867f48003fec806189905499bbc8d55993f3e0d312a998f552e20028499f4e"
+  },
+  {
+   "check_id": "T17",
+   "finding": "FND-31",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/canonical/appendix-c-formalisation.md",
+   "line_range": "607-607",
+   "pattern": "LOA",
+   "found_at": "607",
+   "outcome": "FOUND",
+   "file_sha256": "c4867f48003fec806189905499bbc8d55993f3e0d312a998f552e20028499f4e"
+  },
+  {
+   "check_id": "T18",
+   "finding": "FND-31",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/canonical/appendix-c-formalisation.md",
+   "line_range": "607-607",
+   "pattern": "small (< 10 GRT)",
+   "found_at": "607",
+   "outcome": "FOUND",
+   "file_sha256": "c4867f48003fec806189905499bbc8d55993f3e0d312a998f552e20028499f4e"
+  },
+  {
+   "check_id": "T19",
+   "finding": "FND-32",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/canonical/appendix-c-formalisation.md",
+   "line_range": "611-611",
+   "pattern": "medium (10\u201325 GRT)",
+   "found_at": "611",
+   "outcome": "FOUND",
+   "file_sha256": "c4867f48003fec806189905499bbc8d55993f3e0d312a998f552e20028499f4e"
+  },
+  {
+   "check_id": "T20",
+   "finding": "FND-32",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/canonical/appendix-c-formalisation.md",
+   "line_range": "611-611",
+   "pattern": "[Ii]nterpolat",
+   "found_at": "611",
+   "outcome": "FOUND",
+   "file_sha256": "c4867f48003fec806189905499bbc8d55993f3e0d312a998f552e20028499f4e"
+  },
+  {
+   "check_id": "T21",
+   "finding": "CLM-07",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/analysis/final-research-chain-lock.md",
+   "line_range": "44-52",
+   "pattern": "RQ1 \u2014 Operational specification",
+   "found_at": "46",
+   "outcome": "FOUND",
+   "file_sha256": "b4373c7796bf8aba7287decffb59372a46732e3a9f831ee685d39d25045e755d"
+  },
+  {
+   "check_id": "T22",
+   "finding": "CLM-01",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/analysis/final-research-chain-lock.md",
+   "line_range": "44-52",
+   "pattern": "RQ2 \u2014 Empirical characterisation and robustness",
+   "found_at": "48",
+   "outcome": "FOUND",
+   "file_sha256": "b4373c7796bf8aba7287decffb59372a46732e3a9f831ee685d39d25045e755d"
+  },
+  {
+   "check_id": "T23",
+   "finding": "CLM-06",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/analysis/final-research-chain-lock.md",
+   "line_range": "44-52",
+   "pattern": "RQ3 \u2014 Structural warrant of the multi-component classifier",
+   "found_at": "50",
+   "outcome": "FOUND",
+   "file_sha256": "b4373c7796bf8aba7287decffb59372a46732e3a9f831ee685d39d25045e755d"
+  },
+  {
+   "check_id": "T24",
+   "finding": "FND-29",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/analysis/final-research-chain-lock.md",
+   "line_range": "203-203",
+   "pattern": "Four boundaries sourced",
+   "found_at": "203",
+   "outcome": "FOUND",
+   "file_sha256": "b4373c7796bf8aba7287decffb59372a46732e3a9f831ee685d39d25045e755d"
+  },
+  {
+   "check_id": "T25",
+   "finding": "FND-29",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/analysis/final-research-chain-lock.md",
+   "line_range": "203-203",
+   "pattern": "three load-bearing choices researcher-defined",
+   "found_at": "203",
+   "outcome": "FOUND",
+   "file_sha256": "b4373c7796bf8aba7287decffb59372a46732e3a9f831ee685d39d25045e755d"
+  },
+  {
+   "check_id": "T26",
+   "finding": "CLM-09",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/analysis/final-research-chain-lock.md",
+   "line_range": "79-79",
+   "pattern": "is a researcher-defined design choice",
+   "found_at": "79",
+   "outcome": "FOUND",
+   "file_sha256": "b4373c7796bf8aba7287decffb59372a46732e3a9f831ee685d39d25045e755d"
+  },
+  {
+   "check_id": "T27",
+   "finding": "CLM-09",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/analysis/final-research-chain-lock.md",
+   "line_range": "81-81",
+   "pattern": "Gao (2024) and Rahim et al. (2024)",
+   "found_at": "81",
+   "outcome": "FOUND",
+   "file_sha256": "b4373c7796bf8aba7287decffb59372a46732e3a9f831ee685d39d25045e755d"
+  },
+  {
+   "check_id": "T28",
+   "finding": "CLM-09",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/analysis/final-research-chain-lock.md",
+   "line_range": "81-81",
+   "pattern": "architecture-illustration.md",
+   "found_at": "81",
+   "outcome": "FOUND",
+   "file_sha256": "b4373c7796bf8aba7287decffb59372a46732e3a9f831ee685d39d25045e755d"
+  },
+  {
+   "check_id": "T29",
+   "finding": "CLM-09",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/canonical/architecture-illustration.md",
+   "line_range": "190-210",
+   "pattern": "Gao (2024)",
+   "found_at": "195;203",
+   "outcome": "FOUND",
+   "file_sha256": "25b3feab2cd2389846ff8002211ff4d8944c4abdf4c377f180252464902febe9"
+  },
+  {
+   "check_id": "T30",
+   "finding": "CLM-09",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/canonical/architecture-illustration.md",
+   "line_range": "1-10000",
+   "pattern": "Rahim",
+   "found_at": "203;568",
+   "outcome": "FOUND",
+   "file_sha256": "25b3feab2cd2389846ff8002211ff4d8944c4abdf4c377f180252464902febe9"
+  },
+  {
+   "check_id": "T31",
+   "finding": "CLM-09",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/analysis/final-research-chain-lock.md",
+   "line_range": "315-315",
+   "pattern": "domain rationale",
+   "found_at": "315",
+   "outcome": "FOUND",
+   "file_sha256": "b4373c7796bf8aba7287decffb59372a46732e3a9f831ee685d39d25045e755d"
+  },
+  {
+   "check_id": "T32",
+   "finding": "FND-11",
+   "kind": "TEXT_LOCATOR",
+   "path": "docs/analysis/final-research-chain-lock.md",
+   "line_range": "109-120",
+   "pattern": "(?i)structural zero",
+   "found_at": "113",
+   "outcome": "FOUND",
+   "file_sha256": "b4373c7796bf8aba7287decffb59372a46732e3a9f831ee685d39d25045e755d"
+  }
+ ],
+ "register_rows": [
+  {
+   "check_id": "R01",
+   "finding": "FND-16",
+   "kind": "REGISTER_ROW",
+   "path": "research_audits/A18_1_step4_20261121/10_discrepancy_blocker_register.csv",
+   "row": "B-05",
+   "outcome": "FOUND",
+   "excerpt": "HIGH (interpretive) | VERIFIED_FROM_CODE | The replay contains NO AI proposal generator, so no recommendation was ever actually withheld from anyone.",
+   "file_sha256": "5a12f8eab4e552620c38351a5b5d3bfc1af5463214d6f43b3e4ccd18dee212c0"
+  },
+  {
+   "check_id": "R02",
+   "finding": "FND-17",
+   "kind": "REGISTER_ROW",
+   "path": "research_audits/A18_1_step4_20261121/10_discrepancy_blocker_register.csv",
+   "row": "B-08",
+   "outcome": "FOUND",
+   "excerpt": "MEDIUM (statistical) | COMPUTED_FROM_DATA | Replay hours are strongly temporally autocorrelated; the 9,135 window hours are not 9,135 independent cases.",
+   "file_sha256": "5a12f8eab4e552620c38351a5b5d3bfc1af5463214d6f43b3e4ccd18dee212c0"
+  },
+  {
+   "check_id": "R03",
+   "finding": "FND-36",
+   "kind": "REGISTER_ROW",
+   "path": "research_audits/A18_1_step2_20261121/09_discrepancy_and_blocker_register.csv",
+   "row": "D-07",
+   "outcome": "FOUND",
+   "excerpt": "provenance of every raw file | DOCUMENTED_ONLY | 02_source_data_inventory.csv provider_documented column",
+   "file_sha256": "99b7f9e7232ff9616d2aa360d4f3dee9457cb9652e3cc6e52f3e801f8a44f7a2"
+  },
+  {
+   "check_id": "R04",
+   "finding": "FND-35",
+   "kind": "REGISTER_ROW",
+   "path": "research_audits/A18_1_step2_20261121/09_discrepancy_and_blocker_register.csv",
+   "row": "D-08",
+   "outcome": "FOUND",
+   "excerpt": "whole dataset | UNKNOWN | A18.1 working rule 7",
+   "file_sha256": "99b7f9e7232ff9616d2aa360d4f3dee9457cb9652e3cc6e52f3e801f8a44f7a2"
+  },
+  {
+   "check_id": "R05",
+   "finding": "FND-12",
+   "kind": "REGISTER_ROW",
+   "path": "research_audits/A18_1_step2_20261121/09_discrepancy_and_blocker_register.csv",
+   "row": "D-12",
+   "outcome": "FOUND",
+   "excerpt": "data/raw_weather_sea.csv + data/raw_marine_era5_sea.csv / raw_marine_mfwam.csv | COMPUTED_FROM_FILE | 05_spatial_integrity.csv; haversine between metadata grid centres",
+   "file_sha256": "99b7f9e7232ff9616d2aa360d4f3dee9457cb9652e3cc6e52f3e801f8a44f7a2"
+  },
+  {
+   "check_id": "R06",
+   "finding": "FND-31",
+   "kind": "REGISTER_ROW",
+   "path": "research_audits/A18_1_step3_20261121/05_rule_assumptions_and_discrepancies.csv",
+   "row": "A-03",
+   "outcome": "FOUND",
+   "excerpt": "scripts/historical_replay.py:58; docs/canonical provenance | MANUSCRIPT_REPORTED | aai-2026-evidence-resolution-and-configuration-register.md:30-31",
+   "file_sha256": "04263970b66812027c61bb7f76486676b15f18f2be109db9b2ddcf40beb1ab97"
+  },
+  {
+   "check_id": "R07",
+   "finding": "FND-28",
+   "kind": "REGISTER_ROW",
+   "path": "research_audits/A18_1_step3_20261121/05_rule_assumptions_and_discrepancies.csv",
+   "row": "A-07",
+   "outcome": "FOUND",
+   "excerpt": "scripts/historical_replay.py:246 | VERIFIED_FROM_CODE | ok = all(A_AI[s] <= A_AI[s] for s in set(f))",
+   "file_sha256": "04263970b66812027c61bb7f76486676b15f18f2be109db9b2ddcf40beb1ab97"
+  },
+  {
+   "check_id": "R08",
+   "finding": "FND-33",
+   "kind": "REGISTER_ROW",
+   "path": "research_audits/A18_1_step3_20261121/05_rule_assumptions_and_discrepancies.csv",
+   "row": "A-10",
+   "outcome": "FOUND",
+   "excerpt": "scripts/canonical_gt.py:93-105 | VERIFIED_FROM_CODE | h = t.dt.hour (integer); out[i] = SAFE if (a <= hi < b)",
+   "file_sha256": "04263970b66812027c61bb7f76486676b15f18f2be109db9b2ddcf40beb1ab97"
+  },
+  {
+   "check_id": "R09",
+   "finding": "FND-37",
+   "kind": "REGISTER_ROW",
+   "path": "research_audits/A18_1_step4_20261121/03_population_reconciliation.csv",
+   "row": "POP-02",
+   "outcome": "FOUND",
+   "excerpt": "RESOLUTION | data/raw_weather_sea.csv + data/raw_marine_mfwam.csv | COMPUTED_FROM_DATA",
+   "file_sha256": "6a227997f1fb5673fe86d462fd8dbdcc5112b3f3a8095be2b677180f693db1d0"
+  },
+  {
+   "check_id": "R10",
+   "finding": "FND-24",
+   "kind": "REGISTER_ROW",
+   "path": "journal1/evidence-review/dsc07/06_DISCREPANCIES.csv",
+   "row": "DSC07-01",
+   "outcome": "FOUND",
+   "excerpt": "Medium | R3 l.12, l.122, l.168, l.195 | Step3 06_boundary_test_cases.csv original_result; 07_original_vs_reconstruction_parity.csv",
+   "file_sha256": "f0f180f16944cde9ddc92a17fb950a953b75bbecee2417f81b737fa1e9323704"
+  },
+  {
+   "check_id": "R11",
+   "finding": "FND-34",
+   "kind": "REGISTER_ROW",
+   "path": "journal1/evidence-review/p2/11_DISCREPANCIES.csv",
+   "row": "DSC-P2-07",
+   "outcome": "FOUND",
+   "excerpt": "Low | P0 v0.2 FND-34 ('across 292 episodes') | data/journal1-layer3-prototype/batch5-fidelity-evaluation/report.md lines 68, 133-138",
+   "file_sha256": "10a73b4f204e931747b49cafac2f11d67890d7209e0536c28b9ea4c428792d86"
+  }
+ ],
+ "fnd17_event_count_hits_in_saved_audits": [
+  "journal1/evidence-review/p3/09_EVIDENCE_CHAIN_FOR_CLAIMS.csv",
+  "journal1/evidence-review/p3/10_NEGATIVE_DEGENERACY_LIMITATIONS.md",
+  "journal1/evidence-review/p3/12_DISCREPANCIES.csv"
+ ],
+ "read_log": [
+  [
+   "journal1/evidence-review/p3/outputs/p3_arithmetic_checks.csv",
+   "full"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/04_state_occupancy.csv",
+   "full"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/06_policy_pairwise_divergence.csv",
+   "full"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv",
+   "full"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv",
+   "full"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/03_population_reconciliation.csv",
+   "full"
+  ],
+  [
+   "journal1/evidence-review/p1/03_COMPUTED_RESULTS.csv",
+   "full"
+  ],
+  [
+   "journal1/evidence-review/p1/08_MISSINGNESS_AND_DSC12.csv",
+   "full"
+  ],
+  [
+   "journal1/evidence-review/p0_v0.2/04_Findings_Register.csv",
+   "full"
+  ],
+  [
+   "journal1/evidence-review/p0_v0.2/06_Claims_Register.csv",
+   "full"
+  ],
+  [
+   "journal1/evidence-review/p0_v0.2/03_Experiment_to_RQ_Matrix.csv",
+   "full"
+  ],
+  [
+   "scripts/canonical_figures.py",
+   "targeted lines 127-127 (text)"
+  ],
+  [
+   "scripts/canonical_figures.py",
+   "targeted lines 135-135 (text)"
+  ],
+  [
+   "scripts/canonical_figures.py",
+   "targeted lines 137-137 (text)"
+  ],
+  [
+   "scripts/canonical_figures.py",
+   "targeted lines 138-138 (text)"
+  ],
+  [
+   "scripts/canonical_figures.py",
+   "targeted lines 140-140 (text)"
+  ],
+  [
+   "scripts/canonical_figures.py",
+   "targeted lines 141-141 (text)"
+  ],
+  [
+   "scripts/canonical_gt.py",
+   "targeted lines 92-94 (text)"
+  ],
+  [
+   "scripts/canonical_gt.py",
+   "targeted lines 105-105 (text)"
+  ],
+  [
+   "scripts/canonical_gt.py",
+   "targeted lines 97-97 (text)"
+  ],
+  [
+   "scripts/historical_replay.py",
+   "targeted lines 246-246 (text)"
+  ],
+  [
+   "docs/canonical/appendix-c-formalisation.md",
+   "targeted lines 675-679 (text)"
+  ],
+  [
+   "docs/canonical/appendix-c-formalisation.md",
+   "targeted lines 706-712 (text)"
+  ],
+  [
+   "docs/canonical/appendix-c-formalisation.md",
+   "targeted lines 730-736 (text)"
+  ],
+  [
+   "docs/canonical/appendix-c-formalisation.md",
+   "targeted lines 842-846 (text)"
+  ],
+  [
+   "docs/canonical/appendix-c-formalisation.md",
+   "targeted lines 874-878 (text)"
+  ],
+  [
+   "docs/canonical/appendix-c-formalisation.md",
+   "targeted lines 906-910 (text)"
+  ],
+  [
+   "docs/canonical/appendix-c-formalisation.md",
+   "targeted lines 607-607 (text)"
+  ],
+  [
+   "docs/canonical/appendix-c-formalisation.md",
+   "targeted lines 607-607 (text)"
+  ],
+  [
+   "docs/canonical/appendix-c-formalisation.md",
+   "targeted lines 611-611 (text)"
+  ],
+  [
+   "docs/canonical/appendix-c-formalisation.md",
+   "targeted lines 611-611 (text)"
+  ],
+  [
+   "docs/analysis/final-research-chain-lock.md",
+   "targeted lines 44-52 (text)"
+  ],
+  [
+   "docs/analysis/final-research-chain-lock.md",
+   "targeted lines 44-52 (text)"
+  ],
+  [
+   "docs/analysis/final-research-chain-lock.md",
+   "targeted lines 44-52 (text)"
+  ],
+  [
+   "docs/analysis/final-research-chain-lock.md",
+   "targeted lines 203-203 (text)"
+  ],
+  [
+   "docs/analysis/final-research-chain-lock.md",
+   "targeted lines 203-203 (text)"
+  ],
+  [
+   "docs/analysis/final-research-chain-lock.md",
+   "targeted lines 79-79 (text)"
+  ],
+  [
+   "docs/analysis/final-research-chain-lock.md",
+   "targeted lines 81-81 (text)"
+  ],
+  [
+   "docs/analysis/final-research-chain-lock.md",
+   "targeted lines 81-81 (text)"
+  ],
+  [
+   "docs/canonical/architecture-illustration.md",
+   "targeted lines 190-210 (text)"
+  ],
+  [
+   "docs/canonical/architecture-illustration.md",
+   "targeted lines 1-10000 (text)"
+  ],
+  [
+   "docs/analysis/final-research-chain-lock.md",
+   "targeted lines 315-315 (text)"
+  ],
+  [
+   "docs/analysis/final-research-chain-lock.md",
+   "targeted lines 109-120 (text)"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/10_discrepancy_blocker_register.csv",
+   "row B-05"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/10_discrepancy_blocker_register.csv",
+   "row B-08"
+  ],
+  [
+   "research_audits/A18_1_step2_20261121/09_discrepancy_and_blocker_register.csv",
+   "row D-07"
+  ],
+  [
+   "research_audits/A18_1_step2_20261121/09_discrepancy_and_blocker_register.csv",
+   "row D-08"
+  ],
+  [
+   "research_audits/A18_1_step2_20261121/09_discrepancy_and_blocker_register.csv",
+   "row D-12"
+  ],
+  [
+   "research_audits/A18_1_step3_20261121/05_rule_assumptions_and_discrepancies.csv",
+   "row A-03"
+  ],
+  [
+   "research_audits/A18_1_step3_20261121/05_rule_assumptions_and_discrepancies.csv",
+   "row A-07"
+  ],
+  [
+   "research_audits/A18_1_step3_20261121/05_rule_assumptions_and_discrepancies.csv",
+   "row A-10"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/03_population_reconciliation.csv",
+   "row POP-02"
+  ],
+  [
+   "journal1/evidence-review/dsc07/06_DISCREPANCIES.csv",
+   "row DSC07-01"
+  ],
+  [
+   "journal1/evidence-review/p2/11_DISCREPANCIES.csv",
+   "row DSC-P2-07"
+  ]
+ ]
+}

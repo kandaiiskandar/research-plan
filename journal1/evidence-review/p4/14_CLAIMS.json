@@ -1,0 +1,750 @@
+{
+ "package": "J1_P4_EVIDENCE_v0.1",
+ "authority": "D-027 (N-045); J1_P4_TASK_v0.2 + M1-M12 + K1-K6",
+ "approvals_granted": false,
+ "findings": {
+  "FND-01": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-S4 + T-P2 + T-P1 (denominator) + P3-ARITH"
+  },
+  "FND-02": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-S4 + T-P2 + T-P1 (denominator) + P3-ARITH"
+  },
+  "FND-03": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-S4 + T-P2 + P3-ARITH + NEW_P4_ARITH"
+  },
+  "FND-04": {
+   "verdict": "IDENTITY_ONLY",
+   "tier": "IDENTITY_BY_CONSTRUCTION + P3-ARITH"
+  },
+  "FND-05": {
+   "verdict": "IDENTITY_ONLY",
+   "tier": "IDENTITY_BY_CONSTRUCTION + NEW_P4_ARITH"
+  },
+  "FND-06": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-S4 + P3-ARITH"
+  },
+  "FND-07": {
+   "verdict": "QUALIFY",
+   "tier": "T-S4 + NEW_P4_ARITH"
+  },
+  "FND-08": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-S4 + P3-ARITH"
+  },
+  "FND-09": {
+   "verdict": "QUALIFY",
+   "tier": "(i) T-S4 + P3-ARITH; (ii) IMPORTED_P0_AGENT_CHECK"
+  },
+  "FND-10": {
+   "verdict": "NEGATIVE_SUPPORTED",
+   "tier": "T-S4 + P3-ARITH"
+  },
+  "FND-11": {
+   "verdict": "NEGATIVE_SUPPORTED",
+   "tier": "T-S4 + P3-ARITH"
+  },
+  "FND-12": {
+   "verdict": "QUALIFY",
+   "tier": "IMPORTED_FROZEN_RESULT (383) + P3-ARITH"
+  },
+  "FND-13": {
+   "verdict": "QUALIFY",
+   "tier": "T-S4 + P3-ARITH"
+  },
+  "FND-14": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-S4 + T-P2 + P3-ARITH"
+  },
+  "FND-15": {
+   "verdict": "WITHHOLD",
+   "tier": "SYNTHETIC_OR_SIMULATED + P3-ARITH + NEW_P4_ARITH"
+  },
+  "FND-16": {
+   "verdict": "NEGATIVE_SUPPORTED",
+   "tier": "T-S4 (register) + IDENTITY_BY_CONSTRUCTION"
+  },
+  "FND-17": {
+   "verdict": "QUALIFY",
+   "tier": "T-S4 (register) + T-DOC"
+  },
+  "FND-18": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-S4 + T-P2 + P3-ARITH + NEW_P4_ARITH"
+  },
+  "FND-19": {
+   "verdict": "IMPORTED_ONLY",
+   "tier": "IMPORTED_P0_AGENT_CHECK"
+  },
+  "FND-20": {
+   "verdict": "QUALIFY",
+   "tier": "T-S4 + T-P2 (window); IMPORTED_P0_AGENT_CHECK (all hours)"
+  },
+  "FND-21": {
+   "verdict": "NEGATIVE_SUPPORTED",
+   "tier": "T-P2 (code text) + text locator"
+  },
+  "FND-22": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-S4 + T-P2 + P3-ARITH + text locator"
+  },
+  "FND-23": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-S4 + P3-ARITH"
+  },
+  "FND-24": {
+   "verdict": "QUALIFY",
+   "tier": "T-DSC07 (Step 3 audit artefact)"
+  },
+  "FND-25": {
+   "verdict": "IDENTITY_ONLY",
+   "tier": "IDENTITY_BY_CONSTRUCTION + P3-ARITH"
+  },
+  "FND-26": {
+   "verdict": "QUALIFY",
+   "tier": "T-FORMAL + T-P2 + text locator"
+  },
+  "FND-27": {
+   "verdict": "IDENTITY_ONLY",
+   "tier": "T-FORMAL + IDENTITY_BY_CONSTRUCTION"
+  },
+  "FND-28": {
+   "verdict": "QUALIFY",
+   "tier": "T-FORMAL + T-P2 (tests) + SYNTHETIC_OR_SIMULATED"
+  },
+  "FND-29": {
+   "verdict": "WITHHOLD",
+   "tier": "SOURCE_OR_DESIGNER_CHOICE + T-DOC"
+  },
+  "FND-30": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-P2 (code text) + text locator"
+  },
+  "FND-31": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "SOURCE_OR_DESIGNER_CHOICE + text locator"
+  },
+  "FND-32": {
+   "verdict": "NEGATIVE_SUPPORTED",
+   "tier": "T-DOC + text locator"
+  },
+  "FND-33": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-P2 + text locator"
+  },
+  "FND-34": {
+   "verdict": "QUALIFY",
+   "tier": "SYNTHETIC_OR_SIMULATED + P3-ARITH"
+  },
+  "FND-35": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-S4 (Step 2 register) + T-P1"
+  },
+  "FND-36": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-S4 (Step 2 register) + T-P1"
+  },
+  "FND-37": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-P1 + T-S4 + NEW_P4_ARITH"
+  },
+  "FND-38": {
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "tier": "T-P1 + T-P2 + text locator"
+  }
+ },
+ "claims": [
+  {
+   "claim_id": "CLM-01",
+   "rq": "RQ2",
+   "verdict": "QUALIFY",
+   "findings": [
+    "FND-01",
+    "FND-02",
+    "FND-03",
+    "FND-04",
+    "FND-05",
+    "FND-17",
+    "FND-35",
+    "FND-36",
+    "FND-37"
+   ],
+   "proof_chain": [
+    {
+     "fnd": "FND-01",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-S4 + T-P2 + T-P1 (denominator) + P3-ARITH",
+     "source": "research_audits/A18_1_step4_20261121/04_state_occupancy.csv",
+     "locator": "OCC-PRIMARY-departure_window; 06 POL-PRIMARY-C1C2"
+    },
+    {
+     "fnd": "FND-02",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-S4 + T-P2 + T-P1 (denominator) + P3-ARITH",
+     "source": "research_audits/A18_1_step4_20261121/04_state_occupancy.csv",
+     "locator": "OCC-RESOLUTION-departure_window"
+    },
+    {
+     "fnd": "FND-03",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-S4 + T-P2 + P3-ARITH + NEW_P4_ARITH",
+     "source": "research_audits/A18_1_step4_20261121/04_state_occupancy.csv",
+     "locator": "OCC-*-departure_window"
+    },
+    {
+     "fnd": "FND-04",
+     "verdict": "IDENTITY_ONLY",
+     "tier": "IDENTITY_BY_CONSTRUCTION + P3-ARITH",
+     "source": "scripts/condition_comparison.py",
+     "locator": "lines 81-105 (text); 06 POL-*-C1C2"
+    },
+    {
+     "fnd": "FND-05",
+     "verdict": "IDENTITY_ONLY",
+     "tier": "IDENTITY_BY_CONSTRUCTION + NEW_P4_ARITH",
+     "source": "research_audits/A18_1_step4_20261121/06_policy_pairwise_divergence.csv",
+     "locator": "POL-*-C0C1, POL-*-C0C2"
+    },
+    {
+     "fnd": "FND-17",
+     "verdict": "QUALIFY",
+     "tier": "T-S4 (register) + T-DOC",
+     "source": "research_audits/A18_1_step4_20261121/10_discrepancy_blocker_register.csv",
+     "locator": "B-08"
+    },
+    {
+     "fnd": "FND-35",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-S4 (Step 2 register) + T-P1",
+     "source": "research_audits/A18_1_step2_20261121/09_discrepancy_and_blocker_register.csv",
+     "locator": "D-08"
+    },
+    {
+     "fnd": "FND-36",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-S4 (Step 2 register) + T-P1",
+     "source": "research_audits/A18_1_step2_20261121/09_discrepancy_and_blocker_register.csv",
+     "locator": "D-07"
+    },
+    {
+     "fnd": "FND-37",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-P1 + T-S4 + NEW_P4_ARITH",
+     "source": "research_audits/A18_1_step4_20261121/03_population_reconciliation.csv",
+     "locator": "POP-02; p1/08 D03 wave_height"
+    }
+   ],
+   "limitation": "numbers VERIFIED_WITHIN_SAVED_SCOPE; claim must lead with P3D-09 (Delta_L2 = P(CAUTION) by construction) and carry FND-17/35/36",
+   "leading_discrepancy": "P3D-09",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  },
+  {
+   "claim_id": "CLM-02",
+   "rq": "RQ2",
+   "verdict": "QUALIFY",
+   "findings": [
+    "FND-06",
+    "FND-07",
+    "FND-08",
+    "FND-09",
+    "FND-10",
+    "FND-11"
+   ],
+   "proof_chain": [
+    {
+     "fnd": "FND-06",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-S4 + P3-ARITH",
+     "source": "research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv",
+     "locator": "SENS-019..038; SENS-059..078"
+    },
+    {
+     "fnd": "FND-07",
+     "verdict": "QUALIFY",
+     "tier": "T-S4 + NEW_P4_ARITH",
+     "source": "research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv",
+     "locator": "SENS-019..038; 059..078 (all cells); summaries SENS-040/080"
+    },
+    {
+     "fnd": "FND-08",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-S4 + P3-ARITH",
+     "source": "research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv",
+     "locator": "SENS-012/014; SENS-052/054"
+    },
+    {
+     "fnd": "FND-09",
+     "verdict": "QUALIFY",
+     "tier": "(i) T-S4 + P3-ARITH; (ii) IMPORTED_P0_AGENT_CHECK",
+     "source": "research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv",
+     "locator": "SENS-012/014/052/054; p0_small_checks_output.json O_C_endpoints_pct"
+    },
+    {
+     "fnd": "FND-10",
+     "verdict": "NEGATIVE_SUPPORTED",
+     "tier": "T-S4 + P3-ARITH",
+     "source": "research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv",
+     "locator": "SENS-002..006; SENS-042..046"
+    },
+    {
+     "fnd": "FND-11",
+     "verdict": "NEGATIVE_SUPPORTED",
+     "tier": "T-S4 + P3-ARITH",
+     "source": "research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv",
+     "locator": "SENS-007..011; SENS-047..051"
+    }
+   ],
+   "limitation": "range verified; slopes only with sweep definition; wind null is data-specific",
+   "leading_discrepancy": "P3D-07",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  },
+  {
+   "claim_id": "CLM-03",
+   "rq": "RQ2",
+   "verdict": "QUALIFY",
+   "findings": [
+    "FND-12"
+   ],
+   "proof_chain": [
+    {
+     "fnd": "FND-12",
+     "verdict": "QUALIFY",
+     "tier": "IMPORTED_FROZEN_RESULT (383) + P3-ARITH",
+     "source": "research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv",
+     "locator": "SENS-081/082; Step 2 D-12"
+    }
+   ],
+   "limitation": "383 IMPORTED_FROZEN_RESULT; descriptive, order-dependent, confounded",
+   "leading_discrepancy": "DSC07-17",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  },
+  {
+   "claim_id": "CLM-04",
+   "rq": "RQ2",
+   "verdict": "QUALIFY",
+   "findings": [
+    "FND-13",
+    "FND-32"
+   ],
+   "proof_chain": [
+    {
+     "fnd": "FND-13",
+     "verdict": "QUALIFY",
+     "tier": "T-S4 + P3-ARITH",
+     "source": "research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv",
+     "locator": "SENS-016/017/056/057"
+    },
+    {
+     "fnd": "FND-32",
+     "verdict": "NEGATIVE_SUPPORTED",
+     "tier": "T-DOC + text locator",
+     "source": "docs/canonical/appendix-c-formalisation.md",
+     "locator": "line 611"
+    }
+   ],
+   "limitation": "medium figure depends on ungrounded 2.8 m (N-018)",
+   "leading_discrepancy": "N-018",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  },
+  {
+   "claim_id": "CLM-05",
+   "rq": "RQ2",
+   "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "findings": [
+    "FND-14",
+    "FND-33"
+   ],
+   "proof_chain": [
+    {
+     "fnd": "FND-14",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-S4 + T-P2 + P3-ARITH",
+     "source": "research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv",
+     "locator": "SENS-018/058; p2/outputs/p2_gt_slot_audit.json slots"
+    },
+    {
+     "fnd": "FND-33",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-P2 + text locator",
+     "source": "scripts/canonical_gt.py",
+     "locator": "lines 92-94, 105; p2 slot audit"
+    }
+   ],
+   "limitation": "daylight denominators traced to P2 slot counts; policy-conditional",
+   "leading_discrepancy": "",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  },
+  {
+   "claim_id": "CLM-06",
+   "rq": "RQ3",
+   "verdict": "QUALIFY",
+   "findings": [
+    "FND-18",
+    "FND-19",
+    "FND-20",
+    "FND-21",
+    "FND-22",
+    "FND-23"
+   ],
+   "proof_chain": [
+    {
+     "fnd": "FND-18",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-S4 + T-P2 + P3-ARITH + NEW_P4_ARITH",
+     "source": "research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv",
+     "locator": "DEC-*"
+    },
+    {
+     "fnd": "FND-19",
+     "verdict": "IMPORTED_ONLY",
+     "tier": "IMPORTED_P0_AGENT_CHECK",
+     "source": "journal1/evidence-review/p0_v0.2/checks/p0_small_checks_output.json",
+     "locator": "PRIMARY/RESOLUTION.daylight_caution_*"
+    },
+    {
+     "fnd": "FND-20",
+     "verdict": "QUALIFY",
+     "tier": "T-S4 + T-P2 (window); IMPORTED_P0_AGENT_CHECK (all hours)",
+     "source": "research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv",
+     "locator": "DEC-*-g_w; p0_small_checks_output.json g_w_*"
+    },
+    {
+     "fnd": "FND-21",
+     "verdict": "NEGATIVE_SUPPORTED",
+     "tier": "T-P2 (code text) + text locator",
+     "source": "scripts/canonical_figures.py",
+     "locator": "line 140"
+    },
+    {
+     "fnd": "FND-22",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-S4 + T-P2 + P3-ARITH + text locator",
+     "source": "research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv",
+     "locator": "DEC-*-g_t"
+    },
+    {
+     "fnd": "FND-23",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-S4 + P3-ARITH",
+     "source": "research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv",
+     "locator": "DEC-*-g_o, DEC-*-g_r"
+    }
+   ],
+   "limitation": "window shares 97.55/2.45; '2 activations, 0 bindings' is all-hours P0-imported; window g_w enters once",
+   "leading_discrepancy": "P3D-01; P3D-02; P3D-13",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  },
+  {
+   "claim_id": "CLM-07",
+   "rq": "RQ1",
+   "verdict": "QUALIFY",
+   "findings": [
+    "FND-21",
+    "FND-24",
+    "FND-25",
+    "FND-26",
+    "FND-27",
+    "FND-28",
+    "FND-30"
+   ],
+   "proof_chain": [
+    {
+     "fnd": "FND-21",
+     "verdict": "NEGATIVE_SUPPORTED",
+     "tier": "T-P2 (code text) + text locator",
+     "source": "scripts/canonical_figures.py",
+     "locator": "line 140"
+    },
+    {
+     "fnd": "FND-24",
+     "verdict": "QUALIFY",
+     "tier": "T-DSC07 (Step 3 audit artefact)",
+     "source": "research_audits/A18_1_step3_20261121/_test_summary.json",
+     "locator": "fixtures_total / parity_samples; DSC07-01"
+    },
+    {
+     "fnd": "FND-25",
+     "verdict": "IDENTITY_ONLY",
+     "tier": "IDENTITY_BY_CONSTRUCTION + P3-ARITH",
+     "source": "scripts/condition_comparison.py",
+     "locator": "lines 93, 99 (text); 06 POL-*-C1C3"
+    },
+    {
+     "fnd": "FND-26",
+     "verdict": "QUALIFY",
+     "tier": "T-FORMAL + T-P2 + text locator",
+     "source": "docs/canonical/appendix-c-formalisation.md",
+     "locator": "lines 677, 709, 733; canonical_figures.py:127, 141"
+    },
+    {
+     "fnd": "FND-27",
+     "verdict": "IDENTITY_ONLY",
+     "tier": "T-FORMAL + IDENTITY_BY_CONSTRUCTION",
+     "source": "docs/canonical/appendix-c-formalisation.md",
+     "locator": "lines 844, 876"
+    },
+    {
+     "fnd": "FND-28",
+     "verdict": "QUALIFY",
+     "tier": "T-FORMAL + T-P2 (tests) + SYNTHETIC_OR_SIMULATED",
+     "source": "docs/canonical/appendix-c-formalisation.md",
+     "locator": "line 908; historical_replay.py:246"
+    },
+    {
+     "fnd": "FND-30",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "T-P2 (code text) + text locator",
+     "source": "scripts/canonical_figures.py",
+     "locator": "lines 135-138"
+    }
+   ],
+   "limitation": "PARTIALLY SUPPORTED: formal totality/containment yes; operational totality, w/r/o fail-safe and L2-L3 interface not implemented; RQ1 status open",
+   "leading_discrepancy": "P3D-10; DSC-P2-01..04",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  },
+  {
+   "claim_id": "CLM-08",
+   "rq": "RQ1",
+   "verdict": "WITHHOLD",
+   "findings": [
+    "FND-29",
+    "FND-31",
+    "FND-32"
+   ],
+   "proof_chain": [
+    {
+     "fnd": "FND-29",
+     "verdict": "WITHHOLD",
+     "tier": "SOURCE_OR_DESIGNER_CHOICE + T-DOC",
+     "source": "docs/analysis/final-research-chain-lock.md",
+     "locator": "line 203 (section Q)"
+    },
+    {
+     "fnd": "FND-31",
+     "verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+     "tier": "SOURCE_OR_DESIGNER_CHOICE + text locator",
+     "source": "docs/canonical/appendix-c-formalisation.md",
+     "locator": "line 607; Step 3 A-03"
+    },
+    {
+     "fnd": "FND-32",
+     "verdict": "NEGATIVE_SUPPORTED",
+     "tier": "T-DOC + text locator",
+     "source": "docs/canonical/appendix-c-formalisation.md",
+     "locator": "line 611"
+    }
+   ],
+   "limitation": "withheld pending N-017",
+   "leading_discrepancy": "N-017",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  },
+  {
+   "claim_id": "CLM-09",
+   "rq": "RQ1;RQ2",
+   "verdict": "IDENTITY_ONLY",
+   "findings": [
+    "FND-04",
+    "FND-16"
+   ],
+   "proof_chain": [
+    {
+     "fnd": "FND-04",
+     "verdict": "IDENTITY_ONLY",
+     "tier": "IDENTITY_BY_CONSTRUCTION + P3-ARITH",
+     "source": "scripts/condition_comparison.py",
+     "locator": "lines 81-105 (text); 06 POL-*-C1C2"
+    },
+    {
+     "fnd": "FND-16",
+     "verdict": "NEGATIVE_SUPPORTED",
+     "tier": "T-S4 (register) + IDENTITY_BY_CONSTRUCTION",
+     "source": "research_audits/A18_1_step4_20261121/10_discrepancy_blocker_register.csv",
+     "locator": "B-05"
+    }
+   ],
+   "limitation": "supports only the formal mask-invariance statement; Gao 2024 / Rahim et al. 2024 present as cited rationale (lock line 81; architecture-illustration line 203) but not assessed (K4, F-053)",
+   "leading_discrepancy": "P3D-09; F-053",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  },
+  {
+   "claim_id": "CLM-10",
+   "rq": "separate",
+   "verdict": "WITHHOLD",
+   "findings": [
+    "FND-15"
+   ],
+   "proof_chain": [
+    {
+     "fnd": "FND-15",
+     "verdict": "WITHHOLD",
+     "tier": "SYNTHETIC_OR_SIMULATED + P3-ARITH + NEW_P4_ARITH",
+     "source": "research_audits/A18_2_CFB_v0_1_20261121/05_exclusion_and_incremental_binding.csv",
+     "locator": "policy=C2, excluded, valid, CAUTION, advisor B2"
+    }
+   ],
+   "limitation": "D-009 undecided; simulated",
+   "leading_discrepancy": "D-009",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  },
+  {
+   "claim_id": "CLM-11",
+   "rq": "RQ1",
+   "verdict": "QUALIFY",
+   "findings": [
+    "FND-34"
+   ],
+   "proof_chain": [
+    {
+     "fnd": "FND-34",
+     "verdict": "QUALIFY",
+     "tier": "SYNTHETIC_OR_SIMULATED + P3-ARITH",
+     "source": "data/journal1-layer3-prototype/batch5-fidelity-evaluation/rule-activation-summary.csv",
+     "locator": "all rows; fidelity-results.json F1/F2"
+    }
+   ],
+   "limitation": "state that the 292 episodes are enumerated synthetic cases",
+   "leading_discrepancy": "DSC-P2-07",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  },
+  {
+   "claim_id": "CLM-12",
+   "rq": "none",
+   "verdict": "NOT_SUPPORTED",
+   "findings": [],
+   "proof_chain": [],
+   "limitation": "excluded by lock section P",
+   "leading_discrepancy": "",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  },
+  {
+   "claim_id": "CLM-13",
+   "rq": "none",
+   "verdict": "NOT_SUPPORTED",
+   "findings": [],
+   "proof_chain": [],
+   "limitation": "claim withdrawn; EXP-18 trace documentary only",
+   "leading_discrepancy": "",
+   "scientific_approval": false,
+   "prohibited_extrapolations": [
+    "operational safety improvement",
+    "recommendation effectiveness or interception",
+    "validation of {Go, Delay}",
+    "causal resolution effect",
+    "mechanism or architecture novelty",
+    "transfer to other sites or vessels",
+    "statistical significance on hourly N"
+   ]
+  }
+ ]
+}

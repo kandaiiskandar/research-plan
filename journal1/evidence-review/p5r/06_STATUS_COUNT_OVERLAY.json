@@ -1,0 +1,48 @@
+{
+ "added": [
+  "A5-035a",
+  "A5-035b",
+  "A5-036a",
+  "A5-036b",
+  "A5-043a",
+  "A5-043b"
+ ],
+ "delta": {
+  "CONFLICTING": 0,
+  "DIRECTLY_VERIFIED_WITHIN_RECORD": 1,
+  "DOCUMENTED_SOURCE": 0,
+  "NOT_APPLICABLE": 0,
+  "NOT_IMPLEMENTED": -1,
+  "RESEARCHER_DEFINED": 0,
+  "TRANSFER_EXTRAPOLATED": 0,
+  "UNVERIFIED": 3
+ },
+ "note": "P5 03 itself is unchanged; the overlay supersedes rows by reference",
+ "overlay_counts": {
+  "CONFLICTING": 11,
+  "DIRECTLY_VERIFIED_WITHIN_RECORD": 7,
+  "DOCUMENTED_SOURCE": 11,
+  "NOT_APPLICABLE": 2,
+  "NOT_IMPLEMENTED": 4,
+  "RESEARCHER_DEFINED": 12,
+  "TRANSFER_EXTRAPOLATED": 5,
+  "UNVERIFIED": 14
+ },
+ "overlay_rows": 66,
+ "p5_original_counts": {
+  "CONFLICTING": 11,
+  "DIRECTLY_VERIFIED_WITHIN_RECORD": 6,
+  "DOCUMENTED_SOURCE": 11,
+  "NOT_APPLICABLE": 2,
+  "NOT_IMPLEMENTED": 5,
+  "RESEARCHER_DEFINED": 12,
+  "TRANSFER_EXTRAPOLATED": 5,
+  "UNVERIFIED": 11
+ },
+ "p5_original_rows": 63,
+ "superseded": [
+  "A5-035",
+  "A5-036",
+  "A5-043"
+ ]
+}

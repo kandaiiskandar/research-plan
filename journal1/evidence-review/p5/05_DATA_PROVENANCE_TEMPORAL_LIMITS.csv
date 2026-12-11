@@ -1,0 +1,10 @@
+item,record_state,p5_status,links
+Decision-time information,"reanalysis, no issued forecasts",UNVERIFIED by construction (Q6),FND-35; A5-032
+Provider identity,"documented, not authenticated",UNVERIFIED (D-018),FND-36; A5-033
+Marine warnings,no archive; g_m pinned SAFE,structural exclusion; lower bound,FND-21; A5-021/022
+Missing w/r/o,11 RES rows dropped (5 in window),"NOT_IMPLEMENTED fail-safe; complete-case 5,935",FND-37/38; A5-023/035
+Daylight,hour judged at start; 05:00 never daylight; 06:00 55/33,RESEARCHER_DEFINED policy,FND-14/33; A5-027..031
+Grid co-location,7.20 km PRIMARY vs 2.73 km RESOLUTION,confound for configuration contrast,P1-07-39/40; A5-034
+Periods,2020-2024 vs 2021-10-01T11:00-2024,different coverage,A5-036
+Precipitation,hourly accumulation used as mm/hr; no persistence condition,RESEARCHER_DEFINED / CONFLICTING,A5-015/016
+Wave,grid-cell significant wave height,TRANSFER_EXTRAPOLATED to departing vessel,A5-009

@@ -1,0 +1,9 @@
+item,statement,status,links
+Delta_L2 identity,= P(S = CAUTION) for any strict subset of FULL (15 of 16),IDENTITY,P3D-09; A5-047
+C1 = C3,zero divergence by definition,IDENTITY,FND-25; A5-056
+Configuration contrast,"+1.9713 / -0.6404 pp, order-dependent, confounded",NOT CAUSAL,FND-12; A5-037
+Serial dependence,hourly records not independent,NO CI / test,FND-17; A5-053
+Event counts,201 days / 85-123 events,NOT_VERIFIED,P4D-03; A5-054
+Deterministic envelope,"configuration range, not uncertainty",SCOPE,A5-055
+Observed outcomes,"no recommendations, incidents, trips or human responses",ABSENT,FND-16; A5-060
+Simulated binding,"B2 227/9,135",WITHHELD (D-009),FND-15; A5-057

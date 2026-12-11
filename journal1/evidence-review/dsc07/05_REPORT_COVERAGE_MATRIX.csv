@@ -1,0 +1,620 @@
+report,line,line_kind,coverage_status,unit_ids,numeric_tokens,tokens_covered,uncovered_tokens,excerpt
+R2,1,heading,STRUCTURAL_HEADING,,0,0,,# A18.1 Step 2 — Dataset Provenance and Integrity Audit Report
+R2,2,blank,STRUCTURAL,,0,0,,
+R2,3,paragraph,CLAIM_UNITS,DSC07-R2-001,2,2,,**21 November 2026 · read-only source audit · Step 2 only**
+R2,4,paragraph,CLAIM_UNITS,DSC07-R2-002;DSC07-R2-003,2,2,,"Subject: accepted AAI2026 paper, presentation 23 December 2026. **No conference output, data or conc"
+R2,5,blank,STRUCTURAL,,0,0,,
+R2,6,paragraph,NOT_CHECKABLE_ONLY,DSC07-R2-004,0,0,,Every assertion below is tagged. `VERIFIED_FROM_FILE` = read directly from the artefact. `COMPUTED_F
+R2,7,blank,STRUCTURAL,,0,0,,
+R2,8,rule,STRUCTURAL,,0,0,,---
+R2,9,blank,STRUCTURAL,,0,0,,
+R2,10,heading,STRUCTURAL_HEADING,,0,0,,## 1. Headline
+R2,11,blank,STRUCTURAL,,0,0,,
+R2,12,paragraph,CLAIM_UNITS,DSC07-R2-005;DSC07-R2-006;DSC07-R2-007;DSC07-R2-008,0,0,,"**All four manuscript counts reproduce exactly**, recomputed by a standard-library reader that share"
+R2,13,blank,STRUCTURAL,,0,0,,
+R2,14,paragraph,CLAIM_UNITS,DSC07-R2-009;DSC07-R2-010;DSC07-R2-011,1,1,,"Provenance is weaker than integrity. **No provider manifest, request log or published checksum is st"
+R2,15,blank,STRUCTURAL,,0,0,,
+R2,16,paragraph,CLAIM_UNITS,DSC07-R2-012;DSC07-R2-013,0,0,,Two findings change how results should be *described* rather than whether they reproduce: the stated
+R2,17,blank,STRUCTURAL,,0,0,,
+R2,18,paragraph,CLAIM_UNITS,DSC07-R2-014,0,0,,**Step 3 decision: GO WITH CONDITIONS.**
+R2,19,blank,STRUCTURAL,,0,0,,
+R2,20,rule,STRUCTURAL,,0,0,,---
+R2,21,blank,STRUCTURAL,,0,0,,
+R2,22,heading,STRUCTURAL_HEADING,,0,0,,## 2. Table 1 — File-level inventory
+R2,23,blank,STRUCTURAL,,0,0,,
+R2,24,table-row,NOT_CHECKABLE_ONLY,DSC07-R2-015,1,1,,| # | Path | Role | Provider (documented) | Rows | SHA-256 (first 16) |
+R2,25,table-separator,STRUCTURAL,,0,0,,|---|---|---|---|---:|---|
+R2,26,table-row,CLAIM_UNITS,DSC07-R2-016,2,2,,"| 1 | `data/raw_weather_sea.csv` | **RAW canonical** — wind, precip, WMO | Open-Meteo archive | 43,8"
+R2,27,table-row,CLAIM_UNITS,DSC07-R2-017,2,2,,"| 2 | `data/raw_marine_era5_sea.csv` | **RAW canonical** — wave, PRIMARY | Open-Meteo marine, ERA5-O"
+R2,28,table-row,CLAIM_UNITS,DSC07-R2-018,2,2,,"| 3 | `data/raw_marine_mfwam.csv` | **RAW canonical** — wave, RESOLUTION | Open-Meteo marine, MFWAM "
+R2,29,table-row,CLAIM_UNITS,DSC07-R2-019,2,2,,"| 4 | `data/raw_weather.csv` | RAW superseded — land cell, F-10 condemned | Open-Meteo archive | 43,"
+R2,30,table-row,CLAIM_UNITS,DSC07-R2-020,2,2,,"| 5 | `data/raw_marine.csv` | RAW superseded — land cell | Open-Meteo marine | 43,848 | see manifest"
+R2,31,table-row,CLAIM_UNITS,DSC07-R2-021,2,2,,| 6 | `data/raw_rainfall.csv` | RAW superseded — **precip NOT taken from here** | Open-Meteo archive
+R2,32,table-row,CLAIM_UNITS,DSC07-R2-022,2,2,,"| 7 | `data/raw_tide_marea.csv` | RAW **unused by replay** | Marea/tide service | 43,855 | see manif"
+R2,33,blank,STRUCTURAL,,0,0,,
+R2,34,paragraph,CLAIM_UNITS,DSC07-R2-023,2,2,,Status: rows 1–7 `VERIFIED_FROM_FILE` for content; provider identity `DOCUMENTED_ONLY` throughout (D
+R2,35,blank,STRUCTURAL,,0,0,,
+R2,36,paragraph,NOT_CHECKABLE_ONLY,DSC07-R2-024,0,0,,"**Lineage, verified from code comments and read statements:**"
+R2,37,blank,STRUCTURAL,,0,0,,
+R2,38,code-fence,STRUCTURAL,,0,0,,```
+R2,39,code,CLAIM_UNITS,DSC07-R2-025,0,0,,Open-Meteo archive  --collect_raw_v2.py-->  raw_weather_sea.csv  ──┐
+R2,40,code,CLAIM_UNITS,DSC07-R2-026,0,0,,├─ inner join on 'time' ─→ replay rows
+R2,41,code,CLAIM_UNITS,DSC07-R2-027,0,0,,Open-Meteo marine   --collect_raw_v2.py-->  raw_marine_era5_sea.csv┘   (PRIMARY)
+R2,42,code,CLAIM_UNITS,DSC07-R2-028,0,0,,└─→ raw_marine_mfwam.csv  ──→  (RESOLUTION)
+R2,43,code-fence,STRUCTURAL,,0,0,,```
+R2,44,blank,STRUCTURAL,,0,0,,
+R2,45,paragraph,CLAIM_UNITS,DSC07-R2-029,0,0,,"Canonical configuration is declared in `scripts/historical_replay.py:117-132` as ""v2 SEA-CELL""; the "
+R2,46,blank,STRUCTURAL,,0,0,,
+R2,47,rule,STRUCTURAL,,0,0,,---
+R2,48,blank,STRUCTURAL,,0,0,,
+R2,49,heading,STRUCTURAL_HEADING,,0,0,,## 3. Table 2 — Manuscript targets vs independently computed counts
+R2,50,blank,STRUCTURAL,,0,0,,
+R2,51,table-row,TABLE_HEADER,,0,0,,"| Quantity | Manuscript (target, unverified until recomputed) | **Computed from file** | Verdict |"
+R2,52,table-separator,STRUCTURAL,,0,0,,|---|---:|---:|---|
+R2,53,table-row,CLAIM_UNITS,DSC07-R2-030,2,2,,"| PRIMARY records | 43,848 | **43,848** | **MATCH** |"
+R2,54,table-row,CLAIM_UNITS,DSC07-R2-031,2,2,,"| PRIMARY departure-window hours | 9,135 | **9,135** | **MATCH** |"
+R2,55,table-row,CLAIM_UNITS,DSC07-R2-032,2,2,,"| RESOLUTION usable records | 28,501 | **28,501** | **MATCH** |"
+R2,56,table-row,CLAIM_UNITS,DSC07-R2-033,2,2,,"| RESOLUTION departure-window hours | 5,935 | **5,935** | **MATCH** |"
+R2,57,table-row,CLAIM_UNITS,DSC07-R2-034,2,2,,| RESOLUTION missing wave excluded | 11 | **11** | **MATCH** |
+R2,58,blank,STRUCTURAL,,0,0,,
+R2,59,paragraph,CLAIM_UNITS,DSC07-R2-035,0,0,,"`COMPUTED_FROM_FILE`. Derivations, none hard-coded:"
+R2,60,blank,STRUCTURAL,,0,0,,
+R2,61,bullet,CLAIM_UNITS,DSC07-R2-036,9,9,,"- PRIMARY: inner join of `raw_weather_sea.csv` × `raw_marine_era5_sea.csv` on `time` = 43,848 rows, "
+R2,62,bullet,CLAIM_UNITS,DSC07-R2-037,12,12,,"- RESOLUTION: inner join with `raw_marine_mfwam.csv` = 28,512 rows = 1,188 days × 24. Minus 11 null "
+R2,63,blank,STRUCTURAL,,0,0,,
+R2,64,paragraph,CLAIM_UNITS,DSC07-R2-038,0,0,,"**Target counts were never written into a computed field.** The script computes, then compares."
+R2,65,blank,STRUCTURAL,,0,0,,
+R2,66,rule,STRUCTURAL,,0,0,,---
+R2,67,blank,STRUCTURAL,,0,0,,
+R2,68,heading,STRUCTURAL_HEADING,,0,0,,"## 4. Table 3 — Temporal coverage, timezone and filter rule"
+R2,69,blank,STRUCTURAL,,0,0,,
+R2,70,table-row,TABLE_HEADER,,2,0,05 09,| File | First | Last | Days | Dup. | Non-hourly steps | Window 05–09 incl. |
+R2,71,table-separator,STRUCTURAL,,0,0,,|---|---|---|---:|---:|---:|---:|
+R2,72,table-row,CLAIM_UNITS,DSC07-R2-039,6,6,,"| `raw_weather_sea.csv` | 2020-01-01T00:00 | 2024-12-31T23:00 | 1,827 | 0 | 0 | 9,135 |"
+R2,73,table-row,CLAIM_UNITS,DSC07-R2-040,6,6,,"| `raw_marine_era5_sea.csv` | 2020-01-01T00:00 | 2024-12-31T23:00 | 1,827 | 0 | 0 | 9,135 |"
+R2,74,table-row,CLAIM_UNITS,DSC07-R2-041,6,6,,"| `raw_marine_mfwam.csv` | 2021-10-01T00:00 | 2024-12-31T23:00 | 1,188 | 0 | 0 | 5,940 |"
+R2,75,table-row,CLAIM_UNITS,DSC07-R2-042,6,6,,"| `raw_tide_marea.csv` | 2020-01-01T**08:00** | **2025-01-01T07:20** | 1,828 | 0 | **10** | — |"
+R2,76,blank,STRUCTURAL,,0,0,,
+R2,77,paragraph,CLAIM_UNITS,DSC07-R2-043;DSC07-R2-044,12,12,,"**Endpoint convention settled** (`COMPUTED_FROM_FILE`, D-04): inclusive of both 05:00 and 09:00 — fi"
+R2,78,blank,STRUCTURAL,,0,0,,
+R2,79,paragraph,CLAIM_UNITS,DSC07-R2-045;DSC07-R2-046;DSC07-R2-047;DSC07-R2-048,2,2,,"**Timezone** (`DOCUMENTED_ONLY`, D-03): timestamps are timezone-**naive** in-file. Every Open-Meteo "
+R2,80,blank,STRUCTURAL,,0,0,,
+R2,81,paragraph,CLAIM_UNITS,DSC07-R2-049,2,2,,"`raw_tide_marea.csv` is the exception: **no metadata block, no declared timezone, no coordinates**, "
+R2,82,blank,STRUCTURAL,,0,0,,
+R2,83,rule,STRUCTURAL,,0,0,,---
+R2,84,blank,STRUCTURAL,,0,0,,
+R2,85,heading,STRUCTURAL_HEADING,,1,0,11,## 5. Table 4 — Wave availability and the 11 exclusions
+R2,86,blank,STRUCTURAL,,0,0,,
+R2,87,table-separator,STRUCTURAL,,0,0,,| | |
+R2,88,table-separator,STRUCTURAL,,0,0,,|---|---|
+R2,89,table-row,CLAIM_UNITS,DSC07-R2-050,0,0,,| Variable | `wave_height (m)` in `raw_marine_mfwam.csv` |
+R2,90,table-row,CLAIM_UNITS,DSC07-R2-051,1,1,,| Nulls | **exactly 11** |
+R2,91,table-row,CLAIM_UNITS,DSC07-R2-052,2,2,,"| Timestamps | `2021-10-01T00:00` … `2021-10-01T10:00`, **contiguous** |"
+R2,92,table-row,CLAIM_UNITS,DSC07-R2-053,8,8,,"| Inside 05:00–09:00 | **5** (05, 06, 07, 08, 09) |"
+R2,93,table-row,CLAIM_UNITS,DSC07-R2-054,6,6,,"| Effect | 28,512 − 11 = **28,501**; 5,940 − 5 = **5,935** |"
+R2,94,blank,STRUCTURAL,,0,0,,
+R2,95,paragraph,CLAIM_UNITS,DSC07-R2-055,2,2,,"`COMPUTED_FROM_FILE`. The mechanism is a **single leading gap on the product's first day**, not scat"
+R2,96,blank,STRUCTURAL,,0,0,,
+R2,97,paragraph,CLAIM_UNITS,DSC07-R2-056;DSC07-R2-057;DSC07-R2-058,10,10,,"**A near-miss worth recording** (D-02): `wave_period (s)` in the same file has **35** nulls, not 11 "
+R2,98,blank,STRUCTURAL,,0,0,,
+R2,99,paragraph,CLAIM_UNITS,DSC07-R2-059;DSC07-R2-060,0,0,,"**Marine warnings** (D-05, `VERIFIED_FROM_FILE`): a column-name scan of all seven raw files found **"
+R2,100,blank,STRUCTURAL,,0,0,,
+R2,101,rule,STRUCTURAL,,0,0,,---
+R2,102,blank,STRUCTURAL,,0,0,,
+R2,103,heading,STRUCTURAL_HEADING,,0,0,,"## 6. Table 5 — Coordinates, observed cells and source"
+R2,104,blank,STRUCTURAL,,0,0,,
+R2,105,paragraph,CLAIM_UNITS,DSC07-R2-061,0,0,,**One point was requested. Three different cells came back.**
+R2,106,blank,STRUCTURAL,,0,0,,
+R2,107,table-row,TABLE_HEADER,,0,0,,| Stream | Requested | Returned cell | Displacement | Status |
+R2,108,table-separator,STRUCTURAL,,0,0,,|---|---|---|---:|---|
+R2,109,table-row,CLAIM_UNITS,DSC07-R2-062,5,5,,"| wind / precip / WMO | 5.98 N, 116.01 E | 5.940246, 116.025 | 4.72 km | `VERIFIED_FROM_FILE` |"
+R2,110,table-row,CLAIM_UNITS,DSC07-R2-063,5,5,,"| wave — ERA5-Ocean (PRIMARY) | 5.98 N, 116.01 E | 6.0, 116.0 | 2.48 km | `VERIFIED_FROM_FILE` |"
+R2,111,table-row,CLAIM_UNITS,DSC07-R2-064,5,5,,"| wave — MFWAM (RESOLUTION) | 5.98 N, 116.01 E | 5.958336, 116.04167 | 4.25 km | `VERIFIED_FROM_FILE"
+R2,112,table-row,CLAIM_UNITS,DSC07-R2-065,5,5,,"| *(land, condemned)* | 5.98 N, 116.01 E | 5.940246, 116.100006 | 10.89 km | `VERIFIED_FROM_FILE` |"
+R2,113,blank,STRUCTURAL,,0,0,,
+R2,114,paragraph,CLAIM_UNITS,DSC07-R2-066;DSC07-R2-067;DSC07-R2-068;DSC07-R2-069,3,3,,"The three manuscript coordinates all match their files to ≤ 0.05 km, i.e. rounding only. But the **r"
+R2,115,blank,STRUCTURAL,,0,0,,
+R2,116,paragraph,CLAIM_UNITS,DSC07-R2-070,0,0,,**Cross-stream separation — and a confound** (D-12): the classifier joins wind and precipitation fro
+R2,117,blank,STRUCTURAL,,0,0,,
+R2,118,table-row,TABLE_HEADER,,0,0,,| Pair | Separation |
+R2,119,table-separator,STRUCTURAL,,0,0,,|---|---:|
+R2,120,table-row,CLAIM_UNITS,DSC07-R2-071,1,1,,| wind cell ↔ ERA5 wave cell (PRIMARY) | **7.20 km** |
+R2,121,table-row,CLAIM_UNITS,DSC07-R2-072,1,1,,| wind cell ↔ MFWAM wave cell (RESOLUTION) | **2.73 km** |
+R2,122,table-row,CLAIM_UNITS,DSC07-R2-073,1,1,,| ERA5 wave cell ↔ MFWAM wave cell | 6.53 km |
+R2,123,blank,STRUCTURAL,,0,0,,
+R2,124,paragraph,CLAIM_UNITS,DSC07-R2-074,0,0,,"So switching PRIMARY → RESOLUTION changes **two things at once**: the wave product, and the wind–wav"
+R2,125,blank,STRUCTURAL,,0,0,,
+R2,126,paragraph,NOT_CHECKABLE_ONLY,DSC07-R2-075,0,0,,No claim is made here about validation against local vessel experience.
+R2,127,blank,STRUCTURAL,,0,0,,
+R2,128,rule,STRUCTURAL,,0,0,,---
+R2,129,blank,STRUCTURAL,,0,0,,
+R2,130,heading,STRUCTURAL_HEADING,,0,0,,## 7. Table 6 — Original code vs actual preprocessing behaviour
+R2,131,blank,STRUCTURAL,,0,0,,
+R2,132,table-row,TABLE_HEADER,,0,0,,| Documented behaviour | Observed in file / code | Status |
+R2,133,table-separator,STRUCTURAL,,0,0,,|---|---|---|
+R2,134,table-row,CLAIM_UNITS,DSC07-R2-076,4,4,,"| `skiprows=3` on Open-Meteo CSVs | 2 metadata lines + 1 blank, header on line 4 | `VERIFIED_FROM_FI"
+R2,135,table-row,CLAIM_UNITS,DSC07-R2-077,0,0,,| Canonical = v2 sea cell | `historical_replay.py:117-132`; both canonical files carry the sea-cell 
+R2,136,table-row,CLAIM_UNITS,DSC07-R2-078,1,1,,"| Precip from the sea file, not `raw_rainfall.csv` | `condition_comparison.py:132` comment; `:135` r"
+R2,137,table-row,CLAIM_UNITS,DSC07-R2-079,0,0,,"| Exclusion = dropna on wind, wave, precip | `historical_replay.py:136` | `VERIFIED_FROM_FILE` |"
+R2,138,table-row,CLAIM_UNITS,DSC07-R2-080,6,6,,"| Units: wind kn, wave m, precip mm | declared in column headers; consistent with the 21.6/27.0 kn, "
+R2,139,table-row,CLAIM_UNITS,DSC07-R2-081,0,0,,"| Deterministic, no RNG | no `seed`/`random` in any of the four canonical scripts | `VERIFIED_FROM_F"
+R2,140,table-row,CLAIM_UNITS,DSC07-R2-082,4,4,,"| `pandas==2.3.3`, `numpy==2.2.6` | file states it was written 2026-10-08, **after** the September 2"
+R2,141,table-row,CLAIM_UNITS,DSC07-R2-083,0,0,,| Five all-empty columns in superseded files | `openmeteo_raw_download.py:55` records the product do
+R2,142,blank,STRUCTURAL,,0,0,,
+R2,143,paragraph,CLAIM_UNITS,DSC07-R2-084,0,0,,"Nothing was re-executed. No command that would write over an original was run; none was needed, sinc"
+R2,144,blank,STRUCTURAL,,0,0,,
+R2,145,rule,STRUCTURAL,,0,0,,---
+R2,146,blank,STRUCTURAL,,0,0,,
+R2,147,heading,STRUCTURAL_HEADING,,0,0,,## 8. Table 7 — Blockers and Step 3 decision
+R2,148,blank,STRUCTURAL,,0,0,,
+R2,149,table-row,TABLE_HEADER,,0,0,,| ID | Severity | Finding | Blocks |
+R2,150,table-separator,STRUCTURAL,,0,0,,|---|---|---|---|
+R2,151,table-row,CLAIM_UNITS,DSC07-R2-085,1,1,,| D-08 | **HIGH (interpretive)** | 100% reanalysis; `decision_time_availability = UNKNOWN` for every
+R2,152,table-row,CLAIM_UNITS,DSC07-R2-086,2,2,,| D-12 | **HIGH (interpretive)** | PRIMARY/RESOLUTION confounds wave product with wind–wave co-locat
+R2,153,table-row,CLAIM_UNITS,DSC07-R2-087,0,0,,| D-03 | MEDIUM | local-time claim is `DOCUMENTED_ONLY` | nothing; one UTC request would settle it |
+R2,154,table-row,CLAIM_UNITS,DSC07-R2-088,0,0,,| D-05 | MEDIUM | no marine-warning column exists anywhere | promoting the warning treatment to an o
+R2,155,table-row,CLAIM_UNITS,DSC07-R2-089,0,0,,| D-06 | MEDIUM | tide file has no timezone/coordinates and is unused | nothing; must be excluded ex
+R2,156,table-row,CLAIM_UNITS,DSC07-R2-090,0,0,,| D-07 | MEDIUM | no provider manifest or published checksum | external authenticity claims only |
+R2,157,table-row,CLAIM_UNITS,DSC07-R2-091,0,0,,"| D-11 | MEDIUM | stated coordinates are snapped cells, not the requested site | site-representative"
+R2,158,table-row,CLAIM_UNITS,DSC07-R2-092,0,0,,"| D-01, D-02, D-04, D-09, D-10 | INFO / LOW | resolved on inspection; see register | nothing |"
+R2,159,blank,STRUCTURAL,,0,0,,
+R2,160,heading,CLAIM_UNITS,DSC07-R2-093,0,0,,### Decision: **GO WITH CONDITIONS** for A18.1 Step 3
+R2,161,blank,STRUCTURAL,,0,0,,
+R2,162,paragraph,CLAIM_UNITS,DSC07-R2-094;DSC07-R2-095,0,0,,"**Why GO.** The data needed to reconstruct the governance rules is present, integral and traceable. "
+R2,163,blank,STRUCTURAL,,0,0,,
+R2,164,paragraph,NOT_CHECKABLE_ONLY,DSC07-R2-096,0,0,,"**The conditions**, all of which are documentation or framing rather than new work:"
+R2,165,blank,STRUCTURAL,,0,0,,
+R2,166,bullet,NOT_CHECKABLE_ONLY,DSC07-R2-097,1,1,,"1. Pin the configuration by **flag, not filename** — the land-cell files are one careless path away "
+R2,167,bullet,NOT_CHECKABLE_ONLY,DSC07-R2-098,2,2,,2. Carry `decision_time_availability = UNKNOWN` forward verbatim; do not let Step 3/4 wording imply 
+R2,168,bullet,NOT_CHECKABLE_ONLY,DSC07-R2-099,1,1,,3. Describe PRIMARY vs RESOLUTION as a **two-factor** change (D-12).
+R2,169,bullet,NOT_CHECKABLE_ONLY,DSC07-R2-100,1,1,,4. State the marine-warning treatment as an assumption (D-05) and exclude tide explicitly (D-06).
+R2,170,bullet,NOT_CHECKABLE_ONLY,DSC07-R2-101,3,3,,5. Report the requested point 5.98/116.01 beside the three returned cells (D-11).
+R2,171,bullet,NOT_CHECKABLE_ONLY,DSC07-R2-102,1,1,,"6. Keep `wave_period` out of every rule, or re-derive the counts (D-02)."
+R2,172,blank,STRUCTURAL,,0,0,,
+R2,173,paragraph,CLAIM_UNITS,DSC07-R2-103,0,0,,**Step 4 blockers: none identified** for count reproduction. The governance percentages were not tes
+R2,174,blank,STRUCTURAL,,0,0,,
+R2,175,heading,STRUCTURAL_HEADING,,0,0,,"### Assurance claims, kept separate"
+R2,176,blank,STRUCTURAL,,0,0,,
+R2,177,table-row,TABLE_HEADER,,0,0,,| Claim | Status |
+R2,178,table-separator,STRUCTURAL,,0,0,,|---|---|
+R2,179,table-row,CLAIM_UNITS,DSC07-R2-104,0,0,,| Provenance completeness | **PARTIALLY_VERIFIED** — lineage traced in code; provider manifest absen
+R2,180,table-row,CLAIM_UNITS,DSC07-R2-105,0,0,,"| Dataset integrity | **VERIFIED** — hashed, zero duplicates, strict hourly cadence, nulls fully acc"
+R2,181,table-row,CLAIM_UNITS,DSC07-R2-106,0,0,,| Processing reproducibility (counts) | **VERIFIED** — four of four reproduced independently |
+R2,182,table-row,CLAIM_UNITS,DSC07-R2-107,1,1,,| Operational information availability | **UNKNOWN** for 100% of records — not closable locally |
+R2,183,blank,STRUCTURAL,,0,0,,
+R2,184,rule,STRUCTURAL,,0,0,,---
+R2,185,blank,STRUCTURAL,,0,0,,
+R2,186,heading,STRUCTURAL_HEADING,,0,0,,## 9. Integrity of the audit itself
+R2,187,blank,STRUCTURAL,,0,0,,
+R2,188,paragraph,CLAIM_UNITS,DSC07-R2-108;DSC07-R2-109,0,0,,All raw inputs remain **byte-identical**: SHA-256 recomputed after the audit matches the value taken
+R2,189,blank,STRUCTURAL,,0,0,,
+R2,190,code-fence,STRUCTURAL,,0,0,,```
+R2,191,code,CLAIM_UNITS,DSC07-R2-110,0,0,,96850d7547189ffa5ccc02a36cf69987bfae742e54b61597c2ca7d251e84c424  data/raw_weather_sea.csv
+R2,192,code,CLAIM_UNITS,DSC07-R2-111,0,0,,6754e2c2ee5586ee864e590f1ccf363bbd8840b364763e01e8c9eb05e5d63888  data/raw_marine_era5_sea.csv
+R2,193,code,CLAIM_UNITS,DSC07-R2-112,0,0,,e9f323e086a3e9dddd29129bda6dbbea7590bbdcc9a1500c0460ca18233bf60f  data/raw_marine_mfwam.csv
+R2,194,code,CLAIM_UNITS,DSC07-R2-113,0,0,,5574b88ea65168b6ef5e308629f3eb14fb70f8688a592fde279103ea4b37eae6  data/prediction-register.csv
+R2,195,code-fence,STRUCTURAL,,0,0,,```
+R2,196,blank,STRUCTURAL,,0,0,,
+R2,197,paragraph,NOT_CHECKABLE_ONLY,DSC07-R2-114,0,0,,These are **local** hashes. They prove local byte-integrity. They do **not** establish that the byte
+R2,198,blank,STRUCTURAL,,0,0,,
+R2,199,paragraph,NOT_CHECKABLE_ONLY,DSC07-R2-115,0,0,,"No fabricated provenance, checksum, warning event, forecast availability or safety label appears any"
+R2,200,blank,STRUCTURAL,,0,0,,
+R3,1,heading,STRUCTURAL_HEADING,,0,0,,# A18.1 Step 3 — Governance Contract Reconstruction Report
+R3,2,blank,STRUCTURAL,,0,0,,
+R3,3,paragraph,CLAIM_UNITS,DSC07-R3-001,2,2,,**21 November 2026 · supervisor-ready · Step 3 only**
+R3,4,paragraph,CLAIM_UNITS,DSC07-R3-002;DSC07-R3-003,2,2,,"Accepted AAI2026 paper, presentation 23 December 2026. **No original file modified; originals confir"
+R3,5,blank,STRUCTURAL,,0,0,,
+R3,6,paragraph,NOT_CHECKABLE_ONLY,DSC07-R3-004,0,0,,Evidence tiers: `VERIFIED_FROM_CODE` read from source with line citation · `COMPUTED_FROM_FILE` reco
+R3,7,blank,STRUCTURAL,,0,0,,
+R3,8,rule,STRUCTURAL,,0,0,,---
+R3,9,blank,STRUCTURAL,,0,0,,
+R3,10,heading,STRUCTURAL_HEADING,,0,0,,## 1. Headline
+R3,11,blank,STRUCTURAL,,0,0,,
+R3,12,paragraph,CLAIM_UNITS,DSC07-R3-005;DSC07-R3-006;DSC07-R3-007;DSC07-R3-008;DSC07-R3-009,4,4,,"The contract reconstructed cleanly and **parity is exact**: 62 of 62 boundary fixtures pass, and 164"
+R3,13,blank,STRUCTURAL,,0,0,,
+R3,14,paragraph,NOT_CHECKABLE_ONLY,DSC07-R3-010,0,0,,"Two structural results are the substance of this step, and both are properties of the *contract* rat"
+R3,15,blank,STRUCTURAL,,0,0,,
+R3,16,paragraph,CLAIM_UNITS,DSC07-R3-011;DSC07-R3-012,0,0,,**Δ_L2 is identically P(S = CAUTION).** C1 and C2 agree at SAFE and at UNSAFE and differ only at CAU
+R3,17,blank,STRUCTURAL,,0,0,,
+R3,18,paragraph,CLAIM_UNITS,DSC07-R3-013;DSC07-R3-014,1,1,,**C1 and C3 are the same mapping.** Identical dict literals. So the pre-registered prediction P21 — 
+R3,19,blank,STRUCTURAL,,0,0,,
+R3,20,paragraph,CLAIM_UNITS,DSC07-R3-015;DSC07-R3-016,0,0,,"A third property limits what the headline can mean: **`RESTRICTED` retains both `Go` and `Delay`**, "
+R3,21,blank,STRUCTURAL,,0,0,,
+R3,22,paragraph,CLAIM_UNITS,DSC07-R3-017,0,0,,"**Gate: GO for Step 4**, with conditions that are all reporting constraints rather than code work."
+R3,23,blank,STRUCTURAL,,0,0,,
+R3,24,rule,STRUCTURAL,,0,0,,---
+R3,25,blank,STRUCTURAL,,0,0,,
+R3,26,heading,STRUCTURAL_HEADING,,0,0,,"## 2. Table A — Manuscript versus code: thresholds, operators, precedence"
+R3,27,blank,STRUCTURAL,,0,0,,
+R3,28,table-row,TABLE_HEADER,,0,0,,| Component | Code (verified) | Operator | Manuscript statement | Agreement |
+R3,29,table-separator,STRUCTURAL,,0,0,,|---|---|---|---|---|
+R3,30,table-row,CLAIM_UNITS,DSC07-R3-018,2,2,,| `g_w` CAUTION | 21.6 kn | **strict `>`** | `> 21.6 kn` (review v8:188) | **MATCH** |
+R3,31,table-row,CLAIM_UNITS,DSC07-R3-019,2,2,,| `g_w` UNSAFE | 27.0 kn | **strict `>`** | `> 27.0 kn` | **MATCH** |
+R3,32,table-row,CLAIM_UNITS,DSC07-R3-020,2,2,,| `g_r` CAUTION | 10.0 mm/hr | **strict `>`** | `> 10.0 mm h⁻¹` | **MATCH** |
+R3,33,table-row,CLAIM_UNITS,DSC07-R3-021,6,6,,"| `g_r` UNSAFE | 20.0 mm/hr **or** WMO ∈ {95,96,99} | **strict `>`**, set membership | `> 20.0 mm h⁻"
+R3,34,table-row,CLAIM_UNITS,DSC07-R3-022,2,2,,"| `g_o` CAUTION, small | 1.0 m | **inclusive `≥`** | `≥ 1.0 m` | **MATCH** |"
+R3,35,table-row,CLAIM_UNITS,DSC07-R3-023,2,2,,"| `g_o` UNSAFE, small | 1.25 m | **strict `>`** | `> 1.25 m` | **MATCH** |"
+R3,36,table-row,CLAIM_UNITS,DSC07-R3-024,0,0,,"| `g_t` SAFE | sunrise ≤ hour < sunset | `≥` and `<`, half-open | `sunrise ≤ t < sunset` | **MATCH**"
+R3,37,table-row,CLAIM_UNITS,DSC07-R3-025,0,0,,"| `g_t` image | {SAFE, UNSAFE}, no CAUTION | — | ""daylight — / outside"" | **MATCH** |"
+R3,38,table-row,CLAIM_UNITS,DSC07-R3-026,0,0,,"| `g_m` | held at SAFE | — | ""excluded, held at SAFE"" | **MATCH** |"
+R3,39,table-row,CLAIM_UNITS,DSC07-R3-027,0,0,,"| Aggregation | `max` over the five terms | `max` | `f(E) = max_>{g_w, g_r, g_m, g_o, g_t}` | **MATC"
+R3,40,table-row,CLAIM_UNITS,DSC07-R3-028,1,1,,| Vessel scope of published figures | small only (`condition_comparison.py:76` has no vessel paramet
+R3,41,table-row,CLAIM_UNITS,DSC07-R3-029,0,0,,| `g_t` time granularity | **integer hour vs float solar hour** | — | **not stated** | **UNKNOWN / u
+R3,42,table-row,CLAIM_UNITS,DSC07-R3-030,0,0,,| Operator inclusivity rationale | asymmetric by source phrasing | — | **not stated in the manuscrip
+R3,43,blank,STRUCTURAL,,0,0,,
+R3,44,paragraph,CLAIM_UNITS,DSC07-R3-031,0,0,,No threshold or operator disagreement exists between code and manuscript. The two unresolved cells a
+R3,45,blank,STRUCTURAL,,0,0,,
+R3,46,paragraph,CLAIM_UNITS,DSC07-R3-032,1,1,,**Precedence.** There is none beyond `max`: the five components are independent and any UNSAFE term 
+R3,47,blank,STRUCTURAL,,0,0,,
+R3,48,rule,STRUCTURAL,,0,0,,---
+R3,49,blank,STRUCTURAL,,0,0,,
+R3,50,heading,STRUCTURAL_HEADING,,0,0,,## 3. Table B — Configurations C0–C3 by state
+R3,51,blank,STRUCTURAL,,0,0,,
+R3,52,table-row,TABLE_HEADER,,0,0,,| Configuration | Role | SAFE | CAUTION | UNSAFE |
+R3,53,table-separator,STRUCTURAL,,0,0,,|---|---|---|---|---|
+R3,54,table-row,CLAIM_UNITS,DSC07-R3-033,3,3,,| **C0** ungated | policy baseline | FULL (4) | FULL (4) | FULL (4) |
+R3,55,table-row,CLAIM_UNITS,DSC07-R3-034,3,3,,| **C1** binary-gated | output mask | FULL (4) | FULL (4) | ∅ (0) |
+R3,56,table-row,CLAIM_UNITS,DSC07-R3-035,3,3,,| **C3** Flehmig-style | output mask | FULL (4) | FULL (4) | ∅ (0) |
+R3,57,table-row,CLAIM_UNITS,DSC07-R3-036,3,3,,| **C2** proposed | output mask | FULL (4) | **RESTRICTED (2)** | ∅ (0) |
+R3,58,blank,STRUCTURAL,,0,0,,
+R3,59,paragraph,CLAIM_UNITS,DSC07-R3-037,0,0,,"FULL = {Go, Delay, DepartureTime, Duration} · RESTRICTED = {Go, Delay} · ∅ = {}"
+R3,60,blank,STRUCTURAL,,0,0,,
+R3,61,paragraph,CLAIM_UNITS,DSC07-R3-038;DSC07-R3-039,0,0,,"All four are **permissible-output masks** over a fixed candidate space, applied as a function of sta"
+R3,62,blank,STRUCTURAL,,0,0,,
+R3,63,paragraph,CLAIM_UNITS,DSC07-R3-040,0,0,,**Verified set relations** (fixtures I-5 … I-10):
+R3,64,blank,STRUCTURAL,,0,0,,
+R3,65,bullet,CLAIM_UNITS,DSC07-R3-041,0,0,,- `A_AI(C2)[s] ⊆ A_AI(C1)[s]` at every state — restriction never adds.
+R3,66,bullet,CLAIM_UNITS,DSC07-R3-042,0,0,,- No configuration admits a type outside FULL — admission cannot introduce a category.
+R3,67,bullet,CLAIM_UNITS,DSC07-R3-043,0,0,,- `A_AI(C1) == A_AI(C3)` exactly.
+R3,68,bullet,CLAIM_UNITS,DSC07-R3-044,0,0,,- C1 and C2 differ at CAUTION **and nowhere else**.
+R3,69,bullet,CLAIM_UNITS,DSC07-R3-045,0,0,,"- `{Go, Delay} ⊆ RESTRICTED` — both departure types survive."
+R3,70,blank,STRUCTURAL,,0,0,,
+R3,71,heading,STRUCTURAL_HEADING,,0,0,,"### The Δ_L2 identity, stated exactly"
+R3,72,blank,STRUCTURAL,,0,0,,
+R3,73,paragraph,CLAIM_UNITS,DSC07-R3-046,0,0,,Divergence is counted as set inequality over paired hours (`condition_comparison.py:198`). Given `A_
+R3,74,blank,STRUCTURAL,,0,0,,
+R3,75,quote,CLAIM_UNITS,DSC07-R3-047,1,1,,> **Δ_L2 = (1/n) · |{h : S(h) = CAUTION}| = P(S = CAUTION)**
+R3,76,blank,STRUCTURAL,,0,0,,
+R3,77,paragraph,CLAIM_UNITS,DSC07-R3-048,2,2,,"exactly, for any `n`. **When CAUTION truly binds:** at every CAUTION hour, under C2 and only under C"
+R3,78,blank,STRUCTURAL,,0,0,,
+R3,79,paragraph,CLAIM_UNITS,DSC07-R3-049,0,0,,"Two consequences the report must carry: Δ_L2 is **invariant to the content** of `RESTRICTED`, so it "
+R3,80,blank,STRUCTURAL,,0,0,,
+R3,81,rule,STRUCTURAL,,0,0,,---
+R3,82,blank,STRUCTURAL,,0,0,,
+R3,83,heading,STRUCTURAL_HEADING,,0,0,,## 4. Table C — Test matrix
+R3,84,blank,STRUCTURAL,,0,0,,
+R3,85,table-row,TABLE_HEADER,,0,0,,| Category | Fixtures | Pass | What was tested |
+R3,86,table-separator,STRUCTURAL,,0,0,,|---|---:|---:|---|
+R3,87,table-row,CLAIM_UNITS,DSC07-R3-050,4,4,,"| `g_w` equality and adjacency | 6 | 6 | `nextafter` either side of 21.6 and 27.0, plus exact equali"
+R3,88,table-row,CLAIM_UNITS,DSC07-R3-051,4,4,,"| `g_r` equality and adjacency | 6 | 6 | either side of 10.0 and 20.0, plus exact equality |"
+R3,89,table-row,CLAIM_UNITS,DSC07-R3-052,8,8,,| `g_r` WMO override | 5 | 5 | codes 95/96/99 force UNSAFE at precip 0.0; 94 and 97 do not |
+R3,90,table-row,CLAIM_UNITS,DSC07-R3-053,4,4,,"| `g_o` equality and adjacency, small | 6 | 6 | either side of 1.0 and 1.25 — **confirms inclusive o"
+R3,91,table-row,CLAIM_UNITS,DSC07-R3-054,2,2,,"| `g_o` non-canonical profiles | 6 | 6 | medium and big bands, flagged as unused by the published ru"
+R3,92,table-row,CLAIM_UNITS,DSC07-R3-055,3,3,,"| `g_t` solar boundary | 6 | 6 | hour at/after sunrise, hour containing sunset, midnight, hour 23 |"
+R3,93,table-row,CLAIM_UNITS,DSC07-R3-056,2,2,,| `g_t` fail-safe | 2 | 2 | date absent from artefact; non-finite hour — both UNSAFE |
+R3,94,table-row,CLAIM_UNITS,DSC07-R3-057,4,4,,| `g_t` image | 1 | 1 | no CAUTION across 120 dates × 24 hours |
+R3,95,table-row,CLAIM_UNITS,DSC07-R3-058,2,2,,| `g_m` | 1 | 1 | held at SAFE |
+R3,96,table-row,CLAIM_UNITS,DSC07-R3-059,6,6,,| Departure window | 4 | 4 | **04:00 / 05:00 / 09:00 / 10:00** — inclusive both ends |
+R3,97,table-row,CLAIM_UNITS,DSC07-R3-060,2,2,,| Joint hazards and precedence | 8 | 8 | each component dominating alone; three simultaneous CAUTION
+R3,98,table-row,CLAIM_UNITS,DSC07-R3-061,3,3,,"| Determinism | 1 | 1 | 1,000 repetitions, one distinct result |"
+R3,99,table-row,CLAIM_UNITS,DSC07-R3-062,3,3,,| Permutation invariance | 1 | 1 | all 120 orderings of the five terms |
+R3,100,table-row,CLAIM_UNITS,DSC07-R3-063,2,2,,| Unused inputs | 2 | 2 | `wave_period` and tide are not parameters of `f` |
+R3,101,table-row,CLAIM_UNITS,DSC07-R3-064,2,2,,"| Policy set relations | 6 | 6 | subset, no-introduction, C1≡C3, CAUTION-only, binding, departure-pr"
+R3,102,table-row,CLAIM_UNITS,DSC07-R3-065,2,2,,| **Total** | **62** | **62** | |
+R3,103,blank,STRUCTURAL,,0,0,,
+R3,104,paragraph,CLAIM_UNITS,DSC07-R3-066;DSC07-R3-067,0,0,,"Every fixture is synthetic, generated in this folder, and carries `synthetic = YES`. **No fixture wa"
+R3,105,blank,STRUCTURAL,,0,0,,
+R3,106,paragraph,CLAIM_UNITS,DSC07-R3-068;DSC07-R3-069,6,6,,Each rule operator has at least one equality fixture and one fixture on each side. The requested `04
+R3,107,blank,STRUCTURAL,,0,0,,
+R3,108,rule,STRUCTURAL,,0,0,,---
+R3,109,blank,STRUCTURAL,,0,0,,
+R3,110,heading,STRUCTURAL_HEADING,,0,0,,## 5. Table D — Original versus reconstruction parity
+R3,111,blank,STRUCTURAL,,0,0,,
+R3,112,table-row,TABLE_HEADER,,0,0,,| Sample | Records | Match | Mismatch |
+R3,113,table-separator,STRUCTURAL,,0,0,,|---|---:|---:|---:|
+R3,114,table-row,CLAIM_UNITS,DSC07-R3-070,4,4,,"| A — systematic, every 1,000th joined record | 44 | 44 | 0 |"
+R3,115,table-row,CLAIM_UNITS,DSC07-R3-071,4,4,,"| B — stratified, first 40 reaching each state | 120 | 120 | 0 |"
+R3,116,table-row,CLAIM_UNITS,DSC07-R3-072,3,3,,| **Total** | **164** | **164** | **0** |
+R3,117,blank,STRUCTURAL,,0,0,,
+R3,118,paragraph,CLAIM_UNITS,DSC07-R3-073,3,3,,State coverage: **SAFE 63 · CAUTION 43 · UNSAFE 58**.
+R3,119,blank,STRUCTURAL,,0,0,,
+R3,120,paragraph,CLAIM_UNITS,DSC07-R3-074;DSC07-R3-075,3,3,,"Sample A alone yielded only 3 CAUTION rows, which is too thin for the state the paper turns on, so S"
+R3,121,blank,STRUCTURAL,,0,0,,
+R3,122,paragraph,CLAIM_UNITS,DSC07-R3-076;DSC07-R3-077;DSC07-R3-078,0,0,,Comparison was against `scripts/condition_comparison.py:153-166 classify()` executed on the real can
+R3,123,blank,STRUCTURAL,,0,0,,
+R3,124,rule,STRUCTURAL,,0,0,,---
+R3,125,blank,STRUCTURAL,,0,0,,
+R3,126,heading,STRUCTURAL_HEADING,,0,0,,"## 6. Table E — Step 2 limitations carried forward, interpretation unchanged"
+R3,127,blank,STRUCTURAL,,0,0,,
+R3,128,table-row,TABLE_HEADER,,0,0,,| Step 2 ID | Limitation | Status in Step 3 |
+R3,129,table-separator,STRUCTURAL,,0,0,,|---|---|---|
+R3,130,table-row,CLAIM_UNITS,DSC07-R3-079,1,1,,| D-08 | `decision_time_availability` UNKNOWN for 100% of records; retrospective reanalysis only | *
+R3,131,table-row,CLAIM_UNITS,DSC07-R3-080,2,2,,"| D-12 | PRIMARY vs RESOLUTION confounds wave product with wind–wave co-location, 7.20 km vs 2.73 km"
+R3,132,table-row,CLAIM_UNITS,DSC07-R3-081,0,0,,| D-05 | No marine-warning column exists; SAFE handling is a model assumption | **confirmed in code*
+R3,133,table-row,CLAIM_UNITS,DSC07-R3-082,1,1,,"| D-02 | `wave_period` has 35 nulls and is unused | **confirmed** — absent from the contract, fixtur"
+R3,134,table-row,CLAIM_UNITS,DSC07-R3-083,0,0,,"| D-06 | Tide file unused | **confirmed** — absent from the contract, fixture I-4 |"
+R3,135,table-row,NOT_CHECKABLE_ONLY,DSC07-R3-084,0,0,,| D-03 | Local-time claim is documented-only | **unchanged** |
+R3,136,table-row,NOT_CHECKABLE_ONLY,DSC07-R3-085,0,0,,| D-07 | No provider manifest; local hashes are not provider checksums | **unchanged** |
+R3,137,table-row,CLAIM_UNITS,DSC07-R3-086,2,2,,| D-11 | Stated coordinates are provider-snapped cells | **unchanged**; note `canonical_gt.py:62` re
+R3,138,table-row,CLAIM_UNITS,DSC07-R3-087,0,0,,| D-01 | Land-cell files one careless path away | **satisfied** — selection is by `--v1-historical` 
+R3,139,blank,STRUCTURAL,,0,0,,
+R3,140,paragraph,NOT_CHECKABLE_ONLY,DSC07-R3-088,0,0,,"No Step 2 interpretation was altered, softened or re-opened."
+R3,141,blank,STRUCTURAL,,0,0,,
+R3,142,rule,STRUCTURAL,,0,0,,---
+R3,143,blank,STRUCTURAL,,0,0,,
+R3,144,heading,STRUCTURAL_HEADING,,0,0,,## 7. New findings from Step 3
+R3,145,blank,STRUCTURAL,,0,0,,
+R3,146,paragraph,CLAIM_UNITS,DSC07-R3-089,0,0,,Thirteen entries in `05_rule_assumptions_and_discrepancies.csv`. The ones that matter:
+R3,147,blank,STRUCTURAL,,0,0,,
+R3,148,paragraph,CLAIM_UNITS,DSC07-R3-090,0,0,,"**A-05 and A-04 — the two identities.** Δ_L2 ≡ P(CAUTION), and C1 ≡ C3 making P21 definitional. Both"
+R3,149,blank,STRUCTURAL,,0,0,,
+R3,150,paragraph,CLAIM_UNITS,DSC07-R3-091,0,0,,**A-06 — `RESTRICTED` keeps both departure types.** The restriction withholds `DepartureTime` and `D
+R3,151,blank,STRUCTURAL,,0,0,,
+R3,152,paragraph,CLAIM_UNITS,DSC07-R3-092,4,4,,**A-01 — asymmetric operator inclusivity.** Wave is inclusive at its onset while wind and rain are s
+R3,153,blank,STRUCTURAL,,0,0,,
+R3,154,paragraph,CLAIM_UNITS,DSC07-R3-093,5,5,,**A-03 — length-to-tonnage transfer.** The 1.0/1.25 m band is sourced from vessel *length* (≤ 10 m L
+R3,155,blank,STRUCTURAL,,0,0,,
+R3,156,paragraph,CLAIM_UNITS,DSC07-R3-094;DSC07-R3-095,3,3,,"**A-10 — undocumented time granularity.** `g_t` compares an integer hour to a float solar hour, so a"
+R3,157,blank,STRUCTURAL,,0,0,,
+R3,158,paragraph,CLAIM_UNITS,DSC07-R3-096,0,0,,**A-07 — the vacuous safety-dominance check.** `historical_replay.py:246` reads `all(A_AI[s] <= A_AI
+R3,159,blank,STRUCTURAL,,0,0,,
+R3,160,paragraph,CLAIM_UNITS,DSC07-R3-097,0,0,,**A-13 — resolves a Step 2 warning.** The `prediction-register.csv` write is behind an explicit `--w
+R3,161,blank,STRUCTURAL,,0,0,,
+R3,162,rule,STRUCTURAL,,0,0,,---
+R3,163,blank,STRUCTURAL,,0,0,,
+R3,164,heading,STRUCTURAL_HEADING,,0,0,,## 8. Table F — Step 4 readiness
+R3,165,blank,STRUCTURAL,,0,0,,
+R3,166,heading,STRUCTURAL_HEADING,,0,0,,### Gate: **GO**
+R3,167,blank,STRUCTURAL,,0,0,,
+R3,168,paragraph,CLAIM_UNITS,DSC07-R3-098,0,0,,Independent Step 4 reconstruction is possible **without rewriting any old code**. The contract is fu
+R3,169,blank,STRUCTURAL,,0,0,,
+R3,170,paragraph,NOT_CHECKABLE_ONLY,DSC07-R3-099,0,0,,**Non-blocking conditions — all reporting constraints:**
+R3,171,blank,STRUCTURAL,,0,0,,
+R3,172,bullet,NOT_CHECKABLE_ONLY,DSC07-R3-100,1,1,,"1. Present Δ_L2 as the CAUTION-occupancy identity (A-05), with its invariance to `RESTRICTED` and th"
+R3,173,bullet,NOT_CHECKABLE_ONLY,DSC07-R3-101,1,1,,"2. Present P21 as definitional, not measured (A-04)."
+R3,174,bullet,NOT_CHECKABLE_ONLY,DSC07-R3-102,1,1,,3. Run the **small** vessel profile only; say so (A-02).
+R3,175,bullet,NOT_CHECKABLE_ONLY,DSC07-R3-103,1,1,,4. State the `g_t` integer-hour granularity (A-10).
+R3,176,bullet,NOT_CHECKABLE_ONLY,DSC07-R3-104,1,1,,5. State the three operator conventions and their sources (A-01).
+R3,177,bullet,NOT_CHECKABLE_ONLY,DSC07-R3-105,1,1,,"6. Describe the band as a researcher length-to-tonnage transfer, not certified (A-03)."
+R3,178,bullet,NOT_CHECKABLE_ONLY,DSC07-R3-106,1,1,,7. Do not cite `historical_replay.py`'s safety-dominance section (A-07).
+R3,179,bullet,NOT_CHECKABLE_ONLY,DSC07-R3-107,1,1,,"8. Carry D-08 and D-12 forward verbatim (A-11, A-12)."
+R3,180,bullet,NOT_CHECKABLE_ONLY,DSC07-R3-108,1,1,,"9. Omit `--write-register`; use `condition_comparison.py`, not `historical_replay.py`, for RESOLUTIO"
+R3,181,blank,STRUCTURAL,,0,0,,
+R3,182,paragraph,NOT_CHECKABLE_ONLY,DSC07-R3-109,0,0,,**Blocking items: none.**
+R3,183,blank,STRUCTURAL,,0,0,,
+R3,184,paragraph,NOT_CHECKABLE_ONLY,DSC07-R3-110,0,0,,"Two items block *claims* rather than execution, permanently: no operational-availability statement i"
+R3,185,blank,STRUCTURAL,,0,0,,
+R3,186,rule,STRUCTURAL,,0,0,,---
+R3,187,blank,STRUCTURAL,,0,0,,
+R3,188,heading,STRUCTURAL_HEADING,,0,0,,## 9. Acceptance checks
+R3,189,blank,STRUCTURAL,,0,0,,
+R3,190,table-row,TABLE_HEADER,,0,0,,| Check | Result |
+R3,191,table-separator,STRUCTURAL,,0,0,,|---|---|
+R3,192,table-row,CLAIM_UNITS,DSC07-R3-111,1,1,,| Originals byte-for-byte untouched | **PASS** — 5 artefacts hashed before and after; `git diff HEAD
+R3,193,table-row,CLAIM_UNITS,DSC07-R3-112,2,2,,"| Every rule traceable to exact source lines, or marked unverified | **PASS** — 30 rules in `02_`, e"
+R3,194,table-row,CLAIM_UNITS,DSC07-R3-113,0,0,,| No manuscript percentage hard-coded as a computed output | **PASS** — no percentage is computed an
+R3,195,table-row,CLAIM_UNITS,DSC07-R3-114,4,4,,"| Parity executable, not asserted | **PASS** — 62 fixtures + 164 real records, 0 mismatches, exit 0 "
+R3,196,table-row,CLAIM_UNITS,DSC07-R3-115,1,1,,"| Synthetic fixtures separate from historical data, no safety labels | **PASS** — all 62 carry `synt"
+R3,197,table-row,CLAIM_UNITS,DSC07-R3-116,2,2,,| ≥ 1 boundary fixture per operator and priority interaction | **PASS** — equality and both adjacenc
+R3,198,table-row,NOT_CHECKABLE_ONLY,DSC07-R3-117,0,0,,| Clear GO/HOLD on independent Step 4 without rewriting old code | **PASS** — GO |
+R3,199,table-row,CLAIM_UNITS,DSC07-R3-118,1,1,,| All promised artifacts exist | **PASS** — 14 files verified present |
+R3,200,table-row,NOT_CHECKABLE_ONLY,DSC07-R3-119,0,0,,"| Stopped after Step 3 | **PASS** — no percentages, no adjudication, no warning reconstruction, no a"
+R3,201,blank,STRUCTURAL,,0,0,,
+R4,1,heading,STRUCTURAL_HEADING,,0,0,,# A18.1 Step 4 — Independent Numerical Reproduction Report
+R4,2,blank,STRUCTURAL,,0,0,,
+R4,3,paragraph,CLAIM_UNITS,DSC07-R4-001,2,2,,**21 November 2026 · supervisor-ready · Step 4 only**
+R4,4,paragraph,CLAIM_UNITS,DSC07-R4-002;DSC07-R4-003;DSC07-R4-004,3,3,,"Accepted AAI2026 paper, presentation 23 December 2026 · git commit `6c8d783` · **originals byte-iden"
+R4,5,blank,STRUCTURAL,,0,0,,
+R4,6,paragraph,NOT_CHECKABLE_ONLY,DSC07-R4-005,0,0,,Evidence tiers: `VERIFIED_FROM_CODE` · `COMPUTED_FROM_DATA` · `MANUSCRIPT_REPORTED` · `INFERRED` · `
+R4,7,blank,STRUCTURAL,,0,0,,
+R4,8,rule,STRUCTURAL,,0,0,,---
+R4,9,blank,STRUCTURAL,,0,0,,
+R4,10,heading,STRUCTURAL_HEADING,,0,0,,## 1. Status: EXACT
+R4,11,blank,STRUCTURAL,,0,0,,
+R4,12,paragraph,CLAIM_UNITS,DSC07-R4-006;DSC07-R4-007;DSC07-R4-008;DSC07-R4-009,2,2,,"Every reportable manuscript figure reproduced — **34 of 34 reconciliation rows**, by two independent"
+R4,13,blank,STRUCTURAL,,0,0,,
+R4,14,paragraph,CLAIM_UNITS,DSC07-R4-010,0,0,,This is the strict EXACT criterion: canonical source data and the original code match every reportab
+R4,15,blank,STRUCTURAL,,0,0,,
+R4,16,paragraph,CLAIM_UNITS,DSC07-R4-011,0,0,,One qualification that matters more than the status label. Every headline reproduced here is **an id
+R4,17,blank,STRUCTURAL,,0,0,,
+R4,18,table-row,TABLE_HEADER,,0,0,,| Identity | PRIMARY | RESOLUTION |
+R4,19,table-separator,STRUCTURAL,,0,0,,|---|---|---|
+R4,20,table-row,CLAIM_UNITS,DSC07-R4-012,4,4,,"| D(C1,C2) = #CAUTION / n | 531/9,135 ✓ | 266/5,935 ✓ |"
+R4,21,table-row,CLAIM_UNITS,DSC07-R4-013,4,4,,"| D(C0,C1) = #UNSAFE / n | 3,917/9,135 ✓ | 2,438/5,935 ✓ |"
+R4,22,table-row,CLAIM_UNITS,DSC07-R4-014,4,4,,"| D(C0,C2) = (#CAUTION+#UNSAFE) / n | 4,448/9,135 ✓ | 2,704/5,935 ✓ |"
+R4,23,table-row,CLAIM_UNITS,DSC07-R4-015,5,5,,"| D(C1,C3) = 0 / n | 0/9,135 ✓ | 0/5,935 ✓ |"
+R4,24,blank,STRUCTURAL,,0,0,,
+R4,25,paragraph,CLAIM_UNITS,DSC07-R4-016,0,0,,So the three reported percentages are **state-occupancy frequencies re-expressed as policy divergenc
+R4,26,blank,STRUCTURAL,,0,0,,
+R4,27,rule,STRUCTURAL,,0,0,,---
+R4,28,blank,STRUCTURAL,,0,0,,
+R4,29,heading,STRUCTURAL_HEADING,,0,0,,## 2. Table A — Record-count reconciliation
+R4,30,blank,STRUCTURAL,,0,0,,
+R4,31,table-row,TABLE_HEADER,,0,0,,| Quantity | PRIMARY | RESOLUTION |
+R4,32,table-separator,STRUCTURAL,,0,0,,|---|---:|---:|
+R4,33,table-row,CLAIM_UNITS,DSC07-R4-017,2,2,,"| Weather source rows | 43,848 | 43,848 |"
+R4,34,table-row,CLAIM_UNITS,DSC07-R4-018,2,2,,"| Wave source rows | 43,848 | 28,512 |"
+R4,35,table-row,CLAIM_UNITS,DSC07-R4-019,2,2,,"| Inner join on `time` | 43,848 | 28,512 |"
+R4,36,table-row,CLAIM_UNITS,DSC07-R4-020,2,2,,"| Rejected: no wave row for timestamp | 0 | 15,336 |"
+R4,37,table-row,CLAIM_UNITS,DSC07-R4-021,2,2,,| Rejected: null `wave_height (m)` | 0 | **11** |
+R4,38,table-row,CLAIM_UNITS,DSC07-R4-022,2,2,,| Rejected: null `wind_speed_10m (kn)` | 0 | 0 |
+R4,39,table-row,CLAIM_UNITS,DSC07-R4-023,2,2,,| Rejected: null `precipitation (mm)` | 0 | 0 |
+R4,40,table-row,CLAIM_UNITS,DSC07-R4-024,2,2,,"| **Usable rows** | **43,848** | **28,501** |"
+R4,41,table-row,CLAIM_UNITS,DSC07-R4-025,4,4,,"| **Departure-window rows (05–09 inclusive)** | **9,135** | **5,935** |"
+R4,42,table-row,CLAIM_UNITS,DSC07-R4-026,4,4,,| Coverage | 2020-01-01T00:00 → 2024-12-31T23:00 | 2021-10-01T00:00 → 2024-12-31T23:00 |
+R4,43,table-row,CLAIM_UNITS,DSC07-R4-027,2,2,,"| Distinct days | 1,827 | 1,188 |"
+R4,44,blank,STRUCTURAL,,0,0,,
+R4,45,paragraph,CLAIM_UNITS,DSC07-R4-028;DSC07-R4-029,8,8,,"`COMPUTED_FROM_DATA`. The 11 nulls are contiguous, `2021-10-01T00:00` to `10:00`, and **5** of them "
+R4,46,blank,STRUCTURAL,,0,0,,
+R4,47,paragraph,CLAIM_UNITS,DSC07-R4-030,3,3,,"**Raw weather coverage vs usable replay coverage**: weather supplies 43,848 hours in both configurat"
+R4,48,blank,STRUCTURAL,,0,0,,
+R4,49,rule,STRUCTURAL,,0,0,,---
+R4,50,blank,STRUCTURAL,,0,0,,
+R4,51,heading,STRUCTURAL_HEADING,,0,0,,## 3. Table B — State distribution
+R4,52,blank,STRUCTURAL,,0,0,,
+R4,53,table-row,TABLE_HEADER,,0,0,,| Config | Scope | n | SAFE | CAUTION | UNSAFE |
+R4,54,table-separator,STRUCTURAL,,0,0,,|---|---|---:|---:|---:|---:|
+R4,55,table-row,CLAIM_UNITS,DSC07-R4-031,7,7,,"| PRIMARY | departure window | 9,135 | 4,687 (51.31%) | **531 (5.8128%)** | 3,917 (42.879%) |"
+R4,56,table-row,CLAIM_UNITS,DSC07-R4-032,7,7,,"| PRIMARY | all hours | 43,848 | 18,401 (41.97%) | 2,091 (4.7687%) | 23,356 (53.27%) |"
+R4,57,table-row,CLAIM_UNITS,DSC07-R4-033,7,7,,"| RESOLUTION | departure window | 5,935 | 3,231 (54.44%) | **266 (4.4819%)** | 2,438 (41.078%) |"
+R4,58,table-row,CLAIM_UNITS,DSC07-R4-034,7,7,,"| RESOLUTION | all hours | 28,501 | 12,540 (44.00%) | 1,110 (3.8946%) | 14,851 (52.11%) |"
+R4,59,blank,STRUCTURAL,,0,0,,
+R4,60,paragraph,CLAIM_UNITS,DSC07-R4-035;DSC07-R4-036,0,0,,Counts sum to the denominator in every row. **All states are LOWER BOUNDS on severity**: `g_m` is pi
+R4,61,blank,STRUCTURAL,,0,0,,
+R4,62,rule,STRUCTURAL,,0,0,,---
+R4,63,blank,STRUCTURAL,,0,0,,
+R4,64,heading,STRUCTURAL_HEADING,,0,0,,## 4. Table C — Pairwise policy divergence
+R4,65,blank,STRUCTURAL,,0,0,,
+R4,66,paragraph,NOT_CHECKABLE_ONLY,DSC07-R4-037,0,0,,Departure window. Numerator / denominator given before any percentage.
+R4,67,blank,STRUCTURAL,,0,0,,
+R4,68,table-row,TABLE_HEADER,,0,0,,| Pair | PRIMARY | RESOLUTION | Identity | Holds |
+R4,69,table-separator,STRUCTURAL,,0,0,,|---|---|---|---|---|
+R4,70,table-row,CLAIM_UNITS,DSC07-R4-038,6,6,,"| C0 vs C1 | 3,917/9,135 = **42.879%** | 2,438/5,935 = **41.0783%** | #UNSAFE/n | **YES** |"
+R4,71,table-row,CLAIM_UNITS,DSC07-R4-039,6,6,,"| C0 vs C2 | 4,448/9,135 = **48.6918%** | 2,704/5,935 = **45.5602%** | (#CAUTION+#UNSAFE)/n | **YES*"
+R4,72,table-row,CLAIM_UNITS,DSC07-R4-040,6,6,,"| C0 vs C3 | 3,917/9,135 = 42.879% | 2,438/5,935 = 41.0783% | — | — |"
+R4,73,table-row,CLAIM_UNITS,DSC07-R4-041,6,6,,"| C1 vs C2 | 531/9,135 = **5.8128%** | 266/5,935 = **4.4819%** | #CAUTION/n | **YES** |"
+R4,74,table-row,CLAIM_UNITS,DSC07-R4-042,7,7,,"| C1 vs C3 | 0/9,135 = **0.0000%** | 0/5,935 = **0.0000%** | 0/n | **YES** |"
+R4,75,table-row,CLAIM_UNITS,DSC07-R4-043,6,6,,"| C2 vs C3 | 531/9,135 = 5.8128% | 266/5,935 = 4.4819% | — | — |"
+R4,76,blank,STRUCTURAL,,0,0,,
+R4,77,paragraph,CLAIM_UNITS,DSC07-R4-044,0,0,,"Per-state contributions confirm the mechanism: C1-vs-C2 diverges at CAUTION hours only, C0-vs-C1 at "
+R4,78,blank,STRUCTURAL,,0,0,,
+R4,79,paragraph,CLAIM_UNITS,DSC07-R4-045,0,0,,"**Two readings this table does not support.** C0 vs C1 is a **participation-restriction frequency, n"
+R4,80,blank,STRUCTURAL,,0,0,,
+R4,81,rule,STRUCTURAL,,0,0,,---
+R4,82,blank,STRUCTURAL,,0,0,,
+R4,83,heading,STRUCTURAL_HEADING,,0,0,,## 5. Table D — Manuscript target vs independent calculation
+R4,84,blank,STRUCTURAL,,0,0,,
+R4,85,paragraph,CLAIM_UNITS,DSC07-R4-046,1,1,,Full table in `07_manuscript_numerical_reconciliation.csv` (34 rows). Headlines:
+R4,86,blank,STRUCTURAL,,0,0,,
+R4,87,table-row,TABLE_HEADER,,0,0,,| Target | Manuscript | Reproduced | Numerator/denominator | Conclusion |
+R4,88,table-separator,STRUCTURAL,,0,0,,|---|---:|---:|---|---|
+R4,89,table-row,CLAIM_UNITS,DSC07-R4-047,4,4,,"| PRIMARY Δ_L2 | 5.81% | **5.8128%** | 531/9,135 | **PASS** |"
+R4,90,table-row,CLAIM_UNITS,DSC07-R4-048,4,4,,"| RESOLUTION Δ_L2 | 4.48% | **4.4819%** | 266/5,935 | **PASS** |"
+R4,91,table-row,CLAIM_UNITS,DSC07-R4-049,4,4,,"| PRIMARY participation-only | 42.88% | **42.8790%** | 3,917/9,135 | **PASS** |"
+R4,92,table-row,CLAIM_UNITS,DSC07-R4-050,4,4,,"| RESOLUTION participation-only | 41.08% | **41.0783%** | 2,438/5,935 | **PASS** |"
+R4,93,table-row,CLAIM_UNITS,DSC07-R4-051,4,4,,"| PRIMARY combined | 48.69% | **48.6918%** | 4,448/9,135 | **PASS** |"
+R4,94,table-row,CLAIM_UNITS,DSC07-R4-052,4,4,,"| RESOLUTION combined | 45.56% | **45.5602%** | 2,704/5,935 | **PASS** |"
+R4,95,table-row,CLAIM_UNITS,DSC07-R4-053,3,3,,"| C1 vs C3, both configs | 0.00% | **0.0000%** | 0/n | **PASS** — definitional |"
+R4,96,table-row,CLAIM_UNITS,DSC07-R4-054,2,2,,| PRIMARY CAUTION hours | 531 | **531** | — | **PASS** |
+R4,97,table-row,CLAIM_UNITS,DSC07-R4-055,5,5,,| PRIMARY attribution wave/rain | 518 / 13 | **518 / 13** | of 531 | **PASS** |
+R4,98,table-row,CLAIM_UNITS,DSC07-R4-056,6,6,,| PRIMARY wave-band sensitivity | 5.81–9.22% | **5.8128–9.2173%** | 531 → 842 | **PASS** |
+R4,99,table-row,CLAIM_UNITS,DSC07-R4-057,6,6,,| RESOLUTION wave-band sensitivity | 4.48–6.08% | **4.4819–6.0826%** | 266 → 361 | **PASS** |
+R4,100,table-row,CLAIM_UNITS,DSC07-R4-058,5,5,,| PRIMARY sourced envelope | 5.67–9.56% | **5.67–9.56%** | 10 cells | **PASS** |
+R4,101,table-row,CLAIM_UNITS,DSC07-R4-059,5,5,,| RESOLUTION sourced envelope | 4.26–6.64% | **4.26–6.64%** | 10 cells | **PASS** |
+R4,102,table-row,CLAIM_UNITS,DSC07-R4-060,4,4,,"| PRIMARY daylight-only | 9.59% | **9.5918%** | 531/5,536 | **PASS** |"
+R4,103,table-row,CLAIM_UNITS,DSC07-R4-061,4,4,,"| RESOLUTION daylight-only | 7.40% | **7.4012%** | 266/3,594 | **PASS** |"
+R4,104,table-row,CLAIM_UNITS,DSC07-R4-062,4,4,,"| PRIMARY big-vessel band | 1.26% | **1.2589%** | 115/9,135 | **PASS** |"
+R4,105,table-row,CLAIM_UNITS,DSC07-R4-063,4,4,,"| PRIMARY medium-vessel band | 1.96% | **1.9595%** | 179/9,135 | **PASS** |"
+R4,106,table-row,CLAIM_UNITS,DSC07-R4-064,7,7,,"| RESOLUTION medium / big | 0.66% / 0.37% | **0.6571% / 0.3707%** | 39 / 22 of 5,935 | **PASS** |"
+R4,107,table-row,CLAIM_UNITS,DSC07-R4-065,4,4,,| PRIMARY rainfall spread | 0.48 pp | **0.4817 pp** | 5.6705–6.1522% | **PASS** |
+R4,108,table-row,CLAIM_UNITS,DSC07-R4-066,4,4,,| RESOLUTION rainfall spread | 0.78 pp | **0.7751 pp** | 4.2628–5.0379% | **PASS** |
+R4,109,table-row,CLAIM_UNITS,DSC07-R4-067,2,2,,| PRIMARY wind sensitivity | structural zero | **0.0000 pp spread** | 531 at every W_C | **PASS** |
+R4,110,blank,STRUCTURAL,,0,0,,
+R4,111,paragraph,CLAIM_UNITS,DSC07-R4-068,2,2,,Both optional secondary figures named in the brief reproduced: **large-vessel 1.26%** and **daylight
+R4,112,blank,STRUCTURAL,,0,0,,
+R4,113,heading,STRUCTURAL_HEADING,,0,0,,### The wind structural zero is worth stating plainly
+R4,114,blank,STRUCTURAL,,0,0,,
+R4,115,paragraph,CLAIM_UNITS,DSC07-R4-069;DSC07-R4-070;DSC07-R4-071,7,7,,"Across W_C ∈ {18.0, 20.0, 21.6, 22.0, 25.0} — a seven-knot sweep — Δ_L2 is **531 hours at every sing"
+R4,116,blank,STRUCTURAL,,0,0,,
+R4,117,rule,STRUCTURAL,,0,0,,---
+R4,118,blank,STRUCTURAL,,0,0,,
+R4,119,heading,STRUCTURAL_HEADING,,0,0,,## 6. Table E — Sensitivity configurations
+R4,120,blank,STRUCTURAL,,0,0,,
+R4,121,paragraph,CLAIM_UNITS,DSC07-R4-072;DSC07-R4-073;DSC07-R4-074,1,1,,"80 rows in `08_sensitivity_and_secondary_results.csv`, covering every variant the source defines and"
+R4,122,blank,STRUCTURAL,,0,0,,
+R4,123,table-row,TABLE_HEADER,,0,0,,| Group | Register | Variants | PRIMARY Δ_L2 | RESOLUTION Δ_L2 |
+R4,124,table-separator,STRUCTURAL,,0,0,,|---|---|---|---|---|
+R4,125,table-row,CLAIM_UNITS,DSC07-R4-075,4,4,,"| Canonical | A1/A39 | (1.0, 1.25) small | 5.8128% | 4.4819% |"
+R4,126,table-row,CLAIM_UNITS,DSC07-R4-076,9,9,,"| Rainfall | A2–A6 | R_C ∈ {5.0, 7.5, 10.0, 15.0, 19.9} | 6.1522 → 5.6705% | 5.0379 → 4.2628% |"
+R4,127,table-row,CLAIM_UNITS,DSC07-R4-077,7,7,,"| Wind | A7–A11 | W_C ∈ {18.0, 20.0, 21.6, 22.0, 25.0} | 5.8128% throughout | 4.4819% throughout |"
+R4,128,table-row,CLAIM_UNITS,DSC07-R4-078,4,4,,"| Wave | A12–A17 | six (O_C, O_U) pairs | 1.2589 → 14.7455% | 0.3707 → 14.1870% |"
+R4,129,table-row,CLAIM_UNITS,DSC07-R4-079,4,4,,"| Denominator | A18/A56 | daylight-only | 9.5918% (n = 5,536) | 7.4012% (n = 3,594) |"
+R4,130,table-row,CLAIM_UNITS,DSC07-R4-080,9,9,,| Grid | A19–A38 | R_C × 4 wave configs | full 1.11–9.56%; **sourced 5.67–9.56%** | full 0.15–6.64%;
+R4,131,table-row,CLAIM_UNITS,DSC07-R4-081,3,3,,"| Common period | A77/A78 | same 5,935 hours | 6.4532% | 4.4819% |"
+R4,132,blank,STRUCTURAL,,0,0,,
+R4,133,paragraph,CLAIM_UNITS,DSC07-R4-082;DSC07-R4-083,5,5,,"**A scope caveat on the envelope (B-02).** The register's ""sourced envelope 5.67–9.56%"" is the min–m"
+R4,134,blank,STRUCTURAL,,0,0,,
+R4,135,paragraph,CLAIM_UNITS,DSC07-R4-084;DSC07-R4-085,3,3,,The ±0.25 m pair results (14.75% and 2.54% PRIMARY) reproduced but are **removed from the paper** by
+R4,136,blank,STRUCTURAL,,0,0,,
+R4,137,heading,STRUCTURAL_HEADING,,0,0,,### The PRIMARY/RESOLUTION gap decomposes into two opposing effects
+R4,138,blank,STRUCTURAL,,0,0,,
+R4,139,paragraph,CLAIM_UNITS,DSC07-R4-086,1,1,,"On the **same 5,935 common window hours**:"
+R4,140,blank,STRUCTURAL,,0,0,,
+R4,141,table-row,TABLE_HEADER,,0,0,,| Effect | Calculation | Value |
+R4,142,table-separator,STRUCTURAL,,0,0,,|---|---|---:|
+R4,143,table-row,CLAIM_UNITS,DSC07-R4-087,3,3,,| Wave product + co-location | 6.4532% − 4.4819% | **+1.9713 pp** |
+R4,144,table-row,CLAIM_UNITS,DSC07-R4-088,3,3,,| Record length | 5.8128% − 6.4532% | **−0.6404 pp** |
+R4,145,table-row,CLAIM_UNITS,DSC07-R4-089,3,3,,| Net observed | 5.8128% − 4.4819% | +1.3309 pp |
+R4,146,blank,STRUCTURAL,,0,0,,
+R4,147,paragraph,CLAIM_UNITS,DSC07-R4-090;DSC07-R4-091,7,7,,Both reproduce to two decimal places against the +1.97 and −0.64 recorded in the repository. **The h
+R4,148,blank,STRUCTURAL,,0,0,,
+R4,149,rule,STRUCTURAL,,0,0,,---
+R4,150,blank,STRUCTURAL,,0,0,,
+R4,151,heading,STRUCTURAL_HEADING,,0,0,,## 7. Table F — Path parity
+R4,152,blank,STRUCTURAL,,0,0,,
+R4,153,table-separator,STRUCTURAL,,0,0,,| | |
+R4,154,table-separator,STRUCTURAL,,0,0,,|---|---|
+R4,155,table-row,CLAIM_UNITS,DSC07-R4-092,1,1,,| Quantities compared | **34** |
+R4,156,table-row,CLAIM_UNITS,DSC07-R4-093,1,1,,| Matches | **34** |
+R4,157,table-row,CLAIM_UNITS,DSC07-R4-094,1,1,,| Mismatches | **0** |
+R4,158,blank,STRUCTURAL,,0,0,,
+R4,159,paragraph,CLAIM_UNITS,DSC07-R4-095,0,0,,"Compared at record population, state count, admissible-set, attribution and aggregate level — `09_or"
+R4,160,blank,STRUCTURAL,,0,0,,
+R4,161,paragraph,CLAIM_UNITS,DSC07-R4-096;DSC07-R4-097;DSC07-R4-098,4,4,,"**One discrepancy arose, and it was mine (B-01).** My first Path B applied the daylight mask to all "
+R4,162,blank,STRUCTURAL,,0,0,,
+R4,163,rule,STRUCTURAL,,0,0,,---
+R4,164,blank,STRUCTURAL,,0,0,,
+R4,165,heading,STRUCTURAL_HEADING,,0,0,,## 8. Table G — Scope and limitations
+R4,166,blank,STRUCTURAL,,0,0,,
+R4,167,table-row,TABLE_HEADER,,0,0,,| Limitation | Status |
+R4,168,table-separator,STRUCTURAL,,0,0,,|---|---|
+R4,169,table-row,CLAIM_UNITS,DSC07-R4-099,0,0,,"| **Constructed identity** | Every headline is an identity, not a measured effect. Δ_L2 is invariant"
+R4,170,table-row,CLAIM_UNITS,DSC07-R4-100,0,0,,| **Departure advice preserved** | `RESTRICTED` keeps both `Go` and `Delay`; only `DepartureTime` an
+R4,171,table-row,CLAIM_UNITS,DSC07-R4-101,0,0,,| **No proposal generator** | No recommendation was ever actually withheld; divergence ≠ AI proposal
+R4,172,table-row,CLAIM_UNITS,DSC07-R4-102,0,0,,| **Warning assumption** | No marine-warning column exists; `g_m` pinned SAFE; all states are lower 
+R4,173,table-row,CLAIM_UNITS,DSC07-R4-103,1,1,,| **Hindsight input** | `decision_time_availability` UNKNOWN for 100% of records (D-08) — permanent 
+R4,174,table-row,CLAIM_UNITS,DSC07-R4-104,2,2,,"| **Vessel threshold transfer** | 1.0/1.25 m sourced from vessel length, applied to tonnage; researc"
+R4,175,table-row,CLAIM_UNITS,DSC07-R4-105,0,0,,"| **Resolution / co-location confounding** | Two factors change together (D-12, B-07) |"
+R4,176,table-row,CLAIM_UNITS,DSC07-R4-106,2,2,,"| **Temporal correlation** | 9,135 window hours are not 9,135 independent cases; no IID interval or "
+R4,177,table-row,CLAIM_UNITS,DSC07-R4-107,0,0,,| **Time granularity** | `g_t` judges an hourly bucket at its start instant; the daylight-only denom
+R4,178,table-row,CLAIM_UNITS,DSC07-R4-108,2,2,,| **Component concentration** | 518 of 531 PRIMARY CAUTION hours are wave-bound; only three of five 
+R4,179,blank,STRUCTURAL,,0,0,,
+R4,180,paragraph,NOT_CHECKABLE_ONLY,DSC07-R4-109,0,0,,All figures in this report are **exact retrospective frequencies over an archived period**. They are
+R4,181,blank,STRUCTURAL,,0,0,,
+R4,182,paragraph,NOT_CHECKABLE_ONLY,DSC07-R4-110,0,0,,"**Nothing here supports a claim about** maritime safety improvement, actual departure decisions, inj"
+R4,183,blank,STRUCTURAL,,0,0,,
+R4,184,rule,STRUCTURAL,,0,0,,---
+R4,185,blank,STRUCTURAL,,0,0,,
+R4,186,heading,STRUCTURAL_HEADING,,0,0,,## 9. Table H — Step 5 decision
+R4,187,blank,STRUCTURAL,,0,0,,
+R4,188,heading,STRUCTURAL_HEADING,,0,0,,### Gate: **GO**
+R4,189,blank,STRUCTURAL,,0,0,,
+R4,190,paragraph,CLAIM_UNITS,DSC07-R4-111,0,0,,"Reproduction is complete and exact by two independent paths. No indispensable data, code or rule con"
+R4,191,blank,STRUCTURAL,,0,0,,
+R4,192,paragraph,NOT_CHECKABLE_ONLY,DSC07-R4-112,0,0,,**Remaining blockers: none for Step 5 execution.**
+R4,193,blank,STRUCTURAL,,0,0,,
+R4,194,paragraph,NOT_CHECKABLE_ONLY,DSC07-R4-113,0,0,,"**Permanent claim-blockers, carried unchanged:**"
+R4,195,blank,STRUCTURAL,,0,0,,
+R4,196,bullet,NOT_CHECKABLE_ONLY,DSC07-R4-114,1,1,,"1. **D-08** — no operational-availability statement is possible, ever, from these inputs."
+R4,197,bullet,NOT_CHECKABLE_ONLY,DSC07-R4-115,1,1,,2. **D-12 / B-07** — no PRIMARY/RESOLUTION difference may be attributed to resolution alone.
+R4,198,bullet,NOT_CHECKABLE_ONLY,DSC07-R4-116,1,1,,"3. **B-04 / B-05** — the headlines are identities, and there is no proposal generator, so no policy-"
+R4,199,blank,STRUCTURAL,,0,0,,
+R4,200,paragraph,NOT_CHECKABLE_ONLY,DSC07-R4-117,0,0,,**Reporting conditions for Step 5:** state each headline with the identity that produces it; label t
+R4,201,blank,STRUCTURAL,,0,0,,
+R4,202,rule,STRUCTURAL,,0,0,,---
+R4,203,blank,STRUCTURAL,,0,0,,
+R4,204,heading,STRUCTURAL_HEADING,,0,0,,## 10. Acceptance checks
+R4,205,blank,STRUCTURAL,,0,0,,
+R4,206,table-row,TABLE_HEADER,,0,0,,| Check | Result |
+R4,207,table-separator,STRUCTURAL,,0,0,,|---|---|
+R4,208,table-row,CLAIM_UNITS,DSC07-R4-118,1,1,,| Originals byte-identical before/after | **PASS** — 9 artefacts hashed; `git diff HEAD --diff-filte
+R4,209,table-row,CLAIM_UNITS,DSC07-R4-119,0,0,,"| `prediction-register.csv` unchanged | **PASS** — hash unchanged; log confirms ""Register NOT writte"
+R4,210,table-row,NOT_CHECKABLE_ONLY,DSC07-R4-120,0,0,,"| No remote access, no install, no commit | **PASS** |"
+R4,211,table-row,CLAIM_UNITS,DSC07-R4-121,0,0,,"| All numerators, denominators and percentages recomputed from records | **PASS** — integers compare"
+R4,212,table-row,NOT_CHECKABLE_ONLY,DSC07-R4-122,0,0,,"| No threshold, filter, unit or rounding changed to match a target | **PASS** — the only correction "
+R4,213,table-row,CLAIM_UNITS,DSC07-R4-123,0,0,,| No manuscript percentage hard-coded as a computed output | **PASS** — targets held in a separate c
+R4,214,table-row,CLAIM_UNITS,DSC07-R4-124,2,2,,"| Two paths compared, differences not hidden behind rounding | **PASS** — 34/34, and the one discrep"
+R4,215,table-row,CLAIM_UNITS,DSC07-R4-125,0,0,,| All failed or unmatched values reported honestly | **PASS** — none failed; B-01 reported although 
+R4,216,table-row,CLAIM_UNITS,DSC07-R4-126,0,0,,| EXACT not claimed on rounded percentages alone | **PASS** — every identity verified at integer-num
+R4,217,table-row,NOT_CHECKABLE_ONLY,DSC07-R4-127,0,0,,| Stopped after Step 4 | **PASS** |
+R4,218,blank,STRUCTURAL,,0,0,,

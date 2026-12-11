@@ -1,0 +1,34 @@
+{
+  "VP07_08": {
+    "total": 1279,
+    "by_label": {
+      "exhaustive_length10": 1024,
+      "seeded_nested": 250,
+      "pass_fail_pass": 1,
+      "duplicate_boundary59": 1,
+      "duplicate_boundary131": 1,
+      "zero_only": 1,
+      "T02_eight_candidates": 1
+    },
+    "selected": 527,
+    "null": 752,
+    "pfp": 166,
+    "mism_oracle": 0,
+    "mism_scan": 0,
+    "mism_block": 0,
+    "mism_env": 0,
+    "nesting_violations": 0,
+    "has_zero_n": 1069,
+    "has_duplicate_pair": 251,
+    "has_equal_k_block_len2": 1278,
+    "tie_at_selected": 13,
+    "tie_rightmost_ok": 13,
+    "env_interval_prunes": 2787,
+    "env_cases_with_prune": 919,
+    "recorded_flag_mismatch": 0
+  },
+  "n_rows": 61,
+  "status_counts": {
+    "AGREE": 61
+  }
+}

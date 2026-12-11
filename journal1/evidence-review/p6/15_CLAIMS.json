@@ -1,0 +1,137 @@
+{
+ "package": "J1_P6_EVIDENCE_v0.1",
+ "authority": "D-035 (N-064); J1_P6_TASK_v0.3",
+ "scientific_claims_approved": 0,
+ "claims": [
+  {
+   "claim_id": "CLM-01",
+   "rq": "RQ2",
+   "p4_verdict": "QUALIFY",
+   "p6_eligibility": "EVIDENCE_SUPPORTED_DESCRIPTIVE",
+   "p6_novelty_label": "EMPIRICAL_CHARACTERISATION_CANDIDATE + SOURCE_LIMITED_GAP",
+   "candidate_placement": "PRIMARY_RESULT",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  },
+  {
+   "claim_id": "CLM-02",
+   "rq": "RQ2",
+   "p4_verdict": "QUALIFY",
+   "p6_eligibility": "EVIDENCE_SUPPORTED_DESCRIPTIVE",
+   "p6_novelty_label": "EMPIRICAL_CHARACTERISATION_CANDIDATE + SOURCE_LIMITED_GAP",
+   "candidate_placement": "PRIMARY_RESULT",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  },
+  {
+   "claim_id": "CLM-03",
+   "rq": "RQ2",
+   "p4_verdict": "QUALIFY",
+   "p6_eligibility": "IMPORTED_OR_UNVERIFIED",
+   "p6_novelty_label": "NOT_APPLICABLE",
+   "candidate_placement": "SECONDARY_RESULT",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  },
+  {
+   "claim_id": "CLM-04",
+   "rq": "RQ2",
+   "p4_verdict": "QUALIFY",
+   "p6_eligibility": "DOMAIN_CONTEXT_CONDITIONAL",
+   "p6_novelty_label": "NOT_APPLICABLE",
+   "candidate_placement": "LIMITATION_OR_NEGATIVE_RESULT",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  },
+  {
+   "claim_id": "CLM-05",
+   "rq": "RQ2",
+   "p4_verdict": "VERIFIED_WITHIN_SAVED_SCOPE",
+   "p6_eligibility": "EVIDENCE_SUPPORTED_DESCRIPTIVE",
+   "p6_novelty_label": "NOT_APPLICABLE",
+   "candidate_placement": "SECONDARY_RESULT",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  },
+  {
+   "claim_id": "CLM-06",
+   "rq": "RQ3",
+   "p4_verdict": "QUALIFY",
+   "p6_eligibility": "EVIDENCE_SUPPORTED_DESCRIPTIVE",
+   "p6_novelty_label": "EMPIRICAL_CHARACTERISATION_CANDIDATE + SOURCE_LIMITED_GAP",
+   "candidate_placement": "PRIMARY_RESULT",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  },
+  {
+   "claim_id": "CLM-07",
+   "rq": "RQ1",
+   "p4_verdict": "QUALIFY",
+   "p6_eligibility": "FORMAL_OR_STRUCTURAL_ONLY",
+   "p6_novelty_label": "APPLICATION_SPECIFICATION_ONLY; mechanisms KNOWN_MECHANISM",
+   "candidate_placement": "METHODS_OR_SPECIFICATION",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  },
+  {
+   "claim_id": "CLM-08",
+   "rq": "RQ1",
+   "p4_verdict": "WITHHOLD",
+   "p6_eligibility": "WITHHELD_PENDING_DECISION",
+   "p6_novelty_label": "NOT_APPLICABLE",
+   "candidate_placement": "WITHHOLD",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  },
+  {
+   "claim_id": "CLM-09",
+   "rq": "RQ1;RQ2",
+   "p4_verdict": "IDENTITY_ONLY",
+   "p6_eligibility": "FORMAL_OR_STRUCTURAL_ONLY",
+   "p6_novelty_label": "NOT_APPLICABLE",
+   "candidate_placement": "LIMITATION_OR_NEGATIVE_RESULT",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  },
+  {
+   "claim_id": "CLM-10",
+   "rq": "separate",
+   "p4_verdict": "WITHHOLD",
+   "p6_eligibility": "WITHHELD_PENDING_DECISION",
+   "p6_novelty_label": "NOT_APPLICABLE",
+   "candidate_placement": "WITHHOLD",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  },
+  {
+   "claim_id": "CLM-11",
+   "rq": "RQ1",
+   "p4_verdict": "QUALIFY",
+   "p6_eligibility": "IMPLEMENTATION_LIMITED",
+   "p6_novelty_label": "NOT_APPLICABLE",
+   "candidate_placement": "LIMITATION_OR_NEGATIVE_RESULT",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  },
+  {
+   "claim_id": "CLM-12",
+   "rq": "none",
+   "p4_verdict": "NOT_SUPPORTED",
+   "p6_eligibility": "NOT_SUPPORTED",
+   "p6_novelty_label": "NOT_APPLICABLE",
+   "candidate_placement": "EXCLUDED",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  },
+  {
+   "claim_id": "CLM-13",
+   "rq": "none",
+   "p4_verdict": "NOT_SUPPORTED",
+   "p6_eligibility": "NOT_SUPPORTED",
+   "p6_novelty_label": "NOT_APPLICABLE",
+   "candidate_placement": "EXCLUDED",
+   "scientific_approval": false,
+   "eligibility_is_not_approval": true
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "units": 361,
+ "outcomes": {
+  "MATCH": 269,
+  "NOT_CHECKABLE": 54,
+  "QUALIFY": 27,
+  "CONTRADICTED": 8,
+  "INDETERMINATE": 2,
+  "UNSUPPORTED": 1
+ },
+ "by_report": {
+  "R2": {
+   "MATCH": 86,
+   "NOT_CHECKABLE": 19,
+   "QUALIFY": 8,
+   "CONTRADICTED": 2
+  },
+  "R3": {
+   "MATCH": 87,
+   "NOT_CHECKABLE": 20,
+   "QUALIFY": 8,
+   "CONTRADICTED": 3,
+   "INDETERMINATE": 1
+  },
+  "R4": {
+   "MATCH": 96,
+   "NOT_CHECKABLE": 15,
+   "QUALIFY": 11,
+   "CONTRADICTED": 3,
+   "INDETERMINATE": 1,
+   "UNSUPPORTED": 1
+  }
+ },
+ "coverage": {
+  "R2:STRUCTURAL_HEADING": 11,
+  "R2:STRUCTURAL": 86,
+  "R2:CLAIM_UNITS": 83,
+  "R2:NOT_CHECKABLE_ONLY": 13,
+  "R2:TABLE_HEADER": 7,
+  "R3:STRUCTURAL_HEADING": 12,
+  "R3:STRUCTURAL": 79,
+  "R3:CLAIM_UNITS": 85,
+  "R3:NOT_CHECKABLE_ONLY": 19,
+  "R3:TABLE_HEADER": 6,
+  "R4:STRUCTURAL_HEADING": 14,
+  "R4:STRUCTURAL": 84,
+  "R4:CLAIM_UNITS": 98,
+  "R4:NOT_CHECKABLE_ONLY": 13,
+  "R4:TABLE_HEADER": 9
+ },
+ "numeric_tokens_in_claim_lines": {
+  "R2": [
+   176,
+   176
+  ],
+  "R3": [
+   156,
+   156
+  ],
+  "R4": [
+   311,
+   311
+  ]
+ },
+ "check_errors": [],
+ "unindexed_lines": [],
+ "override_units": 84,
+ "checks_false_under_override": []
+}

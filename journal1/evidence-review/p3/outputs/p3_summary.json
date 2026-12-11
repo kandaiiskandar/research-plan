@@ -1,0 +1,22 @@
+{
+ "checks": 93,
+ "clm": {
+  "ELIGIBLE_FOR_LATER_REVIEW": 3,
+  "NOT_SUPPORTED": 2,
+  "QUALIFY": 6,
+  "WITHHOLD": 2
+ },
+ "exp": {
+  "DEVELOPMENTAL_CONDITIONAL": 2,
+  "EXCLUDED": 4,
+  "IN_SCOPE_CORE": 11,
+  "IN_SCOPE_SUPPORTING": 3,
+  "UNVERIFIED": 1
+ },
+ "fnd": {
+  "ELIGIBLE_FOR_LATER_REVIEW": 23,
+  "QUALIFY": 13,
+  "WITHHOLD": 2
+ },
+ "match": 93
+}

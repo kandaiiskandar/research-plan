@@ -1,0 +1,336 @@
+qualified_id,namespace,local_id,meaning,defined_in,status,collides_with,note
+AAI::C0,AAI,C0,ungated: FULL in every state,scripts/condition_comparison.py lines 81-104,active,RM1-T01::CL-* (visual similarity only),
+AAI::C1,AAI,C1,"binary participation gate: FULL, FULL, EMPTY",scripts/condition_comparison.py lines 81-104,active,RM1-T01::CL-* (visual similarity only),
+AAI::C3,AAI,C3,"""Flehmig-style"" traffic light; code-identical to C1",scripts/condition_comparison.py lines 81-104,active,RM1-T01::CL-* (visual similarity only),
+AAI::C2,AAI,C2,"graduated: FULL, {Go,Delay}, EMPTY",scripts/condition_comparison.py lines 81-104,active,RM1-T01::CL-* (visual similarity only),
+FORMAL::G(S),FORMAL,G(S),participation function of safety state,docs/canonical/appendix-c-formalisation.md,active,"M1DQ-P4::G; J1::NONDEG/G-A,G-B,G-L",
+FORMAL::A_AI(S),FORMAL,A_AI(S),admissible advisory set,docs/canonical/appendix-c-formalisation.md,active,,
+LOCK::RQ1,LOCK,RQ1,frozen research question (operational specification / empirical characterisation / structural warrant),docs/analysis/final-research-chain-lock.md §E,historical-approved (unchanged),CLAUDE::RQ1; QT::RQ1,
+LOCK::RQ2,LOCK,RQ2,frozen research question (operational specification / empirical characterisation / structural warrant),docs/analysis/final-research-chain-lock.md §E,historical-approved (unchanged),CLAUDE::RQ2; QT::RQ2,
+LOCK::RQ3,LOCK,RQ3,frozen research question (operational specification / empirical characterisation / structural warrant),docs/analysis/final-research-chain-lock.md §E,historical-approved (unchanged),CLAUDE::RQ3; QT::RQ3,
+CLAUDE::RQ1,CLAUDE,RQ1,architecture-era RQ table,CLAUDE.md,historical (superseded by lock per lock §E; supervisor confirmation open D-007/D-010),LOCK::RQ*,
+CLAUDE::RQ2,CLAUDE,RQ2,architecture-era RQ table,CLAUDE.md,historical (superseded by lock per lock §E; supervisor confirmation open D-007/D-010),LOCK::RQ*,
+CLAUDE::RQ3,CLAUDE,RQ3,architecture-era RQ table,CLAUDE.md,historical (superseded by lock per lock §E; supervisor confirmation open D-007/D-010),LOCK::RQ*,
+CLAUDE::RQ4,CLAUDE,RQ4,architecture-era RQ table,CLAUDE.md,historical (superseded by lock per lock §E; supervisor confirmation open D-007/D-010),LOCK::RQ*,
+CLAUDE::RQ5,CLAUDE,RQ5,architecture-era RQ table,CLAUDE.md,historical (superseded by lock per lock §E; supervisor confirmation open D-007/D-010),LOCK::RQ*,
+QT::RQ1,QT,RQ1,working selective-admission RQs (A14.5/A14.6),Drive Doc 1pYiEn-VpAyzTkxfLFZ4cr58DBflKr9U4-bijdkwLN_Y §2,"provisional, not approved",LOCK::RQ*,
+QT::RQ2,QT,RQ2,working selective-admission RQs (A14.5/A14.6),Drive Doc 1pYiEn-VpAyzTkxfLFZ4cr58DBflKr9U4-bijdkwLN_Y §2,"provisional, not approved",LOCK::RQ*,
+QT::RQ3,QT,RQ3,working selective-admission RQs (A14.5/A14.6),Drive Doc 1pYiEn-VpAyzTkxfLFZ4cr58DBflKr9U4-bijdkwLN_Y §2,"provisional, not approved",LOCK::RQ*,
+A18::B0,A18,B0-UNRESTRICTED,"unrestricted advisor, always Go, no mask (wiring control)",research_audits/A18_2_CFB_v0_1_20261121/02_advisor_manifest.json,active,M1DQ-P4::B0; M1DQ-A18.3::B0,
+A18::B1-CONST-Go,A18,B1-CONST-Go,constant advisor proposing Go,A18.2 02_advisor_manifest.json,active,M1DQ-P4::B1; M1DQ-A18.3::B1,
+A18::B1-CONST-Delay,A18,B1-CONST-Delay,constant advisor proposing Delay,A18.2 02_advisor_manifest.json,active,M1DQ-P4::B1; M1DQ-A18.3::B1,
+A18::B1-CONST-DepartureTime,A18,B1-CONST-DepartureTime,constant advisor proposing DepartureTime,A18.2 02_advisor_manifest.json,active,M1DQ-P4::B1; M1DQ-A18.3::B1,
+A18::B1-CONST-Duration,A18,B1-CONST-Duration,constant advisor proposing Duration,A18.2 02_advisor_manifest.json,active,M1DQ-P4::B1; M1DQ-A18.3::B1,
+A18::B2_FROZEN_VARYING,A18,B2-FROZEN-VARYING,"SIMULATED deterministic advisor (proposal generator), unsourced branch thresholds; NOT a mask",A18.2 02_advisor_manifest.json,active,M1DQ-P4::B2 (contextual mask); M1DQ-A18.3::B2,"Most important collision: same label, different object type"
+M1DQ-P4::B0,M1DQ-P4,B0,unrestricted advisor selecting A1 (negative control),Drive Docs Phase 4 (Stage A/B 1bGRHnqO...; 4.4 1T3NozkpO...; 4.4-R 1pc8foDn...; 4.5-T 1BWKBf-v...),reported only; code UNRECOVERED,,
+M1DQ-P4::B1,M1DQ-P4,B1,fixed metadata-only rule over A1/A2/A3,Drive Docs Phase 4 (Stage A/B 1bGRHnqO...; 4.4 1T3NozkpO...; 4.4-R 1pc8foDn...; 4.5-T 1BWKBf-v...),reported only; code UNRECOVERED,,
+M1DQ-P4::B2,M1DQ-P4,B2,ordinary context-dependent action mask (B2_CONTEXT_REPLACE),Drive Docs Phase 4 (Stage A/B 1bGRHnqO...; 4.4 1T3NozkpO...; 4.4-R 1pc8foDn...; 4.5-T 1BWKBf-v...),reported only; code UNRECOVERED,A18::B2_FROZEN_VARYING; M1DQ-A18.3::B2,
+M1DQ-P4::B2Q,M1DQ-P4,B2Q,evidence-quality-aware contextual mask (B2Q_REPLACE),Drive Docs Phase 4 (Stage A/B 1bGRHnqO...; 4.4 1T3NozkpO...; 4.4-R 1pc8foDn...; 4.5-T 1BWKBf-v...),reported only; code UNRECOVERED,,
+M1DQ-P4::G,M1DQ-P4,G,"three-state graduated map, identical by construction to B2Q",Drive Docs Phase 4 (Stage A/B 1bGRHnqO...; 4.4 1T3NozkpO...; 4.4-R 1pc8foDn...; 4.5-T 1BWKBf-v...),reported only; code UNRECOVERED,FORMAL::G(S); M1DQ-A18.3::B3,
+M1DQ-P4::B4-heuristic,M1DQ-P4,B4-heuristic,"Stage A/B calibrated scalar rejector on A1 only; ""NOT SGR""",Drive Docs Phase 4 (Stage A/B 1bGRHnqO...; 4.4 1T3NozkpO...; 4.4-R 1pc8foDn...; 4.5-T 1BWKBf-v...),reported only; code UNRECOVERED,M1DQ-A18.3::B4; QT::B4,
+M1DQ-P4::B4-betting,M1DQ-P4,B4-betting,"4.4-R/4.5-T B2Q_SELECTIVE_ADAPTED: bounded-cluster betting, 11 thresholds, alpha/11",Drive Docs Phase 4 (Stage A/B 1bGRHnqO...; 4.4 1T3NozkpO...; 4.4-R 1pc8foDn...; 4.5-T 1BWKBf-v...),reported only; code UNRECOVERED,M1DQ-A18.3::B4; QT::B4,
+M1DQ-P4::B5-acquisition,M1DQ-P4,B5-acquisition,"evidence acquisition capability (never integrated, T12 PARTIAL)",Drive Docs Phase 4 (Stage A/B 1bGRHnqO...; 4.4 1T3NozkpO...; 4.4-R 1pc8foDn...; 4.5-T 1BWKBf-v...),reported only; code UNRECOVERED,M1DQ-A18.3::B5-uncertainty-mask,
+M1DQ-P4::B2Q_FIRST_REJECT,M1DQ-P4,B2Q_FIRST_REJECT,B2Q without alternative-action replacement,Drive Docs Phase 4 (Stage A/B 1bGRHnqO...; 4.4 1T3NozkpO...; 4.4-R 1pc8foDn...; 4.5-T 1BWKBf-v...),reported only; code UNRECOVERED,,
+M1DQ-P4::SELECTIVE_FIRST,M1DQ-P4,SELECTIVE_FIRST,un-calibrated first-choice score threshold (not SGR),Drive Docs Phase 4 (Stage A/B 1bGRHnqO...; 4.4 1T3NozkpO...; 4.4-R 1pc8foDn...; 4.5-T 1BWKBf-v...),reported only; code UNRECOVERED,,
+M1DQ-A18.3::B0,M1DQ-A18.3,B0,unrestricted advisor (negative/degeneracy control),Drive Doc 1eputi1jzHRHLe96eu3laPrOos26B-BuKD2iHFFnr1AA §3,planned comparator; unimplemented,,
+M1DQ-A18.3::B1,M1DQ-A18.3,B1,constant-output control,Drive Doc 1eputi1jzHRHLe96eu3laPrOos26B-BuKD2iHFFnr1AA §3,planned comparator; unimplemented,,
+M1DQ-A18.3::B2,M1DQ-A18.3,B2,ordinary contextual action mask (mandatory challenger),Drive Doc 1eputi1jzHRHLe96eu3laPrOos26B-BuKD2iHFFnr1AA §3,planned comparator; unimplemented,,
+M1DQ-A18.3::B3,M1DQ-A18.3,B3,graduated candidate-action mask,Drive Doc 1eputi1jzHRHLe96eu3laPrOos26B-BuKD2iHFFnr1AA §3,planned comparator; unimplemented,,
+M1DQ-A18.3::B4,M1DQ-A18.3,B4,"selective rejection, source-faithful SGR adaptation",Drive Doc 1eputi1jzHRHLe96eu3laPrOos26B-BuKD2iHFFnr1AA §3,planned comparator; unimplemented,,
+M1DQ-A18.3::B5-uncertainty-mask,M1DQ-A18.3,B5,ordinary uncertainty-aware contextual mask,Drive Doc 1eputi1jzHRHLe96eu3laPrOos26B-BuKD2iHFFnr1AA §3,planned comparator; unimplemented,,
+M1DQ-A18.3::B6,M1DQ-A18.3,B6,cost-sensitive/conformal (HOLD),Drive Doc 1eputi1jzHRHLe96eu3laPrOos26B-BuKD2iHFFnr1AA §3,planned comparator; unimplemented,,
+M1DQ-A18.3::B7,M1DQ-A18.3,B7,human expert defer/referral (optional),Drive Doc 1eputi1jzHRHLe96eu3laPrOos26B-BuKD2iHFFnr1AA §3,planned comparator; unimplemented,,
+QT::B4,QT,B4,calibrated selective rejector (action-adapted comparator),Drive Doc 1pYiEn-VpAyzTkxfLFZ4cr58DBflKr9U4-bijdkwLN_Y §4,reported,M1DQ-P4::B4-*; M1DQ-A18.3::B4,
+M1DQ-E::v1.4/sgr_adapted,M1DQ-E,v1.4/sgr_adapted,"SGR adaptation, bisection-direction defect",research/rm1/evidence/m1dq/ (recovered bundle),active,M1DQ-A::A10/sgr_original,k-rule contradiction TR-25; T05: reversed direction confirmed from saved trace (CL-26)
+M1DQ-E::v1.5/sgr_best_visited,M1DQ-E,v1.5/sgr_best_visited,SGR variant returning best passing visited candidate,research/rm1/evidence/m1dq/ (recovered bundle),active,M1DQ-A::A10/sgr_original,k-rule contradiction TR-25; T05: direction corrected; best-passing return; <= pass test
+M1DQ-E::v1.6/sgr_literal,M1DQ-E,v1.6/sgr_literal,"literal Algorithm 1 port, final iterate, k=floor(log2 m)",research/rm1/evidence/m1dq/ (recovered bundle),active,M1DQ-A::A10/sgr_original,"k-rule contradiction TR-25; T05: ADAPTED, not literal (CL-27; T05-Q01); k-rule contradiction CX-01 RESOLVED"
+M1DQ-A::A10/sgr_original,M1DQ-A,A10 sgr_original,"independent SGR reproduction, k=ceil(log2 m) per report",Drive Doc 1PmfsPk6qFumsau0A1i_vjwAX4rYlw3nude3oHbDyNms,reported only; code UNRECOVERED,M1DQ-E::v1.*/sgr_*,
+M1DQ-E::v0.1,M1DQ-E,M1d-Q v0.1,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v0.2,M1DQ-E,M1d-Q v0.2,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v0.3,M1DQ-E,M1d-Q v0.3,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v0.4,M1DQ-E,M1d-Q v0.4,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v0.5,M1DQ-E,M1d-Q v0.5,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v0.6,M1DQ-E,M1d-Q v0.6,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v0.7,M1DQ-E,M1d-Q v0.7,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v0.8,M1DQ-E,M1d-Q v0.8,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v0.9,M1DQ-E,M1d-Q v0.9,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v1.0,M1DQ-E,M1d-Q v1.0,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v1.1,M1DQ-E,M1d-Q v1.1,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v1.2,M1DQ-E,M1d-Q v1.2,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v1.3,M1DQ-E,M1d-Q v1.3,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v1.4,M1DQ-E,M1d-Q v1.4,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v1.5,M1DQ-E,M1d-Q v1.5,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v1.6,M1DQ-E,M1d-Q v1.6,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v1.7,M1DQ-E,M1d-Q v1.7,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v1.8,M1DQ-E,M1d-Q v1.8,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v1.9,M1DQ-E,M1d-Q v1.9,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1DQ-E::v2.0,M1DQ-E,M1d-Q v2.0,versioned synthetic benchmark experiment bundle,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1C::phase-E,M1C,M1c Phase E v0.1,exploratory paired baseline evaluation,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+M1C::tradeoff,M1C,M1c trade-off robustness v0.1,trade-off robustness checkpoint,research/rm1/evidence/m1dq/BUNDLE-INVENTORY.csv,active,,
+G4::M1,G4,M1,"row label ""formalise tau_t grounding""",research/novelty-branch/g4-minimum-evaluation-design.md,historical,"M1B, M1C, M1DQ milestone family",
+M1DQ::M1d-Q,M1DQ,M1d-Q,"Drive protocol/version family (v0.1-v2.5) covering M1DQ-E, P4, A-phases, A18.x specs",Drive folder 1m9aBQCC5lV3uDXoJtAOb9Q13AkU3FUJf,active,G4::M1,"A protocol family, not one experiment"
+CATALOG::AAI2026,CATALOG,AAI2026,"{Go, Delay, DepartureTime, Duration}",AAI manuscript / M1DQ-P4 docs / A18.3 Pass 2,active,other catalogues,Joins across catalogues by name are prohibited (A18.3 Pass 5)
+CATALOG::SYNTHETIC_V24,CATALOG,SYNTHETIC_V24,"A1, A2, A3 substantive; A4 NO_OPERATION; A5 SEEK_ASSISTANCE; ABSTAIN",AAI manuscript / M1DQ-P4 docs / A18.3 Pass 2,active,other catalogues,Joins across catalogues by name are prohibited (A18.3 Pass 5)
+CATALOG::FISHERIES_DRAFT_V0.3_UNAPPROVED,CATALOG,FISHERIES_DRAFT_V0.3_UNAPPROVED,"PD_CONTINUE_PLAN, PD_POSTPONE_REASSESS, PD_CANCEL_TRIP; PD_NO_OPERATION, PD_SEEK_ASSISTANCE, PD_ABSTAIN",AAI manuscript / M1DQ-P4 docs / A18.3 Pass 2,active,other catalogues,Joins across catalogues by name are prohibited (A18.3 Pass 5)
+J1::EXP-01,J1,EXP-01,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-02,J1,EXP-02,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-03,J1,EXP-03,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-04,J1,EXP-04,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-05,J1,EXP-05,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-06,J1,EXP-06,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-07,J1,EXP-07,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-08,J1,EXP-08,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-09,J1,EXP-09,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-10,J1,EXP-10,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-11,J1,EXP-11,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-12,J1,EXP-12,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-13,J1,EXP-13,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-14,J1,EXP-14,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-15,J1,EXP-15,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-16,J1,EXP-16,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-17,J1,EXP-17,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-18,J1,EXP-18,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-19,J1,EXP-19,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-20,J1,EXP-20,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+J1::EXP-21,J1,EXP-21,Journal 1 experiment register row,journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,historical,,
+RM1::LR01,RM1,LR01,Zhu et al. 2026 AC-RAC,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR02,RM1,LR02,Kiyani et al. 2025 RAC,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR03,RM1,LR03,Lekeufack et al. 2024 CDT,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR04,RM1,LR04,Conformalized abstention policies (screened),Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR05,RM1,LR05,SPIBB (screened),Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR06,RM1,LR06,Alshiekh et al. Safe RL via shielding,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR07,RM1,LR07,Probabilistic shields (screened),Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR08,RM1,LR08,Konighofer et al. online shielding,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR09,RM1,LR09,Carr et al. shielding under partial observability,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR10,RM1,LR10,Feng et al. adaptive shielding,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR11,RM1,LR11,Corsi et al. efficient dynamic shielding,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR12,RM1,LR12,Shi et al. Aegis,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR13,RM1,LR13,Hamel-De le Court et al. robust shielding,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0),active,,
+RM1::LR14,RM1,LR14,"Angelopoulos et al., Learn Then Test: Calibrating Predictive Algorithms to Achieve Risk Control. arXiv:2110.01052v5; published Annals of Applied Statistics 2025; https://arxiv.org/abs/2110.01052",Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §15; originally named in RM1-P1.3-T01 task text (LQ02-D),"active; core extraction (literature extraction, not verified novelty)",,"Per v1.1 §15: Theorem 1 controls simultaneous population risks through valid p-values and FWER; Proposition 6 handles multiple risks via the maximum p-value for a union null; §2.3 covers Bonferroni, fixed-sequence and graphical testing. IID calibration observations assumed; arbitrary dependence between valid p-values does not imply validity for dependent observations. Fixed sequence requires an independently specified ordering, not monotonicity, for validity. Empty certified sets are possible. Source: papers/sources/ (PDF) and papers/sources/markdown/ (conversion): present in the working tree and STAGED, NOT YET COMMITTED (among the 30 previously staged files)"
+RM1::LR20,RM1,LR20,"Angelopoulos et al., Recommendation Systems with Distribution-Free Reliability Guarantees (2023), https://proceedings.mlr.press/v204/angelopoulos23a.html",Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §15; originally named in RM1-P1.3-T01 task text (LQ02-D),"active; core extraction (literature extraction, not verified novelty)",,"Per v1.1 §15: pairwise scores construct recommendation sets; LTT calibrates FDR offline; diversity pruning follows. FDR differs from any-unsuitable-recommendation risk and from protective omission risk; empty sets have zero FDR. The authors discuss false negatives and multiple constraints. The printed algorithm loop condition requires checking against code before reproduction. Source: papers/sources/ (PDF) and papers/sources/markdown/ (conversion): present in the working tree and STAGED, NOT YET COMMITTED (among the 30 previously staged files)"
+RM1::LR22,RM1,LR22,"Conformal Risk Control for Non-Monotonic Losses, arXiv:2602.20151v1 (preprint), https://arxiv.org/abs/2602.20151",Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §15; originally named in RM1-P1.3-T01 task text (LQ02-D),"active; core extraction (literature extraction, not verified novelty)",,"Per v1.1 §15: Theorem 1 uses exchangeability, symmetry and stability to bound expected loss; Theorem 2 extends to vector risks. Bootstrap stability estimation is not automatically a rigorous upper confidence bound or valid for dependent episodes. The conditional-error slack needs a proof audit (a transformed-loss slack β generally gives β/P(admission) after conditioning); an audit question, not a confirmed paper error. LTT's stronger guarantee must not be compared directly with expected-loss coverage as if identical. Authors not stated in v1.1 — not inferred. Source: papers/sources/ (PDF) and papers/sources/markdown/ (conversion): present in the working tree and STAGED, NOT YET COMMITTED (among the 30 previously staged files)"
+"RM1::LR15-LR19,LR21",RM1,"LR15-LR19, LR21",not defined in any document accessible to Claude,—,"SUPERSEDED (historical placeholder, preserved)",,"Implied by LR20/LR22 numbering; superseded by individual identifiers RM1::LR15, LR16, LR17, LR18, LR19, LR21 (RC02, D-RM1-012)"
+RM1::D1,RM1,D1,computationally efficient action-conditional admission (CP07),Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §8,provisional direction,,
+RM1::D2,RM1,D2,less conservative risk-controlled policies (CP06),Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §8,provisional direction,,
+RM1::D3,RM1,D3,"commission-omission risk-controlled admission (CP05, CP08, CP11)",Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §8,provisional direction,,
+RM1::D4,RM1,D4,"Evidence-Efficient Risk Certification (research candidate). Question: Can a computational admission procedure certify more useful AI recommendations from limited independent calibration evidence without weakening the required statistical risk guarantee? Motivation: CP04, CP14–CP16, LR14, T03–T05 accepted evidence. Addresses statistical evidence efficiency (distinct from D2 less conservative risk-controlled policies and D5 efficient non-monotonic risk-constrained policy search)",Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §18; research/rm1/audits/RM1-P1.3-FINAL/reconciliation-report.md RC01,PROVISIONAL,maritime evidence item D-4; LQ02-D4 (different meanings; do not confuse),Not the selected PhD contribution; does not establish novelty. Registered PROVISIONAL by D-RM1-012 (RM1-P1.3-FINAL RC01). AI-01 identifier issue resolved; scientific investigation open
+RM1::CP01,RM1,CP01,excessive computational overhead,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CP02,RM1,CP02,unnecessary restrictions,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CP03,RM1,CP03,admission without validated transition dynamics,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CP04,RM1,CP04,conservatism with sparse evidence,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CP05,RM1,CP05,withholding protective recommendations,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CP06,RM1,CP06,AC-CPO surrogate conservatism,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CP07,RM1,CP07,repeated test-time calibration overhead,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CP08,RM1,CP08,rare-action upper coverage slack,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CP09,RM1,CP09,utility specification dependence,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CP10,RM1,CP10,batch counterfactual evaluation overhead,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CP11,RM1,CP11,online observable-loss dependency,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CP12,RM1,CP12,abstraction-induced permissiveness loss,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CP13,RM1,CP13,sparse-transition shield infeasibility,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §7,provisional,,
+RM1::CM01,RM1,CM01,deterministic rule gating,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM02,RM1,CM02,binary safety filtering (project baseline),Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM03,RM1,CM03,contextual action masking,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM04,RM1,CM04,adaptive shielding,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM05,RM1,CM05,history-dependent masking,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM06,RM1,CM06,evidence-quality-aware masking (project baseline),Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM07,RM1,CM07,selective prediction,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM08,RM1,CM08,risk-controlling admission,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM09,RM1,CM09,selective evidence acquisition,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM10,RM1,CM10,robust optimisation,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM11,RM1,CM11,runtime assurance,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM12,RM1,CM12,graduated advisory gating,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM13,RM1,CM13,RAC,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM14,RM1,CM14,AC-RAC,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM15,RM1,CM15,CDT,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM16,RM1,CM16,conformalized abstention,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::CM17,RM1,CM17,SPIBB,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §3,provisional,,
+RM1::NC01,RM1,NC01,rejected novelty claim: external deterministic safety enforcement,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §4,withdrawn as novelty claim,,
+RM1::NC02,RM1,NC02,rejected novelty claim: pre-selection restriction,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §4,withdrawn as novelty claim,,
+RM1::NC03,RM1,NC03,rejected novelty claim: graduated SAFE-CAUTION-UNSAFE permissions,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §4,withdrawn as novelty claim,,
+RM1::NC04,RM1,NC04,rejected novelty claim: evidence-quality-aware masking,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §4,withdrawn as novelty claim,,
+RM1::NC05,RM1,NC05,rejected novelty claim: uncertainty-dependent admission,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §4,withdrawn as novelty claim,,
+RM1::NC06,RM1,NC06,rejected novelty claim: human final authority,Drive Doc 1C6hnHQrj1v4cUVilPPjifZRhmw98rklMTsn5C9rjBAQ (RM1 Phase 1 Register v1.0) §4,withdrawn as novelty claim,,
+RM1-T01::CL-01,RM1-T01,CL-01,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,AAI::C* (visual),
+RM1-T01::CL-02,RM1-T01,CL-02,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,AAI::C* (visual),
+RM1-T01::CL-03,RM1-T01,CL-03,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,AAI::C* (visual),
+RM1-T01::CL-04,RM1-T01,CL-04,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-05,RM1-T01,CL-05,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-06,RM1-T01,CL-06,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-07,RM1-T01,CL-07,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-08,RM1-T01,CL-08,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-09,RM1-T01,CL-09,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-10,RM1-T01,CL-10,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-11,RM1-T01,CL-11,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-12,RM1-T01,CL-12,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-13,RM1-T01,CL-13,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-14,RM1-T01,CL-14,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-15,RM1-T01,CL-15,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-16,RM1-T01,CL-16,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::CL-17,RM1-T01,CL-17,candidate limitation classification,research/rm1/audits/RM1-P1.3-T01/RM1-P1.3-T01-computational-readiness.md,active,,
+RM1-T01::TR-01,RM1-T01,TR-01,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-02,RM1-T01,TR-02,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-03,RM1-T01,TR-03,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-04,RM1-T01,TR-04,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-05,RM1-T01,TR-05,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-06,RM1-T01,TR-06,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-07,RM1-T01,TR-07,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-08,RM1-T01,TR-08,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-09,RM1-T01,TR-09,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-10,RM1-T01,TR-10,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-11,RM1-T01,TR-11,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-12,RM1-T01,TR-12,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-13,RM1-T01,TR-13,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-14,RM1-T01,TR-14,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-15,RM1-T01,TR-15,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-16,RM1-T01,TR-16,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-17,RM1-T01,TR-17,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-18,RM1-T01,TR-18,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-19,RM1-T01,TR-19,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-20,RM1-T01,TR-20,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-21,RM1-T01,TR-21,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-22,RM1-T01,TR-22,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-23,RM1-T01,TR-23,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-24,RM1-T01,TR-24,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-25,RM1-T01,TR-25,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-26,RM1-T01,TR-26,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::TR-27,RM1-T01,TR-27,traceability claim,research/rm1/EVIDENCE-TRACEABILITY.md,active,,
+RM1-T01::U-01,RM1-T01,U-01,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-02,RM1-T01,U-02,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-03,RM1-T01,U-03,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-04,RM1-T01,U-04,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-05,RM1-T01,U-05,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-06,RM1-T01,U-06,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-07,RM1-T01,U-07,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-08,RM1-T01,U-08,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-09,RM1-T01,U-09,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-10,RM1-T01,U-10,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-11,RM1-T01,U-11,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-12,RM1-T01,U-12,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-13,RM1-T01,U-13,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-14,RM1-T01,U-14,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+RM1-T01::U-15,RM1-T01,U-15,unrecovered asset,research/rm1/UNRESOLVED-REGISTER.csv,active,,
+M1B::all,M1B,M1b v0.1,"Action semantics probe, horizon audit, parameter screen",Drive 1O29lggLHZ74j8v96t3FFmn0oO6-315Gi; 1LNNbPqJcbKDf2RbHTUyL4NXWgarGE9zK; 1fI97hY5TV2PY3izm7jrd7VtY7fhqmUsl,LOCATED_ON_DRIVE_NOT_DOWNLOADED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-P4::4.1,M1DQ-P4,4.1,Phase 4 Step 4.1 strong selective-admission baseline,Drive 1ctMYGDNJ7yAN_g3A0hkFW8dVka080_45rWikKZPlWLY,reported only; code UNRECOVERED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-P4::4.2,M1DQ-P4,4.2,Step 4.2 independent synthetic reference + common-base action parity,Drive 1LE6c83BSeZWff3XiXX6SlEHxPmlJqssiLk3F2DpYVS4,reported only; code UNRECOVERED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-P4::4.3,M1DQ-P4,4.3,"Step 4.3 conformance audit, T01-T20 gate matrix",Drive 1F7m1I0XWYLaidb9Mo06AZYGCw7umPSpnWXaUqj85_ws,reported only; code UNRECOVERED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-P4::StageAB,M1DQ-P4,StageAB,"Phase 4 Stage A/B exploratory pilot: B0,B1,B2,B2Q,G,B4,B2Q+acquisition (200 verification clusters)",Drive 1bGRHnqOvPeoeorrGyfzhG4aV4TSQv-5pyVY3GONygZI,reported only; code UNRECOVERED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-P4::4.4,M1DQ-P4,4.4,"Step 4.4 power analysis: 1,200-cluster pilot + 6 x 350-cluster worlds",Drive 1T3NozkpOamMTvLSJEqq58xAl-sBvMHoZB1ndQS45urs,reported only; code UNRECOVERED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-P4::4.4-R,M1DQ-P4,4.4-R,"Step 4.4-R repair: repair_contract.py, 112 tests, cluster betting calibrator (n=200 clusters)",Drive 1pc8foDnBxsGpUbBt3gH1ks4kWKkJ7aiWDoQKyJHV1tA,reported only; code UNRECOVERED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-P4::4.5-P,M1DQ-P4,4.5-P,Step 4.5-P confirmatory freeze readiness (HOLD_NOT_FROZEN),Drive 1ShY_H5-RnrWIo9GLZyjoawppumnsyxcf5pWLCv42jbw,reported only; code UNRECOVERED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-P4::4.5-R,M1DQ-P4,4.5-R,Step 4.5-R matched-contrast contract and hypotheses,Drive 1sNQV7_VlXQ1pOscJiPEK6x-Mm2U29EzZc__028PCLSM,DOC_LOCATED_NOT_AUDITED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-P4::4.5-S,M1DQ-P4,4.5-S,Step 4.5-S joint risk-coverage power and feasibility,Drive 1_ewVV8KgUb1MZyXeg8Ra9UhWzVxXxIWiTwyyHOsbAV0,DOC_LOCATED_NOT_AUDITED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-P4::4.5-T,M1DQ-P4,4.5-T,"Step 4.5-T matched selective admission (1,000 calib clusters) + Hoeffding/Wald test simulation",Drive 1BWKBf-vAFNew-S7ekQ1QXv4xIvuckq_w1DofUk8ynpE,reported only; code UNRECOVERED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-P4::4.5-U1,M1DQ-P4,4.5-U1,Step 4.5-U1 baseline eligibility assessment,Drive 1DDJgZ0NxURjfAkYPyfAxyk1Y8EcHMkIcmhKN6G83Wjk,DOC_LOCATED_NOT_AUDITED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-A::A10,M1DQ-A,A10,"Phase A10 original SGR reproduction (16 tests, 1,200/4,000 IID cases)",Drive 1PmfsPk6qFumsau0A1i_vjwAX4rYlw3nude3oHbDyNms,reported only; code UNRECOVERED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-A::v2.1,M1DQ-A,v2.1,v2.1 pilot (110/160/60 clusters per env; 8 policy rows),Drive 1kNj5dUqexdqAENyUe0zi4NdH5Cr1W-etis-S-8O0doA (v2.2 audit of it),reported only; code UNRECOVERED,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-A18.3::Pass1,M1DQ-A18.3,A18.3 Pass1,A18.3 independent reference design / fisheries action contract,Drive 1E0kawuO0V4nXehQWzYjdrhqTHbV0SSMydLtS7eQDOZg,PROTOCOL_ONLY,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-A18.3::Pass2,M1DQ-A18.3,A18.3 Pass2,A18.3 independent reference design / fisheries action contract,Drive 18eM_AWi8TNUPuA9yX3GAY8wdYXBiRD3BhTuvFzMni3M,PROTOCOL_ONLY,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-A18.3::Pass3,M1DQ-A18.3,A18.3 Pass3,A18.3 independent reference design / fisheries action contract,Drive 1RH3U45fHEAWcY6gYQT17v8xEPFvhpvot8ka0PW0PXZM,PROTOCOL_ONLY,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-A18.3::Pass4,M1DQ-A18.3,A18.3 Pass4,A18.3 independent reference design / fisheries action contract,Drive 19mIRgEqDIwgT-pU7_MzUHyAcl1cMyHsPyeGbEiP5DUg,PROTOCOL_ONLY,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-A18.3::Pass5,M1DQ-A18.3,A18.3 Pass5,A18.3 independent reference design / fisheries action contract,Drive 1eputi1jzHRHLe96eu3laPrOos26B-BuKD2iHFFnr1AA,PROTOCOL_ONLY,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+M1DQ-A18.3::Plan,M1DQ-A18.3,A18.3 Plan,A18.3 independent reference design / fisheries action contract,Drive 1nWixcl8PvJ_DlA_ePVomeqDSEolqE0_eUEbAP5v6aZY,PROTOCOL_ONLY,,experiment/protocol identifier (see EXPERIMENT-REGISTRY.csv)
+RM1-R01::TR-28,RM1-R01,TR-28,traceability claim: 0/40 candidates pass unadjusted exact binomial test at α=0.05,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues RM1-T01::TR-01…27 numbering
+RM1-R01::TR-29,RM1-R01,TR-29,"traceability claim: strongest candidate E2/proximity/+0.16: k=1,n=75,p=0.10560,U95=6.1695 %",research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues RM1-T01::TR-01…27 numbering
+RM1-R01::TR-30,RM1-R01,TR-30,"traceability claim: minimum eligible n by k (0–3) and α (0.05, 0.00125)",research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues RM1-T01::TR-01…27 numbering
+RM1-R01::TR-31,RM1-R01,TR-31,traceability claim: 12/28 unadjusted failure decomposition,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues RM1-T01::TR-01…27 numbering
+RM1-R01::TR-32,RM1-R01,TR-32,traceability claim: T03 manifest 36/36 verified locally,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues RM1-T01::TR-01…27 numbering
+RM1-R01::Q01,RM1-R01,Q1,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q02,RM1-R01,Q2,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q03,RM1-R01,Q3,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q04,RM1-R01,Q4,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q05,RM1-R01,Q5,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q06,RM1-R01,Q6,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q07,RM1-R01,Q7,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q08,RM1-R01,Q8,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-R01/scientific-review-reconciliation.md §3,active,,
+RM1-R01::Q09,RM1-R01,R01-Q09,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-FINAL/final-review-acceptance.md §3,active,,
+RM1-R01::Q10,RM1-R01,R01-Q10,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-FINAL/final-review-acceptance.md §3,active,,
+RM1-R01::Q11,RM1-R01,R01-Q11,review qualification on T03/R01,research/rm1/audits/RM1-P1.3-T03-FINAL/final-review-acceptance.md §3,active,,
+RM1-T04::Q01,RM1-T04,T04-Q01,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q02,RM1-T04,T04-Q02,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q03,RM1-T04,T04-Q03,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q04,RM1-T04,T04-Q04,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q05,RM1-T04,T04-Q05,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q06,RM1-T04,T04-Q06,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q07,RM1-T04,T04-Q07,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q08,RM1-T04,T04-Q08,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::Q09,RM1-T04,T04-Q09,review qualification on T04,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §3,active,RM1-R01::Q01…Q11 (visual),
+RM1-T04::CL-18,RM1-T04,CL-18,candidate limitation classification: calibration-dependent acquisition cutoffs,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-19,RM1-T04,CL-19,candidate limitation classification: calibration-dependent rejection grid,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-20,RM1-T04,CL-20,candidate limitation classification: historical evaluation split reuse,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-21,RM1-T04,CL-21,candidate limitation classification: unmatched acquisition budgets,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-22,RM1-T04,CL-22,candidate limitation classification: multiplicity cost of larger candidate families,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-23,RM1-T04,CL-23,candidate limitation classification: environment-dependent certification outcomes,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-24,RM1-T04,CL-24,candidate limitation classification: historical E2 environment misdescription,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::CL-25,RM1-T04,CL-25,candidate limitation classification: observed verification-versus-calibration risk difference,research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 numbering
+RM1-T04::FB-01,RM1-T04,FB-01,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-02,RM1-T04,FB-02,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-03,RM1-T04,FB-03,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-04,RM1-T04,FB-04,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-05,RM1-T04,FB-05,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-06,RM1-T04,FB-06,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-07,RM1-T04,FB-07,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::FB-08,RM1-T04,FB-08,"future baseline requirement (recorded, not implemented)",research/rm1/audits/RM1-P1.3-T04-FINAL/final-review-acceptance.md §7,active,,
+RM1-T04::X1,RM1-T04,T04-X1,T04 methodological discrepancy,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-reproduction-report.md §4,active,,
+RM1-T04::X2,RM1-T04,T04-X2,T04 methodological discrepancy,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-reproduction-report.md §4,active,,
+RM1-T04::X3,RM1-T04,T04-X3,T04 methodological discrepancy,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-reproduction-report.md §4,active,,
+RM1-T04::X4,RM1-T04,T04-X4,T04 methodological discrepancy,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-reproduction-report.md §4,active,,
+RM1-T04::X5,RM1-T04,T04-X5,T04 methodological discrepancy,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-reproduction-report.md §4,active,,
+RM1-T04::TR-33,RM1-T04,TR-33,traceability claim: v1.3 exact reproduction,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-34,RM1-T04,TR-34,traceability claim: v1.3 candidate recomputation 980/980,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-35,RM1-T04,TR-35,traceability claim: adjusted calibration passes by environment and family,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-36,RM1-T04,TR-36,traceability claim: unadjusted (exploratory) passes,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-37,RM1-T04,TR-37,traceability claim: fixed-policy calibration selections and verification,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-38,RM1-T04,TR-38,traceability claim: calibration-dependent numerical passes and their verification,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-39,RM1-T04,TR-39,traceability claim: minimum eligible n table (16 values),research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-40,RM1-T04,TR-40,traceability claim: 7 verification outcomes NOT_EXECUTED_NO_SELECTION,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::TR-41,RM1-T04,TR-41,traceability claim: T04 manifest 38/38 verified,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T04::H-F1,RM1-T04,H-F1,untested environment hypothesis,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-environment-comparison.md §4,active,,
+RM1-T04::H-F2,RM1-T04,H-F2,untested environment hypothesis,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-environment-comparison.md §4,active,,
+RM1-T04::H-F3,RM1-T04,H-F3,untested environment hypothesis,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-environment-comparison.md §4,active,,
+RM1-T04::H-F4,RM1-T04,H-F4,untested environment hypothesis,research/rm1/audits/RM1-P1.3-T04/RM1-P1.3-T04-environment-comparison.md §4,active,,
+RM1-T05::Q01,RM1-T05,T05-Q01,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q02,RM1-T05,T05-Q02,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q03,RM1-T05,T05-Q03,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q04,RM1-T05,T05-Q04,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q05,RM1-T05,T05-Q05,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q06,RM1-T05,T05-Q06,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q07,RM1-T05,T05-Q07,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q08,RM1-T05,T05-Q08,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q09,RM1-T05,T05-Q09,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::Q10,RM1-T05,T05-Q10,review qualification on T05,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §4,active,"RM1-R01::Q…, RM1-T04::Q… (visual)",
+RM1-T05::CL-26,RM1-T05,CL-26,candidate limitation classification: historical reversed binary-search direction,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::CL-27,RM1-T05,CL-27,candidate limitation classification: incorrect iteration and midpoint conventions,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::CL-28,RM1-T05,CL-28,candidate limitation classification: repeated evaluation of identical threshold policies,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::CL-29,RM1-T05,CL-29,candidate limitation classification: unresolved adaptive threshold validity,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::CL-30,RM1-T05,CL-30,candidate limitation classification: binary-search miss under non-monotonic certification bounds,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::CL-31,RM1-T05,CL-31,candidate limitation classification: calibration-dependent finite-grid threshold construction,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::CL-32,RM1-T05,CL-32,candidate limitation classification: cross-version evaluation reuse,research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §5,active,,continues RM1-T01::CL-01…17 and RM1-T04::CL-18…25
+RM1-T05::TR-42,RM1-T05,TR-42,traceability claim: v1.6 exact reproduction,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-43,RM1-T05,TR-43,"traceability claim: v1.6 bound recomputation (1,660)",research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-44,RM1-T05,TR-44,traceability claim: published SGR convention ceil(log2 m) and v1.6 deviations,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-45,RM1-T05,TR-45,traceability claim: v1.6 SGR outcomes by configuration,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-46,RM1-T05,TR-46,traceability claim: E2 no_acquire bisection miss (historical floor),research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-47,RM1-T05,TR-47,traceability claim: corrected-convention replay (supplementary numerical analysis),research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-48,RM1-T05,TR-48,traceability claim: repeated evaluations in E2 always_acquire,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-49,RM1-T05,TR-49,traceability claim: cross-version evaluation reuse (confirmed),research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::TR-50,RM1-T05,TR-50,traceability claim: T05 manifest 39/39 verified,research/rm1/EVIDENCE-TRACEABILITY.md,active,,continues TR numbering
+RM1-T05::S1,RM1-T05,S1,T05 source-correspondence discrepancy: S1 iteration count,research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-sgr-source-correspondence.md,active,,
+RM1-T05::S2,RM1-T05,S2,T05 source-correspondence discrepancy: S2 midpoint rounding,research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-sgr-source-correspondence.md,active,,
+RM1-T05::S3,RM1-T05,S3,T05 source-correspondence discrepancy: S3 per-test allocation,research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-sgr-source-correspondence.md,active,,
+RM1-T05::S8,RM1-T05,S8,T05 source-correspondence discrepancy: S8 zero-coverage fallback,research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-sgr-source-correspondence.md,active,,
+RM1-T05::S12,RM1-T05,S12,T05 source-correspondence discrepancy: S12 documentation attribution,research/rm1/audits/RM1-P1.3-T05/RM1-P1.3-T05-sgr-source-correspondence.md,active,,
+RM1::D5,RM1,D5,Efficient Non-Monotonic Risk-Constrained Policy Search (research candidate),research/rm1/audits/RM1-P1.3-T05-FINAL/final-review-acceptance.md §6,PROVISIONAL,,"not the selected PhD contribution; complements D1, D2, D4 (D4 undefined, AI-01)"
+LIT::GEY2017,LIT,GEY2017,"Geifman & El-Yaniv (2017) Selective Classification for Deep Neural Networks (SGR, Algorithm 1)",arXiv:1705.08500v2 (sha256 91899dfc…2022b); NeurIPS 30,active,,primary source for T05; not stored in repository
+RM1::LR15,RM1,LR15,"Conformal Risk Control (ICLR 2024), https://arxiv.org/abs/2208.02814",Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §15,active; prior targeted review (not core extraction),,"Per v1.1: bounded monotone exchangeable losses; expected test-loss guarantee, not the same as high-probability population-risk control; multi-risk extension has additional conditions. Authors not stated in v1.1 — not inferred. Screened ≠ fully reviewed"
+RM1::LR16,RM1,LR16,Utility-Directed Conformal Prediction (ICLR 2025),Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §15,active; screened only,,No locator in v1.1; bibliographic version and full method require verification. Screened ≠ fully reviewed
+RM1::LR17,RM1,LR17,"Gibbs, Cherian and Candès, Conformal Prediction with Conditional Guarantees",Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §15,active; screened only,,No year or locator in v1.1; bibliographic version and full method require verification. Screened ≠ fully reviewed
+RM1::LR18,RM1,LR18,"Calibrated Selective Classification, https://arxiv.org/abs/2208.12084",Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §15,active; screened only,,Authors and year not stated in v1.1 — not inferred; requires verification. Screened ≠ fully reviewed
+RM1::LR19,RM1,LR19,"Conformal Inverse Optimization for Adherence-Aware Prescriptive Analytics, https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4970102",Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §15,active; screened only,,Authors and year not stated in v1.1 — not inferred; requires verification. Screened ≠ fully reviewed
+RM1::LR21,RM1,LR21,"Conformal Policy Control (2026), https://proceedings.mlr.press/v306/prinster26a.html",Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §15,active; screened only,,Authors not stated in v1.1 — not inferred; requires verification. Screened ≠ fully reviewed
+RM1::CP14,RM1,CP14,multiplicity cost (LR14),Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §16,provisional,,"Computational problem candidate or established methodological property, not a verified original research gap. Do not conflate CP identifiers with CL limitation findings"
+RM1::CP15,RM1,CP15,testing-order sensitivity (LR14),Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §16,provisional,,"Computational problem candidate or established methodological property, not a verified original research gap. Do not conflate CP identifiers with CL limitation findings"
+RM1::CP16,RM1,CP16,testing-graph optimisation (LR14 discussion; current novelty unverified),Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §16,provisional,,"Computational problem candidate or established methodological property, not a verified original research gap. Do not conflate CP identifiers with CL limitation findings"
+RM1::CP17,RM1,CP17,recommendation-set construction suboptimality (LR20),Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §16,provisional,,"Computational problem candidate or established methodological property, not a verified original research gap. Do not conflate CP identifiers with CL limitation findings"
+RM1::CP18,RM1,CP18,conservatism associated with stronger guarantees (not a defect by itself),Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §16,provisional,,"Computational problem candidate or established methodological property, not a verified original research gap. Do not conflate CP identifiers with CL limitation findings"
+RM1::CP19,RM1,CP19,stability correction and limited evidence (LR22),Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §16,provisional,,"Computational problem candidate or established methodological property, not a verified original research gap. Do not conflate CP identifiers with CL limitation findings"
+RM1::CP20,RM1,CP20,stability estimation under dependent data (LR22; unresolved),Drive Doc 1euQWAkudxp0ZL_mY4LM7M9uDzGIcqm2AJOZmiQ1Kk18 (RM1 Phase 1 Register v1.1) §16,provisional,,"Computational problem candidate or established methodological property, not a verified original research gap. Do not conflate CP identifiers with CL limitation findings"

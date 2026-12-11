@@ -1,0 +1,20 @@
+=== [01_test_v16] 2026-12-06T10:22:24Z cwd=/home/claude/t05/run_v16_tests_historical PYTHONHASHSEED=0 cmd: OPENBLAS_NUM_THREADS=1 python -m unittest test_v16 -v
+    exit=0  2026-12-06T10:22:32Z
+    [harness] wall_seconds=7.277 children_max_rss_kib=99832 user_s=2.93 sys_s=0.16 exit=0
+=== [02_evaluate_v16] 2026-12-06T10:22:32Z cwd=/home/claude/t05/run_v16 PYTHONHASHSEED=0 cmd: OPENBLAS_NUM_THREADS=1 python evaluate_v16.py
+    exit=0  2026-12-06T10:23:05Z
+    [harness] wall_seconds=33.231 children_max_rss_kib=114804 user_s=32.87 sys_s=0.09 exit=0
+=== [03_test_v16_after_run] 2026-12-06T10:23:05Z cwd=/home/claude/t05/run_v16 PYTHONHASHSEED=0 cmd: OPENBLAS_NUM_THREADS=1 python -m unittest test_v16 -v
+    exit=0  2026-12-06T10:23:07Z
+    [harness] wall_seconds=2.486 children_max_rss_kib=99872 user_s=2.38 sys_s=0.06 exit=0
+=== [04_evaluate_v16_rerun_nohashseed] 2026-12-06T10:23:07Z cwd=/home/claude/t05/run_v16_rerun_nohashseed PYTHONHASHSEED=unset cmd: OPENBLAS_NUM_THREADS=1 python evaluate_v16.py
+    exit=0  2026-12-06T10:23:41Z
+    [harness] wall_seconds=33.585 children_max_rss_kib=114236 user_s=33.15 sys_s=0.08 exit=0
+=== [05_sgr_harness] 2026-12-06T10:24:58Z cwd=run_v16_harness cmd: python tools/sgr_harness.py run_v16_harness results/instrumented
+enumerated 1410 grid 128 source unchanged True
+
+[harness] wall_seconds=19.157 children_max_rss_kib=111632 user_s=18.93 sys_s=0.10 exit=0
+=== [06_independent_statistics] 2026-12-06 Claude Science Python kernel (service interpreter; numpy, scipy, pandas): runs run_4hh20t9yyv9azmnfv77m9cjmyz (trace/enumeration/grid/verification), run_ner6mxvbaerf93f88mst55j348 (iteration-convention index analysis), run_0k2nv821n0wfpfjp75ebvdk2r9 (v1.4/v1.5 saved traces, static) — no M1d-Q code imported
+=== [07_independent_script_rerun] run_z64mnns7m4kcras8jpefctp2c7: python results/independent-checks/independent_stats_t05.py <t05> <tmp> <tmp>/trace.csv -> exit 0; 7 tables byte-identical; trace deliverable content-identical (formatting differed) and replaced by the script output (run_yvmcspeh7vn75wa92s9v7rg0ka)
+=== [08_field_comparison] python tools/compare.py results/RM1-P1.3-T05-result-comparison.csv -> 1,392 rows
+=== [09_source_fetch] curl https://arxiv.org/pdf/1705.08500v2 -> 200, PDF sha256 91899dfcbc41553f571f7a491839733e4d16f81d82e9274278e8f06ffc42022b (not stored in repository); NeurIPS proceedings hosts refused by workspace network policy (not retried); NeurIPS text read via summarising web fetch only

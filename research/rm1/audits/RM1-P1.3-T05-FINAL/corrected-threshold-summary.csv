@@ -1,0 +1,9 @@
+environment,mode,convention,per_test_alpha,distinct_thresholds,numerically_passing,max_passing_coverage,n_at_max,k_at_max,U_at_max,theta_at_max,max_passing_threshold_visited,search_returned_passing,distinct_thresholds_visited,bound_evaluations,redundant_evaluations
+E2_cumulative,always_acquire,floor,0.001388888888888889,449,321,0.6892307692307692,448.0,6.0,0.03874364879103737,-1e+100,True,True,2,9,7
+E2_cumulative,always_acquire,ceiling,0.00125,449,319,0.6892307692307692,448.0,6.0,0.039076319357115696,-1e+100,True,True,2,10,8
+E2_cumulative,no_acquire,floor,0.001388888888888889,416,80,0.58,377.0,7.0,0.049932754427824806,0.0279919129910636,False,False,9,9,0
+E2_cumulative,no_acquire,ceiling,0.00125,416,74,0.4892307692307692,318.0,5.0,0.049881347911932605,0.0722434444211259,False,False,10,10,0
+M1c,always_acquire,floor,0.001388888888888889,284,0,,,,,,,False,9,9,0
+M1c,always_acquire,ceiling,0.00125,284,0,,,,,,,False,10,10,0
+M1c,no_acquire,floor,0.001388888888888889,261,0,,,,,,,False,9,9,0
+M1c,no_acquire,ceiling,0.00125,261,0,,,,,,,False,10,10,0

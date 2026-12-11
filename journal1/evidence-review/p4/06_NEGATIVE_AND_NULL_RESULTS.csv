@@ -1,0 +1,32 @@
+id,result,category,findings,evidence,inclusion_decision,note
+NR-01,"g_w does not bind window CAUTION (enters once PRIMARY, masked; 0 RES)",DATA-SPECIFIC ZERO,FND-20,research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv DEC-*-g_w,RQ3 result,not 'wind irrelevant'
+NR-02,W_C 18-25 kn leaves window CAUTION unchanged,DATA-SPECIFIC ZERO,FND-11,research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv SENS-007..011/047..051,RQ2 result,this record only
+NR-03,R_C 5.0-19.9 mm/hr moves share < 0.8 pp,DATA-SPECIFIC ZERO,FND-10,research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv SENS-002..006/042..046,RQ2 result,near-null
+NR-04,g_t never CAUTION,STRUCTURAL ZERO,FND-22,"scripts/canonical_gt.py:97,105",RQ3 structure,codomain
+NR-05,g_m pinned SAFE (D = {m}),STRUCTURAL ZERO,FND-21,scripts/canonical_figures.py:140,RQ3 structure; lower bound,not observed absence of warnings
+NR-06,C1 = C3 zero divergence,DEGENERACY/IDENTITY,FND-25,research_audits/A18_1_step4_20261121/06_policy_pairwise_divergence.csv POL-*-C1C3,RQ1/RQ2 identity,not a baseline win
+NR-07,Delta_L2 invariant to CAUTION vocabulary (15/16 subsets),DEGENERACY/IDENTITY,FND-04; CLM-09,P3 A04,leads RQ2 (P3D-09),"no justification of {Go, Delay}"
+NR-08,C0-C1 / C0-C2 equal occupancies,DEGENERACY/IDENTITY,FND-05,research_audits/A18_1_step4_20261121/06_policy_pairwise_divergence.csv,identity,
+NR-09,No proposal generator in replay,UNMEASURED EFFECT,FND-16,research_audits/A18_1_step4_20261121/10 B-05,RQ2 limitation,no interception observed
+NR-10,Missing-input fail-safe for w/r/o not implemented,UNMEASURED EFFECT (NOT_IMPLEMENTED),FND-26; FND-38,scripts/canonical_figures.py:127; P2 06 FS-01..03,leads RQ1 (P3D-10),DSC-P2-01
+NR-11,Range/freshness/startup refusal/L2-L3 interface absent,UNMEASURED EFFECT (NOT_IMPLEMENTED),FND-26; FND-28,P2 06 FS-05/06/10/11,RQ1 limitation,DSC-P2-02..04
+NR-12,Layer 3 output degenerate (Delay only; Go deferred),DEGENERACY/IDENTITY (synthetic),FND-34,data/journal1-layer3-prototype/batch5-fidelity-evaluation/rule-activation-summary.csv,RQ1 limitation,synthetic episodes
+NR-13,historical_replay.py:246 dominance check vacuous,DEGENERACY/IDENTITY,FND-28,scripts/historical_replay.py:246,do not cite,
+NR-14,Medium 2.8 m UNSAFE boundary has no derivation,MISSING SOURCE,FND-32; FND-13; FND-07,docs/canonical/appendix-c-formalisation.md:611,scope limit,N-018
+NR-15,Larger vessels approach vacuity (1.96% / 1.26%; 0.66% / 0.37%),DATA-SPECIFIC ZERO (near-null),FND-13,research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv SENS-016/017/056/057,RQ2 scope,
+NR-16,Site and vessel transfer not evaluated,UNMEASURED EFFECT,FND-18; CLM-06,lock section K,RQ3 limit,neither supports nor refutes transfer
+NR-17,No marine-warning archive,MISSING SOURCE,FND-21,Step 4 D-05/A-08,lower bound,
+NR-18,No issued-forecast archive; decision-time availability unknown,MISSING SOURCE,FND-35,Step 2 D-08,all RQ2/RQ3 numbers,
+NR-19,Provider identity unverified,MISSING SOURCE,FND-36,Step 2 D-07; D-018,all numbers,
+NR-20,"No incidents, AIS trips, fisher behaviour, expert-confirmed thresholds or safety labels",UNMEASURED EFFECT,CLM-12,lock section P,excluded claims,
+NR-21,Serial correlation; no CI or test on hourly N,UNMEASURED EFFECT,FND-17,research_audits/A18_1_step4_20261121/10 B-08,all RQ2 numbers,
+NR-22,201 days / 85-123 events not recomputed,MISSING SOURCE,FND-17,P0/P3 documents only,context only,P3D-11
+NR-23,Attribution stability over the grid not computed,UNMEASURED EFFECT,FND-18,none,no claim,
+NR-24,"Non-degeneracy gate N2 (unstratified), N3, N4 FALSE",FAILED PREREGISTERED GATE,EXP-17 (excluded),research/non-degeneracy/n1-n4-results.json,EXCLUDED EXPERIMENT DOCUMENTARY NEGATIVE (M10),no RQ verdict
+NR-25,Causal replication withdraws its own leakage magnitude,FAILED TEST (documentary),EXP-17 (excluded),"causal-replication-results.md lines 4, 23",EXCLUDED EXPERIMENT DOCUMENTARY NEGATIVE (M10),no RQ verdict
+NR-26,A18.3 reference design absent,MISSING SOURCE,EXP-20,no folder,excluded,DSC-09
+NR-27,"A18.4 acquisition HOLD, 0 bytes",MISSING SOURCE,EXP-21,A18.4 report status table,excluded,
+NR-28,CLM-08 source-vs-designer inventory,WITHHELD,FND-29; FND-31,P0 08,withheld,N-017
+NR-29,CLM-10 simulated proposal binding,WITHHELD,FND-15,A18.2 05,withheld,D-009
+NR-30,RES null-wave rows dropped not UNSAFE,UNMEASURED EFFECT (NOT_IMPLEMENTED),FND-38; FND-02,p1/08 D03; canonical_figures.py:127,"denominator 5,935 complete-case","D-016 counterfactual 5,940 separate"
+NR-31,All-daylight g_o share numerator unsaved,MISSING SOURCE,FND-19,journal1/evidence-review/p0_v0.2/checks/p0_small_checks_output.json,imported only,P3D-01

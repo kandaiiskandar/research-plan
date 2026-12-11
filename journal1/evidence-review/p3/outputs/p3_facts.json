@@ -1,0 +1,442 @@
+{
+ "a18_2": {
+  "c2_excluded_valid_caution": {
+   "B1-CONST-DepartureTime": 531,
+   "B1-CONST-Duration": 531,
+   "B2-FROZEN-VARYING": 227
+  },
+  "rows": 219240
+ },
+ "a18_2r": {
+  "R-01": "CSV CONFIRMED; report value never computed",
+  "R-02": "CSV CONFIRMED; report value never computed",
+  "R-03": "CSV CONFIRMED; report value never computed",
+  "R-04": "CSV SUPERSEDED by exhaustive search; report value never computed",
+  "R-11": "CSV CONFIRMED; report value never computed (NOT in the external register)",
+  "R-12": "CSV CONFIRMED; report value never computed (NOT in the external register)"
+ },
+ "a18_3_folder_exists": false,
+ "a18_4_raw_files": 1,
+ "a18_4_status": [
+  "| **A \u2014 R0 historical environmental** | **HOLD** \u2014 0 bytes acquired |",
+  "| **B \u2014 authentic issued forecast/warning** | **HOLD** \u2014 0 records acquired |",
+  "| **Combined** | **HOLD** |"
+ ],
+ "batch5": {
+  "F1_violations": 0,
+  "F2_violations": 0,
+  "advisory_records": 454,
+  "deferred": [
+   "R-SAFE-001"
+  ],
+  "episodes": 292,
+  "generated_types": [
+   "Delay"
+  ],
+  "with_advisory": 244
+ },
+ "causal_leakage_line": "> **(1)** This report's statement that *\u201c~30.5 percentage points of `DepartureTime` availability was leakage\u201d* **overstates it and is withdrawn.** G-L differs from G-B in **two** respects \u2014 leaky calibration *and* perfect foresight versus a",
+ "common_period": {
+  "common_N": 5935,
+  "full_primary_pct": 5.8128,
+  "integers_rounding_to_6.45_over_5935": [
+   383
+  ],
+  "net_pp": 1.3309,
+  "pathA_printed": [
+   "28,501",
+   "5,935",
+   "6.45"
+  ],
+  "primary_common_n": 383,
+  "primary_common_pct": 6.4532,
+  "record_length_term_pp": -0.6404,
+  "res_pct": 4.4819,
+  "wave_product_term_pp": 1.9713
+ },
+ "configs": {
+  "PRIMARY": {
+   "CAUTION": 531,
+   "N": 9135,
+   "SAFE": 4687,
+   "UNSAFE": 3917,
+   "all_hours": {
+    "denominator": 43848,
+    "n_CAUTION": 2091,
+    "n_SAFE": 18401,
+    "n_UNSAFE": 23356
+   },
+   "binding": {
+    "g_m": {
+     "binds": 0,
+     "enters_CAUTION": 0,
+     "enters_UNSAFE": 0,
+     "masked_by_UNSAFE": 0
+    },
+    "g_o": {
+     "binds": 518,
+     "enters_CAUTION": 877,
+     "enters_UNSAFE": 524,
+     "masked_by_UNSAFE": 359
+    },
+    "g_r": {
+     "binds": 13,
+     "enters_CAUTION": 15,
+     "enters_UNSAFE": 5,
+     "masked_by_UNSAFE": 2
+    },
+    "g_t": {
+     "binds": 0,
+     "enters_CAUTION": 0,
+     "enters_UNSAFE": 3599,
+     "masked_by_UNSAFE": 0
+    },
+    "g_w": {
+     "binds": 0,
+     "enters_CAUTION": 1,
+     "enters_UNSAFE": 0,
+     "masked_by_UNSAFE": 1
+    }
+   },
+   "daylight": {
+    "caution": 531,
+    "den": 5536,
+    "formula": "0 + 55 + 3 x 1827",
+    "unsafe": 318
+   },
+   "p0_imported": {
+    "daylight_caution_g_o_share_pct": 98.71,
+    "daylight_caution_n": 2091,
+    "g_w_activation_is_sole_max": 0,
+    "g_w_activations_all_hours": 2
+   },
+   "shares_pct": {
+    "g_o": 97.55,
+    "g_r": 2.45
+   }
+  },
+  "RESOLUTION": {
+   "CAUTION": 266,
+   "N": 5935,
+   "SAFE": 3231,
+   "UNSAFE": 2438,
+   "all_hours": {
+    "denominator": 28501,
+    "n_CAUTION": 1110,
+    "n_SAFE": 12540,
+    "n_UNSAFE": 14851
+   },
+   "binding": {
+    "g_m": {
+     "binds": 0,
+     "enters_CAUTION": 0,
+     "enters_UNSAFE": 0,
+     "masked_by_UNSAFE": 0
+    },
+    "g_o": {
+     "binds": 253,
+     "enters_CAUTION": 436,
+     "enters_UNSAFE": 164,
+     "masked_by_UNSAFE": 183
+    },
+    "g_r": {
+     "binds": 13,
+     "enters_CAUTION": 14,
+     "enters_UNSAFE": 2,
+     "masked_by_UNSAFE": 1
+    },
+    "g_t": {
+     "binds": 0,
+     "enters_CAUTION": 0,
+     "enters_UNSAFE": 2341,
+     "masked_by_UNSAFE": 0
+    },
+    "g_w": {
+     "binds": 0,
+     "enters_CAUTION": 0,
+     "enters_UNSAFE": 0,
+     "masked_by_UNSAFE": 0
+    }
+   },
+   "daylight": {
+    "caution": 266,
+    "den": 3594,
+    "formula": "0 + 33 + 3 x 1187",
+    "unsafe": 97
+   },
+   "p0_imported": {
+    "daylight_caution_g_o_share_pct": 97.66,
+    "daylight_caution_n": 1110,
+    "g_w_activation_is_sole_max": 0,
+    "g_w_activations_all_hours": 1
+   },
+   "shares_pct": {
+    "g_o": 95.11,
+    "g_r": 4.89
+   }
+  }
+ },
+ "e5": {
+  "run_type": "DEVELOPMENT_MACHINE_REFERENCE",
+  "scientific_status": "REFERENCE_ONLY",
+  "target_hardware_evidence": false
+ },
+ "envelopes": {
+  "PRIMARY": {
+   "grid_cells": 20,
+   "grid_max": 9.5567,
+   "grid_min": 1.1056,
+   "sourced_cells": 10,
+   "sourced_max": 9.5567,
+   "sourced_min": 5.6705,
+   "sourced_n_max": 873,
+   "sourced_n_min": 518
+  },
+  "RESOLUTION": {
+   "grid_cells": 20,
+   "grid_max": 6.6386,
+   "grid_min": 0.1516,
+   "sourced_cells": 10,
+   "sourced_max": 6.6386,
+   "sourced_min": 4.2628,
+   "sourced_n_max": 394,
+   "sourced_n_min": 253
+  }
+ },
+ "exp18_g_o_doc": "98.71% / 97.66%",
+ "exp18_trace": "3661 / 3439 / 222 / 26 / 10.36%",
+ "masks_text": {
+  "cells": {
+   "C0": [
+    "FULL",
+    "FULL",
+    "FULL"
+   ],
+   "C1": [
+    "FULL",
+    "FULL",
+    "EMPTY"
+   ],
+   "C2": [
+    "FULL",
+    "RESTRICTED",
+    "EMPTY"
+   ],
+   "C3": [
+    "FULL",
+    "FULL",
+    "EMPTY"
+   ]
+  },
+  "locator": "scripts/condition_comparison.py lines 81-83 and 90-105 (text)",
+  "sets": {
+   "EMPTY": [],
+   "FULL": [
+    "Delay",
+    "DepartureTime",
+    "Duration",
+    "Go"
+   ],
+   "RESTRICTED": [
+    "Delay",
+    "Go"
+   ]
+  }
+ },
+ "missingness": {
+  "illustration": 4.4781,
+  "in_window": 5,
+  "missing_wave": 11,
+  "retained_den": 5940
+ },
+ "nondegeneracy": {
+  "GATE_PASS_as_preregistered": false,
+  "N1_PASS": true,
+  "N2_PASS_caution_stratified": true,
+  "N2_PASS_unstratified": false,
+  "N3_PASS": false,
+  "N4_PASS": false
+ },
+ "p2_tests": {
+  "errors": 0,
+  "exit_status": 0,
+  "failed": 0,
+  "module": "tests/test_governance_engine.py",
+  "passed": 139,
+  "skipped": 0,
+  "tests_run": 139
+ },
+ "pathA_common_lines": 1,
+ "read_log": [
+  [
+   "research_audits/A18_1_step4_20261121/04_state_occupancy.csv",
+   "full"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv",
+   "full"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/06_policy_pairwise_divergence.csv",
+   "full"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/08_sensitivity_and_secondary_results.csv",
+   "full"
+  ],
+  [
+   "journal1/evidence-review/p2/outputs/p2_gt_slot_audit.json",
+   "full"
+  ],
+  [
+   "journal1/evidence-review/p2/08_TEST_RESULTS.json",
+   "full"
+  ],
+  [
+   "journal1/evidence-review/p0_v0.2/checks/p0_small_checks_output.json",
+   "full"
+  ],
+  [
+   "journal1/evidence-review/p1/03_COMPUTED_RESULTS.csv",
+   "full"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/pathA_threshold_sensitivity.log",
+   "full"
+  ],
+  [
+   "research_audits/A18_1_step4_20261121/pathA_condition_comparison.log",
+   "full"
+  ],
+  [
+   "scripts/condition_comparison.py",
+   "text lines 75-105 (masks), parsed as text, not imported"
+  ],
+  [
+   "data/journal1-layer3-prototype/batch5-fidelity-evaluation/fidelity-results.json",
+   "full"
+  ],
+  [
+   "data/journal1-layer3-prototype/batch5-fidelity-evaluation/rule-activation-summary.csv",
+   "full"
+  ],
+  [
+   "research_audits/A18_1_step3_20261121/audit_status.json",
+   "full"
+  ],
+  [
+   "research_audits/A18_2_CFB_v0_1_20261121/05_exclusion_and_incremental_binding.csv",
+   "full (saved experiment output; not raw data)"
+  ],
+  [
+   "research_audits/A18_2_R_reconciliation_20261122/audit_status.json",
+   "full"
+  ],
+  [
+   "research/non-degeneracy/n1-n4-results.json",
+   "full"
+  ],
+  [
+   "research/non-degeneracy/causal/causal-replication-results.md",
+   "targeted: lines with leakage conclusion"
+  ],
+  [
+   "data/journal1-canonical-consistency-sync/empirical-verification.json",
+   "full"
+  ],
+  [
+   "data/journal1-e5-benchmark/latency-results.json",
+   "full"
+  ],
+  [
+   "research_audits/A18_4_pass3A_r2/09_A18_4_PASS3A_EXECUTION_REPORT.md",
+   "targeted: status table lines 15-25"
+  ]
+ ],
+ "sens_composition": {
+  "configuration_rows": 78,
+  "distinct_parameter_sets": 56,
+  "rows": 82,
+  "summary_ids": [
+   "SENS-039",
+   "SENS-040",
+   "SENS-079",
+   "SENS-080"
+  ],
+  "summary_rows": 4
+ },
+ "sens_rows": 82,
+ "slopes": {
+  "PRIMARY": {
+   "fixed_upper": -1.422,
+   "fixed_upper_endpoints": {
+    "0.8": 12.9392,
+    "1.25": 0.1423
+   },
+   "fixed_upper_reported": -1.422,
+   "paired_endpoint": -1.221,
+   "paired_endpoint_points": [
+    [
+     "0.75",
+     "1.25",
+     "1347"
+    ],
+    [
+     "1.25",
+     "1.5",
+     "232"
+    ]
+   ]
+  },
+  "RESOLUTION": {
+   "fixed_upper": -1.378,
+   "fixed_upper_endpoints": {
+    "0.8": 12.6201,
+    "1.25": 0.219
+   },
+   "fixed_upper_reported": -1.378,
+   "paired_endpoint": -1.252,
+   "paired_endpoint_points": [
+    [
+     "0.75",
+     "1.25",
+     "842"
+    ],
+    [
+     "1.25",
+     "1.5",
+     "99"
+    ]
+   ]
+  }
+ },
+ "step3": {
+  "fixtures_failed": 0,
+  "fixtures_passed": 62,
+  "fixtures_total": 62,
+  "original_parity": "EXECUTED - reconstruction compared against condition_comparison.classify and historical_replay/canonical_gt scalars",
+  "parity_mismatches": 0,
+  "parity_samples": 164,
+  "parity_state_coverage": {
+   "CAUTION": 43,
+   "SAFE": 63,
+   "UNSAFE": 58
+  }
+ },
+ "strict_subset_divergence": {
+  "PRIMARY": {
+   "divergence_for_FULL": 0,
+   "divergence_for_every_strict_subset": 531,
+   "formula": "Delta_L2(X) = (1/N) sum_i 1[A_C1(S_i) != A_X(S_i)] = n_CAUTION/N for every X subset FULL with X != FULL",
+   "n_subsets": 16,
+   "strict_subsets": 15
+  },
+  "RESOLUTION": {
+   "divergence_for_FULL": 0,
+   "divergence_for_every_strict_subset": 266,
+   "formula": "Delta_L2(X) = (1/N) sum_i 1[A_C1(S_i) != A_X(S_i)] = n_CAUTION/N for every X subset FULL with X != FULL",
+   "n_subsets": 16,
+   "strict_subsets": 15
+  }
+ }
+}

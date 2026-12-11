@@ -1,0 +1,25 @@
+{
+ "claim_verdicts": {
+  "IDENTITY_ONLY": 1,
+  "NOT_SUPPORTED": 2,
+  "QUALIFY": 7,
+  "VERIFIED_WITHIN_SAVED_SCOPE": 1,
+  "WITHHOLD": 2
+ },
+ "fnd_verdicts": {
+  "IDENTITY_ONLY": 4,
+  "IMPORTED_ONLY": 1,
+  "NEGATIVE_SUPPORTED": 5,
+  "QUALIFY": 10,
+  "VERIFIED_WITHIN_SAVED_SCOPE": 16,
+  "WITHHOLD": 2
+ },
+ "inherited_discrepancies": 25,
+ "negative_rows": 31,
+ "new_arith": 14,
+ "new_p4d": 4,
+ "p3_reused": 93,
+ "register_rows": 11,
+ "text_found": 32,
+ "text_locators": 32
+}

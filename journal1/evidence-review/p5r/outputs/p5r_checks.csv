@@ -1,0 +1,18 @@
+check_id,description,computed,expected,source,outcome
+C5,every P5 file matches P5 SHA256SUMS,[],[],journal1/evidence-review/p5/SHA256SUMS.txt,MATCH
+C1-sha,P5 03 sha256 equals SHA256SUMS,"""2d77a1204b0ad664beccdd1ae704d390e257c0194635baf8b8574e1625478870""","""2d77a1204b0ad664beccdd1ae704d390e257c0194635baf8b8574e1625478870""",journal1/evidence-review/p5/SHA256SUMS.txt,MATCH
+C1-p3,P3 checks hash (Q10),"""f334dd5445588bc712fa3c3019aa3a4ec71003e0dcdbcb18a308e95c3cf53d42""","""f334dd5445588bc712fa3c3019aa3a4ec71003e0dcdbcb18a308e95c3cf53d42""",P5 14,MATCH
+C1-p4,P4 03 hash (Q10),"""c8ebc730e16f1c9d7d14c4db46f7270c60a98c9a2b64f98221515b0fcd8a2b8c""","""c8ebc730e16f1c9d7d14c4db46f7270c60a98c9a2b64f98221515b0fcd8a2b8c""",P5 14,MATCH
+C1-rows,A5-035/036/043 original statuses,"[""DIRECTLY_VERIFIED_WITHIN_RECORD"", ""DIRECTLY_VERIFIED_WITHIN_RECORD"", ""NOT_IMPLEMENTED""]","[""DIRECTLY_VERIFIED_WITHIN_RECORD"", ""DIRECTLY_VERIFIED_WITHIN_RECORD"", ""NOT_IMPLEMENTED""]",journal1/evidence-review/p5/03,MATCH
+C1-n,P5 03 row count,63,63,journal1/evidence-review/p5/03,MATCH
+C2-035-missing,RES null-wave rows / in window / group,"[11, 5, ""2021-10-01T00:00"", ""2021-10-01T10:00""]","[11, 5, ""2021-10-01T00:00"", ""2021-10-01T10:00""]",journal1/evidence-review/p1/03 P1-05-*; journal1/evidence-review/p1/08 D03,MATCH
+C2-035-den,complete-case / retained denominators and illustration,"[5935, 5940, 4.4781, 4.4819, 0.0038]","[5935, 5940, 4.4781, 4.4819, 0.0038]",journal1/evidence-review/p1/03 P1-05-*,MATCH
+C2-035-prim,PRIMARY dropped rows,0,0,journal1/evidence-review/p1/03 P1-04-PRIMARY-dropped,MATCH
+C2-036-cov,"coverage (first, last, usable, window) PRIMARY then RESOLUTION","[""2020-01-01T00:00"", ""2024-12-31T23:00"", 43848, 9135, ""2021-10-01T11:00"", ""2024-12-31T23:00"", 28501, 5935]","[""2020-01-01T00:00"", ""2024-12-31T23:00"", 43848, 9135, ""2021-10-01T11:00"", ""2024-12-31T23:00"", 28501, 5935]",journal1/evidence-review/p1/03 P1-03/04/06/11,MATCH
+C2-036-days,window days PRIMARY / RESOLUTION,"[1827, 1187]","[1827, 1187]",p2 slot audit,MATCH
+C2-043,Batch 5 episodes / with advisory / records / types / deferred,"[292, 244, 454, [""Delay""], [""R-SAFE-001""]]","[292, 244, 454, [""Delay""], [""R-SAFE-001""]]",data/journal1-layer3-prototype/batch5-fidelity-evaluation/rule-activation-summary.csv; fidelity-results.json,MATCH
+C3,original rows copied verbatim,true,true,03_ASSUMPTION_CORRECTIONS.csv,MATCH
+C4,overlay rows and key status counts,"[66, 7, 14, 4]","[66, 7, 14, 4]",P5 03 + overlay,MATCH
+C6,"container files recorded (8 extraction + copy-hash file + 4 staged PDFs), all retained","[13, [""RETAINED_UNCHANGED (E1)""]]","[13, [""RETAINED_UNCHANGED (E1)""]]",logs/container_files.tsv,MATCH
+C6-pdf,staged PDF copies equal the originals,"[""6a5a98127129f6c6f225d8c575bd232b57d5d9d9eb26efcad571bd1af3303b1d"", ""6b9f2d427731d3c3fe7e85d6868e24e4b623b6eb84e6655e24d7657eaa7d9bb2"", ""960dd2e97b322acabebbda0620433fa1e2ef89323d39b460856dd296b1c9d545"", ""b6e175e9ed20de01ab21d5364972432f948b4795fce642a812f5a4cf6e72be6f""]","[""6a5a98127129f6c6f225d8c575bd232b57d5d9d9eb26efcad571bd1af3303b1d"", ""6b9f2d427731d3c3fe7e85d6868e24e4b623b6eb84e6655e24d7657eaa7d9bb2"", ""960dd2e97b322acabebbda0620433fa1e2ef89323d39b460856dd296b1c9d545"", ""b6e175e9ed20de01ab21d5364972432f948b4795fce642a812f5a4cf6e72be6f""]",P5 integrity baseline,MATCH
+C-disc,P5 02 contains the original disclosure line,true,true,journal1/evidence-review/p5/02_EXECUTION_LOG.md,MATCH

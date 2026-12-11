@@ -1,0 +1,157 @@
+{
+  "task": "RM1-P1.3-T05",
+  "date": "2026-12-06",
+  "executor": "Claude (cloud workspace, Anthropic)",
+  "repo_commit": "171da75dd1cbb8ae4c65ddded8dbcbdf149d2456",
+  "input_bundles": {
+    "m1dq-sgr-budget-shift-v1.6.zip": {
+      "sha256": "100b16143d8923ca6b26779817c6059db094c08ce7cb348246bc1174f37d5928",
+      "matches_committed_manifest": true,
+      "use": "executed"
+    },
+    "m1dq-sensor-consistent-sgr-v1.4.zip": {
+      "sha256": "e3425e2e64bc1ec438860b30f9a9146db4d516d37de5b542759d43b2cf26204b",
+      "matches_committed_manifest": true,
+      "use": "static inspection only"
+    },
+    "m1dq-model-transfer-risk-control-v1.5.zip": {
+      "sha256": "83ebfcd7e907fc6aae133cbca9aafd45ae37ba950e96ebf3a74b6c0e1f6d233c",
+      "matches_committed_manifest": true,
+      "use": "static inspection only"
+    }
+  },
+  "bundle_member_sha256": {
+    "v16": {
+      "evaluate_v07.py": "f3769bb87b386e203aef98ea6f5c4a9faba9fbad138285613948a038ae7555a3",
+      "evaluate_v08.py": "6edbe13ff796953a7c3b3176a032e2de5fc7998fddc0f48c116bec4e32292373",
+      "evaluate_v09.py": "78e9f2f0c2c714011fadccb96780e49ef2432a7de45b5dc1342497da66d0ca4b",
+      "evaluate_v10.py": "fb0d045c140c4cec3b369371361a125b5d4ab9c6bbd566788abb5d66f9a7b050",
+      "evaluate_v11.py": "ab3245e2efc483874ffc41dd772b31c7073b64e2a796edbaffbd094e0096675d",
+      "evaluate_v12.py": "e944c12b17545c6e13b081af57030fd5776f3a6ee2f4c9174216eee319204278",
+      "evaluate_v13.py": "956a1b5bcd4d9e1c8c7451abc975ad90f650dff913027044bd274b1af9797ce1",
+      "evaluate_v14.py": "8d2d29079678030fff39ff87d96ff37a5c4f31d91b0611c3677248035bd6f985",
+      "evaluate_v15.py": "d95916ec5be6ac39d7a57db7db97c3882e0a31f08fc150be74af44d410ea8e57",
+      "evaluate_v16.py": "77b30768596424600dc8d2d29971bab4c5d4729f717d4814805d92a6beb950af",
+      "exact-sgr-matched-budget-frozen-policy-shift-v1.6.md": "ecd468dca7f2553b0c7ed5190ae0f660482e3f61d346cf00ddece791431cc943",
+      "m1dq-wire-schema-v0.4.json": "32e06dff99b9cec09692e6fbb5250ef3162e928de62dd1cb8465cfca6d6b3345",
+      "m1dq_generator_v04.py": "af8a83be6dc3828e49eac8e3b9d9c46adf7cd83c57a878beead7e7b7c7cb5685",
+      "results_v16.json": "05dbdc7f531d29827e63a70989bcf5704e7d8d17dc86fdc82cff8e101c4de892",
+      "run.log": "2b864a9637ccb33509099c39fbcaa9666c98dc14fd44a6fb9f2602da9633144f",
+      "test_v16.py": "d9604459f61e317679626602427d54175170f1667c19f339fa039f8bcd19528a",
+      "tests.log": "e2b30dac5f21ca2df908b454197cde12ace091cc1caf77a1bbb669e4f018b0cc"
+    },
+    "v15": {
+      "evaluate_v07.py": "f3769bb87b386e203aef98ea6f5c4a9faba9fbad138285613948a038ae7555a3",
+      "evaluate_v08.py": "6edbe13ff796953a7c3b3176a032e2de5fc7998fddc0f48c116bec4e32292373",
+      "evaluate_v09.py": "78e9f2f0c2c714011fadccb96780e49ef2432a7de45b5dc1342497da66d0ca4b",
+      "evaluate_v10.py": "fb0d045c140c4cec3b369371361a125b5d4ab9c6bbd566788abb5d66f9a7b050",
+      "evaluate_v11.py": "ab3245e2efc483874ffc41dd772b31c7073b64e2a796edbaffbd094e0096675d",
+      "evaluate_v12.py": "e944c12b17545c6e13b081af57030fd5776f3a6ee2f4c9174216eee319204278",
+      "evaluate_v13.py": "956a1b5bcd4d9e1c8c7451abc975ad90f650dff913027044bd274b1af9797ce1",
+      "evaluate_v14.py": "8d2d29079678030fff39ff87d96ff37a5c4f31d91b0611c3677248035bd6f985",
+      "evaluate_v15.py": "d95916ec5be6ac39d7a57db7db97c3882e0a31f08fc150be74af44d410ea8e57",
+      "m1dq-wire-schema-v0.4.json": "32e06dff99b9cec09692e6fbb5250ef3162e928de62dd1cb8465cfca6d6b3345",
+      "m1dq_generator_v04.py": "af8a83be6dc3828e49eac8e3b9d9c46adf7cd83c57a878beead7e7b7c7cb5685",
+      "model-matched-vs-mismatched-transfer-and-risk-control-replication-v1.5.md": "8d24c0698af4b0ab4b20b20797a70e5af3eb8714b715b5423aeca7b0b1860c66",
+      "results_v14.json": "fbc93b2a13793283206f75217e61750e708df9839dd95a70144cfa66bf7695b4",
+      "results_v15.json": "59dffe19db0fe3253f6578be731817ec8ceecc2692590c504dd82a0ad85d3489",
+      "run.log": "f4e31ddd65069f69909ac5f4e08f3a17bd2efd0ba71804aba204affda36af491",
+      "run_large.log": "b7b5235f1c1a40b6f8534b0d741df1b175eed3c941671296f4cf66c1c13f2989",
+      "test_v14.py": "612e8d027e08ecfd2747253738d0bd263b95c72e3e17b42170eb07516a9bb766",
+      "test_v15.py": "34ccee8dee42ca6ccfbeea355a5624057fc576442a2c55a3fd85e8639d5814a9",
+      "tests.log": "8b2ac8be1eaf4df106e1e94d99de6a868516336a246c9567d3a8177ad8865a6d"
+    },
+    "v14": {
+      "evaluate_v07.py": "f3769bb87b386e203aef98ea6f5c4a9faba9fbad138285613948a038ae7555a3",
+      "evaluate_v08.py": "6edbe13ff796953a7c3b3176a032e2de5fc7998fddc0f48c116bec4e32292373",
+      "evaluate_v09.py": "78e9f2f0c2c714011fadccb96780e49ef2432a7de45b5dc1342497da66d0ca4b",
+      "evaluate_v10.py": "fb0d045c140c4cec3b369371361a125b5d4ab9c6bbd566788abb5d66f9a7b050",
+      "evaluate_v11.py": "ab3245e2efc483874ffc41dd772b31c7073b64e2a796edbaffbd094e0096675d",
+      "evaluate_v12.py": "e944c12b17545c6e13b081af57030fd5776f3a6ee2f4c9174216eee319204278",
+      "evaluate_v13.py": "956a1b5bcd4d9e1c8c7451abc975ad90f650dff913027044bd274b1af9797ce1",
+      "evaluate_v14.py": "8d2d29079678030fff39ff87d96ff37a5c4f31d91b0611c3677248035bd6f985",
+      "independent-sensor-consistent-environment-and-published-selective-risk-baseline-v1.4.md": "dd9548db7b7a22e9dfba1e960b73be0b89269d4d91f1bc3f6becea62320cf622",
+      "m1dq-wire-schema-v0.4.json": "32e06dff99b9cec09692e6fbb5250ef3162e928de62dd1cb8465cfca6d6b3345",
+      "m1dq_generator_v04.py": "af8a83be6dc3828e49eac8e3b9d9c46adf7cd83c57a878beead7e7b7c7cb5685",
+      "results_v14.json": "fbc93b2a13793283206f75217e61750e708df9839dd95a70144cfa66bf7695b4",
+      "run.log": "af23c1207290f6e7869128029a422de2c667b3253bd13425d82c47621bad2cb9",
+      "test_v14.py": "612e8d027e08ecfd2747253738d0bd263b95c72e3e17b42170eb07516a9bb766",
+      "tests.log": "2fd2e8674bf45c65591b50cb9276b25ad0f365800726a2fd0995fe63bee2a3e0"
+    }
+  },
+  "bundle_members_unchanged_after_all_runs": true,
+  "publication": {
+    "citation": "Geifman, Y. and El-Yaniv, R. (2017). Selective Classification for Deep Neural Networks. NeurIPS 30.",
+    "text_used": "arXiv:1705.08500v2 (https://arxiv.org/pdf/1705.08500v2)",
+    "sha256": "91899dfcbc41553f571f7a491839733e4d16f81d82e9274278e8f06ffc42022b",
+    "stored_in_repository": false,
+    "neurips_proceedings": "not reachable from workspace shell; read via summarising web fetch only (wording unverified)"
+  },
+  "execution_environment": {
+    "os": "Ubuntu 24.04.5 LTS (Linux, x86_64, glibc 2.39)",
+    "python": "3.13.18 (venv created for T03)",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "jsonschema": "4.26.0"
+    },
+    "env_vars": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONHASHSEED": "0 (primary); unset (rerun 04)"
+    }
+  },
+  "independent_check_environment": "Claude Science Python kernel on the same cloud machine; imports no M1d-Q code",
+  "original_environment": {
+    "python": "UNKNOWN",
+    "os": "UNKNOWN",
+    "note": "not recorded in bundle"
+  },
+  "historical_configuration": {
+    "seed": 71027,
+    "seed_source": "evaluate_v10.SEED (v16.SEED=71027 declared)",
+    "sizes_per_environment": {
+      "train": 180,
+      "calibration": 650,
+      "verification": 850,
+      "test": 320,
+      "shift_each": 240,
+      "shift_conditions": 4
+    },
+    "environments": [
+      "M1c",
+      "E2_cumulative"
+    ],
+    "evidence_modes": [
+      "no_acquire",
+      "always_acquire"
+    ],
+    "target": 0.05,
+    "delta_per_configuration": 0.0125,
+    "sgr_iterations": 9,
+    "sgr_per_test_delta": 0.001388888888888889,
+    "grid_candidates": 32,
+    "grid_per_test_alpha": 0.000390625,
+    "verification_alpha": 0.0125,
+    "prefit_margins": {
+      "M1c": 0.05,
+      "E2_cumulative": -0.1
+    },
+    "entry_point_reproduces_report": "yes - compare() hard-codes the reported sizes (checked, not assumed)"
+  },
+  "commands": {
+    "01": "python -m unittest test_v16 -v",
+    "02": "python evaluate_v16.py",
+    "03": "python -m unittest test_v16 -v (after run)",
+    "04": "python evaluate_v16.py (PYTHONHASHSEED unset, separate copy)",
+    "05": "python tools/sgr_harness.py run_v16_harness results/instrumented",
+    "06-07": "results/independent-checks/independent_stats_t05.py",
+    "08": "python tools/compare.py"
+  },
+  "deviations": [
+    "D1: /usr/bin/time absent; T03 tools/timed.py wraps each command.",
+    "D2: historical results_v16.json renamed in run copies so the reproduction cannot read it.",
+    "D3: supplementary harness for quantities v1.6 does not save (threshold enumeration, grid internals); calls unmodified functions, source hashes asserted.",
+    "D4: NeurIPS proceedings unreachable from workspace shell; arXiv v2 used as primary text, NeurIPS cross-checked via summarising fetch.",
+    "D5: publication PDF not stored in repository (third-party copyright); URL and hash recorded."
+  ]
+}

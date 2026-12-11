@@ -1,0 +1,16 @@
+id,property,status_or_value,locator,checks,evidence_tier,verdict,scope_note
+S-01,Masks,"C0 FULL/FULL/FULL; C1 FULL/FULL/EMPTY; C2 FULL/{Go,Delay}/EMPTY; C3 = C1",condition_comparison.py:81-105 (text),P3 A02-*,IDENTITY_BY_CONSTRUCTION,IDENTITY_ONLY,frozen masks; no generator
+S-02,Delta_L2 identity,"C1 vs C2 = n_CAUTION/N (531/9,135; 266/5,935)",research_audits/A18_1_step4_20261121/06_policy_pairwise_divergence.csv POL-*-C1C2,P3 A03-*-C1C2,IDENTITY_BY_CONSTRUCTION,IDENTITY_ONLY,P3D-09
+S-03,Proper-subset counterexample,"15 of 16 subsets X of FULL (all X != FULL, incl. EMPTY = CAUTION shutdown) give the same C1-vs-X divergence",P3 A04 enumeration,P3 A04-*,IDENTITY_BY_CONSTRUCTION,IDENTITY_ONLY,"estimand cannot justify {Go, Delay}, cannot distinguish graded restriction from shutdown, shows no interception, establishes no novelty (P3D-09)"
+S-04,C1 = C3,"0/9,135; 0/5,935",research_audits/A18_1_step4_20261121/06_policy_pairwise_divergence.csv POL-*-C1C3,P3 A02-mask-C3; A03-*-C1C3,IDENTITY_BY_CONSTRUCTION,IDENTITY_ONLY,simplified port
+S-05,"C0-C1, C0-C2",UNSAFE share; CAUTION+UNSAFE share,research_audits/A18_1_step4_20261121/06_policy_pairwise_divergence.csv,P3 A03; P4 N02-*,IDENTITY_BY_CONSTRUCTION,IDENTITY_ONLY,
+S-06,Theorem C.1 ideal totality,SPECIFIED; IMPLEMENTED IN HISTORY over complete-case valid rows (max-severity),docs/canonical/appendix-c-formalisation.md:677; scripts/canonical_figures.py:141,"T11, T06",T-FORMAL + T-P2,QUALIFY,valid values only
+S-07,Theorem C.1b operational totality / Corollary C.1b.1 fail-safe,SPECIFIED; NOT IMPLEMENTED for w/r/o (rows dropped),"docs/canonical/appendix-c-formalisation.md:709,733; scripts/canonical_figures.py:127","T12, T13, T01",T-FORMAL + T-P2,QUALIFY,DSC-P2-01 (High)
+S-08,g_t(bottom) = UNSAFE,IMPLEMENTED IN HISTORY (default UNSAFE),scripts/canonical_gt.py:97,T09,T-P2,VERIFIED_WITHIN_SAVED_SCOPE,time only
+S-09,"Range validation, freshness, startup refusal",SPECIFIED; NOT IMPLEMENTED,"P2 06 FS-05, FS-06, FS-10",,T-P2,NOT_SUPPORTED (as implemented),"DSC-P2-02, DSC-P2-03"
+S-10,Theorem C.2 / Corollary C.2 nesting,SPECIFIED; true by mask definition,"docs/canonical/appendix-c-formalisation.md:844,876","T14, T15; P3 A02-sets",T-FORMAL + IDENTITY_BY_CONSTRUCTION,IDENTITY_ONLY,
+S-11,Theorem C.3 Safety Dominance,SPECIFIED; PROTOTYPE-TESTED for caller-supplied S; NOT CONNECTED to classifier,docs/canonical/appendix-c-formalisation.md:908; p2/08 139/139; batch5 F1/F2 0,"T16; P3 A15, A14",T-FORMAL + T-P2 + SYNTHETIC_OR_SIMULATED,QUALIFY,DSC-P2-04
+S-12,historical_replay.py dominance check,compares A_AI[s] with itself,scripts/historical_replay.py:246,T10; Step 3 A-07,T-P2 (code text),NOT_SUPPORTED (vacuous),never cite
+S-13,Reasons / provenance annotations,SPECIFIED; NOT IMPLEMENTED,appendix-c C.2.0.8; CLAUDE.md,,T-DOC,NOT_SUPPORTED (as implemented),
+S-14,L2 -> L3 interface,NOT CONNECTED,P2 06 FS-11,,T-P2,NOT_SUPPORTED (as implemented),DSC-P2-04; P3D-10
+S-15,Full advisory vocabulary reachable,PROTOTYPE: only Delay generated; DepartureTime/Duration unreachable,data/journal1-layer3-prototype/batch5-fidelity-evaluation/rule-activation-summary.csv,P3 A14-*,SYNTHETIC_OR_SIMULATED,NEGATIVE_SUPPORTED,FND-34

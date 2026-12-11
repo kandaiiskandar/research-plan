@@ -1,0 +1,26 @@
+{
+ "assumptions": 63,
+ "claims": 13,
+ "expert_questions": 5,
+ "inherited": 29,
+ "linked": 8,
+ "literature_passages": 18,
+ "new_p5d": 9,
+ "other_citations": 10,
+ "priority": {
+  "CRITICAL": 8,
+  "HIGH": 15,
+  "LOW": 21,
+  "MEDIUM": 19
+ },
+ "status": {
+  "CONFLICTING": 11,
+  "DIRECTLY_VERIFIED_WITHIN_RECORD": 6,
+  "DOCUMENTED_SOURCE": 11,
+  "NOT_APPLICABLE": 2,
+  "NOT_IMPLEMENTED": 5,
+  "RESEARCHER_DEFINED": 12,
+  "TRANSFER_EXTRAPOLATED": 5,
+  "UNVERIFIED": 11
+ }
+}

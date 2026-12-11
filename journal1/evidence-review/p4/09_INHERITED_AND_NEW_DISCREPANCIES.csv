@@ -1,0 +1,30 @@
+origin,id,severity,status,summary,handling
+INHERITED_P3,P3D-01,Medium,OPEN,EXP-07 / FND-19 rest on one agent computation with canonical code; no P1/P2/DSC-07 verification; 98.71% numerator unsaved,verbatim status; not superseded
+INHERITED_P3,P3D-02,Low,OPEN,two different populations; all-hours figures P0-only,verbatim status; not superseded
+INHERITED_P3,P3D-03,Low,CORRECTED_IN_P3_RECORDS,rows are not executions,verbatim status; not superseded
+INHERITED_P3,P3D-04,Low,CORRECTED_IN_P3_RECORDS,overstates original-code comparison,verbatim status; not superseded
+INHERITED_P3,P3D-05,Low,CORRECTED_IN_P3_RECORDS,superseded,verbatim status; not superseded
+INHERITED_P3,P3D-06,Low,CORRECTED_IN_P3_RECORDS,"a saved documentary trace exists; it is a consistency record, not a computation",verbatim status; not superseded
+INHERITED_P3,P3D-07,Info,OPEN,slope (i) source located; slope (ii) P0-only,verbatim status; not superseded
+INHERITED_P3,P3D-08,Medium,OPEN (carries DSC07-02),window state numerators have no fully independent recount; only denominators are independent (P1),verbatim status; not superseded
+INHERITED_P3,P3D-09,Medium,OPEN (evaluation design),the comparison cannot discriminate the chosen CAUTION vocabulary; C3 zero divergence is a structural identity,verbatim status; not superseded
+INHERITED_P3,P3D-10,Medium,OPEN (carries DSC-P2-01..04),no empirical demonstration of the safety contract end to end; operational fail-safe not implemented,verbatim status; not superseded
+INHERITED_P3,P3D-11,Low,OPEN,documentary only,verbatim status; not superseded
+INHERITED_P3,P3D-12,Info,NOTED,internal correction inside an excluded experiment,verbatim status; not superseded
+INHERITED_P3,P3D-13,Low,OPEN,rounding to 1 dp,verbatim status; not superseded
+INHERITED_P3,P3D-14,Info,CORRECTED_BY_R1,superseded by R1,verbatim status; not superseded
+INHERITED_P3,P3D-15,Info,OPEN,no evidence,verbatim status; not superseded
+INHERITED_P3,P3D-16,Info,NOTED,no data,verbatim status; not superseded
+INHERITED_P3,P3D-17,Low,OPEN,holds only for caller-supplied S in Layer 3,verbatim status; not superseded
+INHERITED_DSC07,DSC07-01,Medium,OPEN,'Parity is exact' and 'parity exact over all tested fixtures' overstate what was executed against original code. Only 35 of 62 fixtures carry an original-code result; 27 are checked against stated exp,verbatim status; not superseded
+INHERITED_DSC07,DSC07-02,Medium,OPEN,"Path B imports no original module, but it loads Step 3's 08_reconstruction_reference.py through importlib. The 'two independent paths' are therefore the original code and the auditor's own Step 3 tran",verbatim status; not superseded
+INHERITED_DSC07,DSC07-17,Medium,OPEN,"The common-period numerator 383 exists only in Path B output. Path A printed 6.45% at 2 dp; 383 is the unique integer over 5,935 that rounds to 6.45%, so the paths are consistent, but neither P1 nor P",verbatim status; not superseded
+INHERITED_P2,DSC-P2-01,High,OPEN per D-022 (P2 11 has no status column),"The missing-input fail-safe for wind, rain rate and wave height is formally specified but not implemented. The replay removes null rows before classification, and the vectorised comparisons would clas",verbatim; not superseded
+INHERITED_P2,DSC-P2-02,Medium,OPEN per D-022 (P2 11 has no status column),"Physical-range validation and freshness resolution are specified, but not implemented anywhere; age_i is deliberately unspecified.",verbatim; not superseded
+INHERITED_P2,DSC-P2-03,Medium,OPEN per D-022 (P2 11 has no status column),The startup refusal for an unconfigured vessel is not implemented. The failure code is documented but never raised.,verbatim; not superseded
+INHERITED_P2,DSC-P2-04,Medium,OPEN per D-022 (P2 11 has no status column),"The Layer 3 interface accepts EXCLUDED for w, r, o and t and treats it as inactive. It does not enforce D = {m} or D1, and it cannot distinguish a declared exclusion from a faulted input. Safety Domin",verbatim; not superseded
+INHERITED_LEDGER,F-053,Low,Open: carry forward (D-026),CLM rows not standalone proof; CLM-09 literature rationale not assessed,verbatim
+NEW_P4,P4D-01,Info,OPEN,"P3 03 EXP-08 row lists no p3_check_ids, although P3 A05-*-g_w-* (tagged EXP-06) verify its window figures",points to P3D-02; does not supersede it
+NEW_P4,P4D-02,Low,OPEN,"Lock line 113 calls the wind result a 'Structural zero', but the W_C null is data-specific (g_w enters window CAUTION once in PRIMARY); the term collides with g_m's structural exclusion",points to P0 DSC-03 and FND-11
+NEW_P4,P4D-03,Info,OPEN,"'201 days' and '85-123 independent events' occur in P0/P3 documents only; a search of the saved Step 2-4, P1, P2, DSC-07 and P3 artefacts finds them only in P3 09/10/12 (restatements)",refines P3D-11; does not supersede it
+NEW_P4,P4D-04,Low,OPEN,"P0 FND-23 registers PRIMARY activation/binding only; RESOLUTION values (g_o 436/253/183, g_r 14/13/1) are saved in Step 4 05 but not registered",completeness gap; recorded in 03 and 07

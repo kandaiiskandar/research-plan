@@ -1,0 +1,52 @@
+{
+  "E2_exchangeable": {
+    "outcomes_enumerated": 720,
+    "total_probability": "1",
+    "ALG2": {
+      "P_accept": "1/6",
+      "P_err_and_accept": "1/6",
+      "conditional_risk": "1",
+      "E_W_test": "2/15",
+      "E_mean_W_all_n_plus_1": "-1/180",
+      "eq17_equality_holds": false
+    },
+    "SUP_eq7": {
+      "P_accept": "1/6",
+      "P_err_and_accept": "1/6",
+      "conditional_risk": "1",
+      "E_W_test": "2/15",
+      "E_mean_W_all_n_plus_1": "-1/180",
+      "eq17_equality_holds": false
+    }
+  },
+  "E3_iid_discrete": {
+    "outcomes_enumerated": 64,
+    "total_probability": "1",
+    "ALG2": {
+      "P_accept": "16807/100000",
+      "P_err_and_accept": "50421/1000000",
+      "conditional_risk": "3/10",
+      "E_W_test": "16807/1000000",
+      "E_mean_W_all_n_plus_1": "-50421/2000000",
+      "eq17_equality_holds": false
+    },
+    "SUP_eq7": {
+      "P_accept": "16807/100000",
+      "P_err_and_accept": "50421/1000000",
+      "conditional_risk": "3/10",
+      "E_W_test": "16807/1000000",
+      "E_mean_W_all_n_plus_1": "-50421/2000000",
+      "eq17_equality_holds": false
+    }
+  },
+  "E2_cases": {
+    "score0_is_test": {
+      "lam_ALG2": "5",
+      "count": 120
+    },
+    "score0_in_calibration": {
+      "lam_ALG2": "NULL",
+      "count": 600
+    }
+  }
+}

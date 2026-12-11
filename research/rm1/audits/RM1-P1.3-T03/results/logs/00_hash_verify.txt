@@ -1,0 +1,2 @@
+m1dq-risk-coverage-deadline-v1.9.zip: OK
+m1dq-risk-target-power-baseline-v2.0.zip: OK

@@ -1,0 +1,11 @@
+id,item,status,links,scientific_approval,eligibility_is_not_approval
+DB-01,LOA < 10 m (Korea) transferred to < 10 GRT,TRANSFER_EXTRAPOLATED,FND-31; A5-002/A5-003; P5D-08,false,true
+DB-02,"Yaakob 1.25 m is the SS3 band ceiling, not a tested value",CONFLICTING,P5D-01; A5-005,false,true
+DB-03,2.8 m medium UNSAFE boundary has no recorded derivation,UNVERIFIED,FND-32; N-018,false,true
+DB-04,marine warning pinned SAFE (D = {m}); figures are lower bounds,NOT_IMPLEMENTED (no archive),FND-21,false,true
+DB-05,night => UNSAFE is a conservative designer choice,RESEARCHER_DEFINED,FND-14; A5-029,false,true
+DB-06,Ribut Petir persistence condition not applied by g_r,NOT_IMPLEMENTED,P5D-06,false,true
+DB-07,"{Go, Delay} CAUTION vocabulary rationale",CONFLICTING,CLM-09; A5-039/A5-040; P5D-03/P5D-04,false,true
+DB-08,no Sabah expert threshold authority,UNVERIFIED,EQ-01..05 (P5),false,true
+DB-09,Delay usefulness without a forecast of improvement,UNVERIFIED,A5-043b,false,true
+DB-10,source/designer split,WITHHELD,N-017; CLM-08,false,true

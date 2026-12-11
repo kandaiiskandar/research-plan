@@ -1,0 +1,17 @@
+SOURCE: Google Doc 198JWpAZVY-MAeTW55_53uaNy1oXbNZifLLGeDkUk6oQ "RM1-P1.4-T02 v1.0", read via Google Drive read_file_content by Claude, 2026-12-07 (S01). Identifier-defining lines of sections 14, 15, 16 and 19 (one bold definition per line, as in the source).
+# 14
+**MF01** **MF02** **MF03** **MF04** **MF05** **MF06** **MF07** **MF08** **MF09** **MF10** **MF11** **MF12** **MF13** **MF14** **MF15** **MF16** **MF17** **MF18**
+# 15
+**MA01** **MA02** **MA03** **MA04** **MA05** **MA06** **MA07** **MA08** **MA09** **MA10** **MA11** **MA12**
+(prose, not a definition) MA01–06 primarily statistical; MA07–10 primarily computational; MA11–12 evaluation and operational interpretation.
+# 16
+**MR01** **MR02** **MR03** **MR04** **MR05** **MR06** **MR07** **MR08** **MR09** **MR10** **MR11** **MR12** **MR13** **MR14** **MR15** **MR16**
+# 19
+**SV01** **SV02** **SV03** **SV04** **SV05** **SV06** **SV07** **SV08** **SV09** **SV10**
+# Numerical specification values quoted in T02 (for VP comparison)
+CP alpha=.05: 1/50 9.139813%; 2/100 6.161920%; 10/500 3.368827%; 150/2 U 4.137496989% p .018154055; 100/2 U 6.161920040% p .118262981; 99/1 U 4.702123973% p .038704845; U(1,90,.05)=.0516258750058
+m_min eps=.05 k=0..3: a=.05 59,93,124,153; .05/12 107,150,187,221; .05/40 131,176,215,251; .05/49 135,181,220,256; .05/245 166,215,257,295; .05/8 99,141,177,210
+Power alpha=.00125 eps=.05 r1=.01 N=100,200,400,800,1200,2000: q=1 0%,40.464568%,94.976258%,99.999008%,99.99999987%,~100%; q=.25 0%,5.6888e-32%,0.00800396%,43.093832%,80.656201%,99.156577%; .99^59=.5526834772
+Six candidates p=(.004,.018,.073,.011,.042,.120): Bonferroni .05/6 rejects A only; fixed ABCDEF rejects A,B; ABDECF rejects A,B,D,E. (Holm not stated in T02.) 1-.95^40=87.148784%; Bonferroni ~4.88%
+Eight candidates alpha=.05/8: p P1..P8 = .0275836904 .0076514281 .0240675948 .0040520416 .0010241143 .0090483764 .0028428601 .0008560688; passes P4,P5,P7,P8; selects P8
+T02-C04: N=200,q=.25 power 5.6888e-34 probability

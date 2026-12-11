@@ -1,0 +1,7 @@
+review_item,severity,target,disposition,detail
+R5-01,Medium,A5-035,CORRECTED_BY_OVERLAY,split into A5-035a (DIRECTLY_VERIFIED_WITHIN_RECORD) and A5-035b (UNVERIFIED); S1 wording
+R5-02,Low/Medium,A5-036,CORRECTED_BY_OVERLAY,split into A5-036a (DIRECTLY_VERIFIED_WITHIN_RECORD) and A5-036b (UNVERIFIED)
+R5-03,Low,A5-043,CORRECTED_BY_OVERLAY,"split into A5-043a (DIRECTLY_VERIFIED_WITHIN_RECORD, S2 scope) and A5-043b (UNVERIFIED); forecast input remains NOT_IMPLEMENTED as a note"
+R5-04,Info,P5 02 execution log,DOCUMENTED,04_EXECUTION_DISCLOSURE_ADDENDUM.md; original record preserved verbatim; E1 container files retained
+INHERITED,,P5 10 (29 inherited + 8 linked + P5D-01..09),UNCHANGED,by reference: journal1/evidence-review/p5/10_INHERITED_AND_NEW_DISCREPANCIES.csv sha 91134be99d058d13f3ce693e42731a3050ca91092ab7eec497aec1d33a438b7c
+P4,,P4 03/08 verdicts,UNCHANGED,P4 03 sha c8ebc730e16f1c9d7d14c4db46f7270c60a98c9a2b64f98221515b0fcd8a2b8c

@@ -1,0 +1,25 @@
+=== [01_test_v13_on_historical_results] 2026-12-06T08:52:23Z cwd=/home/claude/t04/run_v13_tests_historical PYTHONHASHSEED=0 cmd: OPENBLAS_NUM_THREADS=1 python -m unittest -v test_v13.py
+    exit=0  2026-12-06T08:52:28Z
+    [harness] wall_seconds=4.580 children_max_rss_kib=100556 user_s=0.97 sys_s=0.12 exit=0
+=== [02_evaluate_v13_full] 2026-12-06T08:52:28Z cwd=/home/claude/t04/run_v13 PYTHONHASHSEED=0 cmd: OPENBLAS_NUM_THREADS=1 python -c import evaluate_v13 as v; v.run(n_cal=500,n_ver=1000,n_test=400)
+    exit=0  2026-12-06T08:52:48Z
+    [harness] wall_seconds=20.343 children_max_rss_kib=113508 user_s=20.05 sys_s=0.12 exit=0
+=== [03_test_v13_on_reproduced_results] 2026-12-06T08:52:48Z cwd=/home/claude/t04/run_v13 PYTHONHASHSEED=0 cmd: OPENBLAS_NUM_THREADS=1 python -m unittest -v test_v13.py
+    exit=0  2026-12-06T08:52:49Z
+    [harness] wall_seconds=0.861 children_max_rss_kib=100392 user_s=0.78 sys_s=0.07 exit=0
+=== [04_evaluate_v13_full_rerun_nohashseed] 2026-12-06T08:52:49Z cwd=/home/claude/t04/run_v13_rerun_nohashseed PYTHONHASHSEED=unset cmd: OPENBLAS_NUM_THREADS=1 python -c import evaluate_v13 as v; v.run(n_cal=500,n_ver=1000,n_test=400)
+    exit=0  2026-12-06T08:53:09Z
+    [harness] wall_seconds=20.332 children_max_rss_kib=113200 user_s=20.10 sys_s=0.05 exit=0
+=== [05_evaluate_v13_default_entrypoint] 2026-12-06T08:53:09Z cwd=/home/claude/t04/run_v13_smoke PYTHONHASHSEED=0 cmd: OPENBLAS_NUM_THREADS=1 python evaluate_v13.py
+    exit=0  2026-12-06T08:53:14Z
+    [harness] wall_seconds=4.751 children_max_rss_kib=102684 user_s=4.61 sys_s=0.09 exit=0
+=== [06_test_v13_on_smoke_results] 2026-12-06T08:53:14Z cwd=/home/claude/t04/run_v13_smoke PYTHONHASHSEED=0 cmd: OPENBLAS_NUM_THREADS=1 python -m unittest -v test_v13.py
+    exit=1  2026-12-06T08:53:15Z
+    [harness] wall_seconds=0.811 children_max_rss_kib=100632 user_s=0.75 sys_s=0.06 exit=1
+=== [07_candidate_harness] 2026-12-06T08:54:09Z cwd=run_v13_harness cmd: python tools/candidate_harness.py run_v13_harness results/instrumented
+candidates 980 source unchanged True
+
+[harness] wall_seconds=20.828 children_max_rss_kib=114136 user_s=20.52 sys_s=0.09 exit=0
+=== [08_independent_statistics] 2026-12-06 Claude Science Python kernel (Python service interpreter; scipy, numpy, pandas), runs run_wfk2kmdrkrrvwgpps80d0z4c7x, run_pkb9nja1jfvdq92badtmz57efc, run_dqpx62st8n1qeetc5cc3eyzdye (AttributeError at final summary line, variable-name clash; three tables written), run_1nqvrqvey0gkfgke6a4cgzgp5h (summary JSON written)
+=== [09_independent_script_rerun] run_hqastxzaed5q87na53a6psp82m: python results/independent-checks/independent_stats_t04.py results/instrumented orig/results_v13.json <tmp>  -> exit 0; all four output files byte-identical to results/independent-checks/
+=== [10_field_comparison] /home/claude/t03/venv/bin/python tools/compare.py results/RM1-P1.3-T04-result-comparison.csv -> 11,082 rows (see reproduction report section 3)

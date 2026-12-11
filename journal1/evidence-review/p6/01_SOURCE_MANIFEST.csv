@@ -1,0 +1,33 @@
+path,read_scope,sha256_before,bytes,git_blob
+journal1/evidence-review/p3/SHA256SUMS.txt,full,637ff5016bc2b99af6ab3606934be0b3af80afa90207dfcb4deda2c5cc07c65c,3444,ec9b1b5276ad4ce4f14c47d2bb48082b32df8a06
+journal1/evidence-review/p4/SHA256SUMS.txt,full,daf0b394e691df2fb63fe14d54f6d4d4a625fa0ba69f4822e9757c7ec29e49cf,3439,6427c7fefb18143205d373dbf606916a46db9d89
+journal1/evidence-review/p5/SHA256SUMS.txt,full,538ff1e151ccb8d68c60a121a3ce06c175c1b8b187e9e0a90b0216af63007e3a,3322,5b0eba216ad32dfc09ad983e89054fe72328414d
+journal1/evidence-review/p5r/SHA256SUMS.txt,full,3d742266aa67e2dfbed613ef6519bbba4b18848e563b4fcd1ac40e0ef3d5e7cc,2337,1da86f2ed7bb99783179c97b1ac23eed7a35f1ce
+journal1/evidence-review/p0_v0.2/06_Claims_Register.csv,full,194a8b0b561718d778fd10235b02470d3c70109d124d04710f98babaa63164ce,8740,68e7dd4e03d2e8976b2881d9996b23db3c103c61
+journal1/evidence-review/p0_v0.2/04_Findings_Register.csv,full,afc978d1f18bf69329335c92db154de43ef0029adbdd5f89630e2293428dde0c,20824,82c5c19cf2ef7515ce78fec87965e9479d69f204
+journal1/evidence-review/p0_v0.2/03_Experiment_to_RQ_Matrix.csv,full,c34974e382538fe18f8ac1e8c545ac48836c80ab3e00431d9b21d1fe6b1143b1,8771,783ca54e6deb9528b50f500017276e8ae84a82da
+journal1/evidence-review/p3/03_EXPERIMENT_SCOPE_AND_ELIGIBILITY.csv,full,3f5ae24809c10c6d797fa26d52acbc428ddad972f6c2747dbbbc4e9ec0de8d40,14139,09e60408c5cda6fcdbfba5aa4e596177c53e4a5c
+journal1/evidence-review/p3/12_DISCREPANCIES.csv,full,a3a638f8fd8e89544098703c7c2786635b78f0aa6344f744c0afd616f018b0c6,4381,530e321c4e0b7165f106023625046362251d8adc
+journal1/evidence-review/p3/08_RQ3_COMPONENT_ATTRIBUTION.csv,full,fb3e97b48ff0193fecae38b655e006950334b86aba89e29c743feadeb3a9e279,2637,573a8ccd12ee175d936360da83f390d94ee3853a
+journal1/evidence-review/p4/03_FND_MASTER_VERIFICATION.csv,full,c8ebc730e16f1c9d7d14c4db46f7270c60a98c9a2b64f98221515b0fcd8a2b8c,33793,39d7847fcf8684fcbc3c83921f8c515f0db451e0
+journal1/evidence-review/p4/06_NEGATIVE_AND_NULL_RESULTS.csv,full,c7d7d7d22976f22304eb4e5dffddd00dd10a076801ddcaba7cd74cae0236b015,4719,3c13d3535984f1801c598f49694f3029a7f814fc
+journal1/evidence-review/p4/08_CLAIM_ELIGIBILITY_AND_DEPENDENCIES.csv,full,a5528c601cce29813f3f68ce9e2f71002c128ddf6007b862447eddffe5f651c8,9006,b19de62e07343cb5bb458cafabfee91a3e75a514
+journal1/evidence-review/p4/09_INHERITED_AND_NEW_DISCREPANCIES.csv,full,75c08150e6fec95859c448850ad3cfe7811767012fd9461c80850dc749b73549,4995,a7bb1bd30d6284b7e92e99d63acbaec7980b8cec
+journal1/evidence-review/p5/03_ASSUMPTION_EVIDENCE_LIMITATION_MATRIX.csv,full,2d77a1204b0ad664beccdd1ae704d390e257c0194635baf8b8574e1625478870,22546,9ebdf8e2d7c755a43cdb57ba4ba9c1b72232af49
+journal1/evidence-review/p5/10_INHERITED_AND_NEW_DISCREPANCIES.csv,full,91134be99d058d13f3ce693e42731a3050ca91092ab7eec497aec1d33a438b7c,7831,58fbfd2f341443167e573e1d284e811496a2a785
+journal1/evidence-review/p5/11_RQ_TO_ASSUMPTION_AND_CLAIM_MATRIX.csv,full,a39e685377c8c33758c69dc5f751dabb375fe56450bf267ce583ef1843ca0d31,2305,3ddfd4e42a0bd5e3f7f1aac86ef855fcfdc10f03
+journal1/evidence-review/p5r/03_ASSUMPTION_CORRECTIONS.csv,full,5190891652b5bee03eab2094b86206d25f9d8571ad989597b96620d629af8698,9504,70963fdd78fa21f998c31a2c74b45caa04af7a83
+journal1/evidence-review/p5r/06_STATUS_COUNT_OVERLAY.json,full,d2462392721912a8a6b08ef337de0847744fc534101e46510482a045e1d10e67,980,cb2480a28ae2c6b9a6daec2cafb546c0bdd81142
+docs/analysis/final-research-chain-lock.md,"sections A, C, D, E, O, P",b4373c7796bf8aba7287decffb59372a46732e3a9f831ee685d39d25045e755d,28655,50bd2fcfe169db439ec1fdf17522e22a614b1ab3
+journal1/evidence-review/p6/07b_P6_PASSAGE_PLAN.csv,full,P6_FILE,,
+docs/canonical/discussion-notes-governance-gap-precedents-and-formal-foundations.md,lines 1-230 (frozen comparison locators),f1ee271d4c616c89280412aa430aff6412df5bd4046072f414704f940a940121,21184,7d28e74871dd5066814d9f9cd35a2b0af247f0ce
+docs/canonical/review-protocol.md,"lines 27, 52, 54, 59, 124",7dd30ec2a4b92cc94280199548184ec8f97fdee3e9b5d4ced5799d28d2429eab,20227,d332b8c9f79f2aa0254a05831d823645e8dd5840
+docs/justification/unified-governance.md,line 183,7b18b7798263c0675a8efa29a62082db0b287af672f8ea31daab6fd0d343ef9a,40455,9cc7d5c58610fcb5d5a76f32c08597ff78382052
+notes/Implementing Artificial Intelligence in Safety-Critical Systems during Operation- Challenges and Extended Framework for a Quality Assurance Process.md,"full (OI-1, passage location only)",ae52bb5b11a244fce477ef98017693e11151e7ee092a055a5d5e22b882873bfc,24006,ed736037f451ea3adcab61ecfb7a14d5a057beb2
+notes/Towards Guaranteed Safe AI- A Framework for Ensuring Robust and Reliable AI Systems.md,"full (OI-1, passage location only)",9f67cd28b040506e13c22195fdd66e604394b02c891460e3abf9323c03ae2208,27453,681be2d5223803812135b96e8c6ce920503cd4de
+notes/Architectural tactics to achieve quality attributes of machine-learning-enabled systems- a systematic literature review.md,"full (OI-1, passage location only)",6fd9dd8b66e919cae2cf423b578ba2f55c8ea10497b3f62bfca6672b9b789d46,21611,c233a3a953d1c6f1f931f9d3c35152dc9c09b5ee
+notes/Shielded Reinforcement Learning- A review of reactive methods for safe learning.md,"full (OI-1, passage location only)",7e3d6a6ccf2b2e1f4ab1bcb9a7f6a51b1ac5e5e9bb046b99e81c441fec155f0f,25551,04b8734b171747c9d266a34a6164721cde2f94d6
+papers/sources/Implementing Artificial Intelligence in Safety-Critical Systems during Operation: Challenges and Extended Framework for a Quality Assurance Process.pdf,"targeted passages per 07b: PC-01 p.5-6, Fig. 2; PC-02 p.6, Fig. 2 and adjacent text; PC-03 p.6; PC-04 p.6, Discussion; PC-05 p.2, Introduction; p.7, Conclusion; PC-06 p.5-6",46606b1d975712522dd61ba619ffcab6c6f3c72e6bd011cba1ad062bfe8e2870,2639227,352e9d45aeb0210130f2d4da768a0b364f2a13c8
+papers/sources/Towards Guaranteed Safe AI- A Framework for Ensuring Robust and Reliable AI Systems.pdf,"targeted passages per 07b: PC-07 p.1, Abstract; PC-08 p.16, deployment infrastructure; PC-09 p.1, Abstract; Section 4",134b9166470b3789bc85e4fc33edb075ad47e7ea64ae2d76b506b455e48c54dd,2086079,9fd879c11adfb984c9827ed4e9d7eb502b7d5a05
+papers/sources/Architectural tactics to achieve quality attributes of machine-learning-enabled systems- a systematic literature review.pdf,"targeted passages per 07b: PC-10 p.1, Abstract; PC-11 p.13, Table 3; p.8, s.4.1.4; p.7, Table 1; PC-12 p.13, Table 3 legend",c4b5ca8a19c79e1760d6e95f27fa732ca40643bea6f4f987a0e4fb8c7facb405,2357072,f89d76bc8dce0466c07a5a8b76243572170e5b0f
+papers/sources/Shielded Reinforcement Learning- A review of reactive methods for safe learning.pdf,"targeted passages per 07b: PC-13 p.2-3, Fig. 2; PC-14 p.3-6, s.III and Table 1; PC-15 p.3, s.III",12da57ff23199c7ad866171666c3768982b1a817b8c6c9d6e41fa95167dd9c99,604969,927305826bf0c2a3daf7e773b9dbfe7a12e6c5a7

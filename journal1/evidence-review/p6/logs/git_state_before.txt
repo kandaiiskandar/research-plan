@@ -1,0 +1,8 @@
+2026-11-23T00:53:47+00:00
+HEAD 56e41df83efc3a1b9f58bc0fcef60d21789330ed
+parent a72a6244e497ec37fbd13959823cdb2ab776de47
+branch j1/manuscript-v2-evidence-review
+ancestor_ok
+upstream: fatal: no upstream configured for branch 'j1/manuscript-v2-evidence-review'
+porcelain lines excluding p6/: 0
+untracked p6 files: 2

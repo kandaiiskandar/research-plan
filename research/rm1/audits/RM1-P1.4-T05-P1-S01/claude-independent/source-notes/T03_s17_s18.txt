@@ -1,0 +1,85 @@
+SOURCE: Google Doc 160FoYwlhcd3nPZCJSMD0alo3qSlGRzhoEpD-k7tEOqE "RM1-P1.4-T03 v1.0", read via Google Drive read_file_content by Claude, 2026-12-07 (S01). Verbatim copy of identifier-bearing lines of section 17 and section 18 (descriptions abbreviated after the identifier is not altered).
+# 17
+**DR01** — Unique dataset and experiment IDs.
+**DR02** — Generator version, seed and split provenance.
+**DR03** — Record statistical sampling unit.
+**DR04** — Justify independence at correct unit.
+**DR05** — Independent candidate construction for fixed-policy tests.
+**DR06** — Record calibration-dependent construction.
+**DR07** — Identify exact observation overlap.
+**DR08** — Identify shared latent scenarios.
+**DR09** — Declare intentional pairing.
+**DR10** — Freeze confirmatory protocol before evaluation.
+**DR11** — Separate historical development from fresh confirmation.
+**DR12** — Prevent hidden/future evaluator access.
+**DR13** — Record adaptation after evaluation.
+**DR14** — Reclassify reused confirmation.
+**DR15** — Preserve reproducibility separately from independence.
+**FR01** — Common initial information.
+**FR02** — Declare treatment-specific information differences.
+**FR03** — Match acquisition budgets for acquisition efficiency.
+**FR04** — Distinguish requests and usable acquisitions.
+**FR05** — Prevent retrospective access in deployable policies.
+**FR06** — Comparable action catalogue and advisor.
+**FR07** — Match or justify candidate-family differences.
+**FR08** — Align error scope and risk targets.
+**FR09** — Independently specified evaluation reference.
+**FR10** — Separate synthetic validity from operational harm.
+**FR11** — Declare varying environmental factors.
+**FR12** — Avoid single-factor attribution from bundled changes.
+**FR13** — Declare forecasting alignment/mismatch.
+**FR14** — Align construction and certification objectives or justify mismatch.
+**FR15** — Separate simulated delay from measured computation.
+**FR16** — Independently justify resource limits.
+**FR17** — Identical D5 numerical qualification conditions.
+**FR18** — Matched D4 evidence and guarantees.
+**EMR01** — Separate D4/D5 primary endpoints.
+**EMR02** — Preserve common risk estimand.
+**EMR03** — Exhaustive-reference agreement.
+**EMR04** — Report non-selection and invalid returns.
+**EMR05** — Preserve ties and numerical boundaries.
+**EMR06** — Distinguish coverage and useful availability.
+**EMR07** — Separate feasibility and power.
+**EMR08** — Account for random eligibility.
+**EMR09** — Separate design/calibration/evaluation sizes.
+**EMR10** — Justify independent repetitions.
+**EMR11** — False certification with known/justified risk.
+**EMR12** — Account for uncertainty in risk estimates.
+**EMR13** — Define practical computational effects.
+**EMR14** — End-to-end computational cost.
+**EMR15** — Include preprocessing and lookup construction.
+**EMR16** — Cold versus amortised performance.
+**EMR17** — Relevant candidate/evidence scales.
+**EMR18** — Peak and incremental memory.
+**EMR19** — Separate calibration/deployment.
+**EMR20** — Paired analysis and uncertainty.
+**EMR21** — Avoid pseudoreplication.
+**EMR22** — Predefine comparisons and analysis multiplicity.
+**EMR23** — Preserve reproducibility artefacts.
+**EMR24** — Predefine acceptance/falsification.
+# 18
+**EDR01** — Source controls: DR01 DR02.
+**EDR02** — Source controls: DR03 DR04 EMR21.
+**EDR03** — Source controls: DR05 DR06.
+**EDR04** — Source controls: DR07 DR08 DR11 DR14.
+**EDR05** — Source controls: DR09.
+**EDR06** — Source controls: DR10 DR13.
+**EDR07** — Source controls: DR12 FR05.
+**EDR08** — Source controls: FR01 FR02.
+**EDR09** — Source controls: FR03 FR04.
+**EDR10** — Source controls: FR06 FR07.
+**EDR11** — Source controls: FR08 EMR02.
+**EDR12** — Source controls: FR09 FR10 EMR06.
+**EDR13** — Source controls: FR11 FR12 FR13.
+**EDR14** — Source controls: FR14.
+**EDR15** — Source controls: EMR01.
+**EDR16** — Source controls: FR17 EMR03 EMR04 EMR05.
+**EDR17** — Source controls: FR18.
+**EDR18** — Source controls: EMR07 EMR08.
+**EDR19** — Source controls: EMR09 EMR10.
+**EDR20** — Source controls: EMR11 EMR12.
+**EDR21** — Source controls: EMR20 EMR22.
+**EDR22** — Source controls: FR16 EMR13 EMR17.
+**EDR23** — Source controls: FR15 EMR14 EMR15 EMR16 EMR18 EMR19.
+**EDR24** — Source controls: DR15 EMR23.
+**EDR25** — Source controls: EMR24.

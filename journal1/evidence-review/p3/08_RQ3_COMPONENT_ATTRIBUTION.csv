@@ -1,0 +1,15 @@
+config,population,component,enters_CAUTION,binds_final_CAUTION,CAUTION_masked_by_UNSAFE,enters_UNSAFE,population_CAUTION_or_N,binding_share,ties,status,locator,evidence_tier
+PRIMARY,window,g_o,877,518,359,524,531,97.55%,0,MEASURED,research_audits/A18_1_step4_20261121/05 DEC-PRIMARY-g_o; P2 window_caution_binding,T-S4+T-P2+P3-ARITH
+PRIMARY,window,g_r,15,13,2,5,531,2.45%,0,MEASURED,research_audits/A18_1_step4_20261121/05 DEC-PRIMARY-g_r; P2 window_caution_binding,T-S4+T-P2+P3-ARITH
+PRIMARY,window,g_w,1,0,1,0,531,0.0%,0,MEASURED,research_audits/A18_1_step4_20261121/05 DEC-PRIMARY-g_w; P2 window_caution_binding,T-S4+T-P2+P3-ARITH
+PRIMARY,window,g_t,0,0,0,3599,531,0.0%,0,"STRUCTURAL: codomain {SAFE, UNSAFE}; cannot bind CAUTION",research_audits/A18_1_step4_20261121/05 DEC-PRIMARY-g_t; P2 window_caution_binding,T-S4+T-P2+P3-ARITH
+PRIMARY,window,g_m,0,0,0,0,531,0.0%,0,STRUCTURALLY PINNED SAFE (D = {m}); lower bound,research_audits/A18_1_step4_20261121/05 DEC-PRIMARY-g_m; P2 window_caution_binding,T-S4+T-P2+P3-ARITH
+PRIMARY,all-daylight CAUTION (all hours of day),g_o,,,,,2091,98.71%,,IMPORTED_P0_AGENT_CHECK; numerator not saved,p0_v0.2/checks/p0_small_checks_output.json; denominator = Step 4 all-hours CAUTION,P0_SCOPING_EVIDENCE
+PRIMARY,all hours,g_w,2,0,,,43848,,,IMPORTED_P0_AGENT_CHECK; sole maximum 0,p0_v0.2/checks/p0_small_checks_output.json,P0_SCOPING_EVIDENCE
+RESOLUTION,window,g_o,436,253,183,164,266,95.11%,0,MEASURED,research_audits/A18_1_step4_20261121/05 DEC-RESOLUTION-g_o; P2 window_caution_binding,T-S4+T-P2+P3-ARITH
+RESOLUTION,window,g_r,14,13,1,2,266,4.89%,0,MEASURED,research_audits/A18_1_step4_20261121/05 DEC-RESOLUTION-g_r; P2 window_caution_binding,T-S4+T-P2+P3-ARITH
+RESOLUTION,window,g_w,0,0,0,0,266,0.0%,0,MEASURED,research_audits/A18_1_step4_20261121/05 DEC-RESOLUTION-g_w; P2 window_caution_binding,T-S4+T-P2+P3-ARITH
+RESOLUTION,window,g_t,0,0,0,2341,266,0.0%,0,"STRUCTURAL: codomain {SAFE, UNSAFE}; cannot bind CAUTION",research_audits/A18_1_step4_20261121/05 DEC-RESOLUTION-g_t; P2 window_caution_binding,T-S4+T-P2+P3-ARITH
+RESOLUTION,window,g_m,0,0,0,0,266,0.0%,0,STRUCTURALLY PINNED SAFE (D = {m}); lower bound,research_audits/A18_1_step4_20261121/05 DEC-RESOLUTION-g_m; P2 window_caution_binding,T-S4+T-P2+P3-ARITH
+RESOLUTION,all-daylight CAUTION (all hours of day),g_o,,,,,1110,97.66%,,IMPORTED_P0_AGENT_CHECK; numerator not saved,p0_v0.2/checks/p0_small_checks_output.json; denominator = Step 4 all-hours CAUTION,P0_SCOPING_EVIDENCE
+RESOLUTION,all hours,g_w,1,0,,,28501,,,IMPORTED_P0_AGENT_CHECK; sole maximum 0,p0_v0.2/checks/p0_small_checks_output.json,P0_SCOPING_EVIDENCE

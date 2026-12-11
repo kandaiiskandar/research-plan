@@ -1,0 +1,16 @@
+./research/non-degeneracy/causal/__pycache__
+./research/non-degeneracy/causal/__pycache__/causal_metrics.cpython-310.pyc
+./research/non-degeneracy/causal/__pycache__/causal_replication.cpython-310.pyc
+./research_audits/A18_1_step3_20261121/__pycache__
+./research_audits/A18_1_step3_20261121/__pycache__/08_reconstruction_reference.cpython-310.pyc
+./research_audits/A18_4_pass3A_r2/__pycache__
+./research_audits/A18_4_pass3A_r2/__pycache__/reproduce_acquisition.cpython-310.pyc
+./scripts/__pycache__
+./scripts/__pycache__/canonical_gt.cpython-310.pyc
+./scripts/sensitivity/__pycache__
+./scripts/sensitivity/__pycache__/solar.cpython-310.pyc
+./scripts/sensitivity/__pycache__/threshold_sensitivity.cpython-310.pyc
+37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4  .pytest_cache/CACHEDIR.TAG
+3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd  .pytest_cache/.gitignore
+73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad  .pytest_cache/README.md
+c457fff33f9b5a09d2ea9bde13f6663dc68b1524b88d15d0db448aed5d53abbc  .pytest_cache/v/cache/nodeids

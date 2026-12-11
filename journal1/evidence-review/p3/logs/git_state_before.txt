@@ -1,0 +1,9 @@
+2026-11-22T14:55:40+00:00
+f05edd1033dce5239e180fb21b4f9f585ff6dc24
+2b916aed49f9e30f991813c12f53432153143fb9
+j1/manuscript-v2-evidence-review
+ancestor_ok
+?? journal1/evidence-review/p3/checks/p3_hash_tree.py
+?? journal1/evidence-review/p3/logs/git_state_before.txt
+Python 3.10.12
+Linux claude 6.8.0-149-generic #149~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 21:13:09 UTC  aarch64 aarch64 aarch64 GNU/Linux

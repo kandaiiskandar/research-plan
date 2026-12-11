@@ -1,0 +1,283 @@
+test_T08_A_AI_containment_violation_rejected (tests.test_governance_engine.TestA_AIContainmentViolation)
+T08: validate_rule_set raises ConfigurationError when ConclusionTypes ⊄ A_AI(S). ... ok
+test_T08_containment_in_execute_episode (tests.test_governance_engine.TestA_AIContainmentViolation)
+T08: execute_episode returns configuration_failure=True for A_AI violation. ... ok
+test_T22_advisory_attributable_to_fired_rule (tests.test_governance_engine.TestAdvisoryInvariants)
+T22: emitted advisory.rule_id matches a rule in fired_rule_ids. ... ok
+test_T22_no_advisory_without_fired_rule (tests.test_governance_engine.TestAdvisoryInvariants)
+T22: advisory list is empty when no rules fired. ... ok
+test_T23_advisory_type_in_A_AI (tests.test_governance_engine.TestAdvisoryInvariants)
+T23: generated advisory.type ∈ A_AI(S) for the governing state. ... ok
+test_advisory_fields_do_not_encode_human_decision (tests.test_governance_engine.TestAdvisoryInvariants)
+Advisory fields must not encode automated approval, prohibition, or override. ... ok
+test_appendix_c_exists (tests.test_governance_engine.TestCanonicalFilesIntegrity)
+appendix-c-formalisation.md exists at canonical path. ... ok
+test_architecture_illustration_exists (tests.test_governance_engine.TestCanonicalFilesIntegrity)
+architecture-illustration.md exists at canonical path. ... ok
+test_GAP_03_preserved_no_CAUTION_Go_rule (tests.test_governance_engine.TestCanonicalRepository)
+GAP-03 preserved: no rule producing Go under CAUTION state exists. ... ok
+test_OPEN_L3_1C_preserved_no_DepartureTime_rule (tests.test_governance_engine.TestCanonicalRepository)
+OPEN-L3-1C preserved: no rule producing DepartureTime is loaded. ... ok
+test_OPEN_L3_1D_preserved_no_Duration_rule (tests.test_governance_engine.TestCanonicalRepository)
+OPEN-L3-1D preserved: no rule producing Duration is loaded. ... ok
+test_R_CAUTION_001_does_not_fire_on_warning_level (tests.test_governance_engine.TestCanonicalRepository)
+R-CAUTION-001 is specific to 'advisory'; does not fire on 'warning' or 'alert'. ... ok
+test_R_CAUTION_001_does_not_fire_when_m_is_None (tests.test_governance_engine.TestCanonicalRepository)
+R-CAUTION-001 does not fire when resolved_m is None (D={m} replay scenario). ... ok
+test_R_CAUTION_001_fires_on_advisory_m (tests.test_governance_engine.TestCanonicalRepository)
+R-CAUTION-001 fires when resolved_m == 'advisory'. ... ok
+test_canonical_repo_R_CAUTION_001_is_enabled (tests.test_governance_engine.TestCanonicalRepository)
+R-CAUTION-001 is enabled. ... ok
+test_canonical_repo_R_CAUTION_001_passes_V1_to_V4 (tests.test_governance_engine.TestCanonicalRepository)
+R-CAUTION-001 passes all V1–V4 structural validation checks. ... ok
+test_canonical_repo_contains_R_CAUTION_001 (tests.test_governance_engine.TestCanonicalRepository)
+R-CAUTION-001 is the only loaded canonical rule. ... ok
+test_canonical_repo_deferred_rules_absent (tests.test_governance_engine.TestCanonicalRepository)
+R-SAFE-001 and R-CAUTION-002/003/004 are NOT loaded. ... ok
+test_H01_CAUTION_rules_not_in_SAFE_RS (tests.test_governance_engine.TestComponentStateGovernance)
+H01: R-CAUTION-002/003/004 do not appear in RS(SAFE). ... ok
+test_H02_Delay_in_A_AI_CAUTION (tests.test_governance_engine.TestComponentStateGovernance)
+H02: Delay ∈ A_AI(CAUTION) — advisories from component state rules are admissible. ... ok
+test_H03_component_state_rules_produce_admissible_types_only (tests.test_governance_engine.TestComponentStateGovernance)
+H03: all advisories from R-CAUTION-002/003/004 have type ∈ A_AI(CAUTION). ... ok
+test_H04_UNSAFE_gate_off_blocks_component_state_rules (tests.test_governance_engine.TestComponentStateGovernance)
+H04: UNSAFE → gate-off → component state rules never fire. ... ok
+test_G01_CAUTION_predicate_TRUE_when_component_CAUTION (tests.test_governance_engine.TestComponentStatePredicateSemantics)
+G01: component_o_state=='CAUTION' → TRUE when ctx.component_o_state='CAUTION'. ... ok
+test_G02_CAUTION_predicate_FALSE_when_component_SAFE (tests.test_governance_engine.TestComponentStatePredicateSemantics)
+G02: component_o_state=='CAUTION' → FALSE when ctx.component_o_state='SAFE'. ... ok
+test_G03_EXCLUDED_predicate_TRUE_when_component_EXCLUDED (tests.test_governance_engine.TestComponentStatePredicateSemantics)
+G03: component_m_state=='EXCLUDED' → TRUE when component_m_state='EXCLUDED'. ... ok
+test_G04_SAFE_predicate_FALSE_when_component_EXCLUDED (tests.test_governance_engine.TestComponentStatePredicateSemantics)
+G04: component_m_state=='SAFE' → FALSE when component_m_state='EXCLUDED' (EXCLUDED≠SAFE). ... ok
+test_D01_R_CAUTION_002_fires_when_component_o_CAUTION (tests.test_governance_engine.TestComponentStateRuleActivation)
+D01: R-CAUTION-002 fires when component_o_state=='CAUTION'. ... ok
+test_D02_R_CAUTION_002_does_not_fire_when_component_o_SAFE (tests.test_governance_engine.TestComponentStateRuleActivation)
+D02: R-CAUTION-002 does not fire when component_o_state=='SAFE'. ... ok
+test_D03_R_CAUTION_002_does_not_fire_when_component_o_EXCLUDED (tests.test_governance_engine.TestComponentStateRuleActivation)
+D03: R-CAUTION-002 does not fire when component_o_state=='EXCLUDED'. ... ok
+test_D04_R_CAUTION_003_fires_when_component_r_CAUTION (tests.test_governance_engine.TestComponentStateRuleActivation)
+D04: R-CAUTION-003 fires when component_r_state=='CAUTION'. ... ok
+test_D05_R_CAUTION_003_does_not_fire_when_component_r_SAFE (tests.test_governance_engine.TestComponentStateRuleActivation)
+D05: R-CAUTION-003 does not fire when component_r_state=='SAFE'. ... ok
+test_D06_R_CAUTION_004_fires_when_component_w_CAUTION (tests.test_governance_engine.TestComponentStateRuleActivation)
+D06: R-CAUTION-004 fires when component_w_state=='CAUTION'. ... ok
+test_D07_R_CAUTION_004_does_not_fire_when_component_w_SAFE (tests.test_governance_engine.TestComponentStateRuleActivation)
+D07: R-CAUTION-004 does not fire when component_w_state=='SAFE'. ... ok
+test_D08_rule_002_003_004_conclusion_is_Delay (tests.test_governance_engine.TestComponentStateRuleActivation)
+D08: all three new rules produce Delay conclusion. ... ok
+test_D09_new_rules_are_CAUTION_applicable_state (tests.test_governance_engine.TestComponentStateRuleActivation)
+D09: R-CAUTION-002/003/004 have applicable_state='CAUTION'. ... ok
+test_F01_V1_typo_in_component_field_name (tests.test_governance_engine.TestComponentStateStructuralValidation)
+F01: V1 — 'component_x_state' (typo) → F-T-11. ... ok
+test_F02_V2_type_mismatch_on_component_field (tests.test_governance_engine.TestComponentStateStructuralValidation)
+F02: V2 — component_o_state == 42 (int) → F-T-04. ... ok
+test_F03_V3_ordering_operator_on_component_field (tests.test_governance_engine.TestComponentStateStructuralValidation)
+F03: V3 — component_o_state < 'CAUTION' (ordering op on str field) → F-T-05. ... ok
+test_F04_V4_UNSAFE_outside_component_domain (tests.test_governance_engine.TestComponentStateStructuralValidation)
+F04: V4 — component_o_state == 'UNSAFE' → F-T-06 (UNSAFE not in domain). ... ok
+test_F05_V4_CAUTION_outside_component_t_domain (tests.test_governance_engine.TestComponentStateStructuralValidation)
+F05: V4 — component_t_state == 'CAUTION' → F-T-06 (g_t emits no CAUTION). ... ok
+test_F06_V3_invalid_operator_on_numeric_field_FT05 (tests.test_governance_engine.TestComponentStateStructuralValidation)
+F06: V3 repair — completely invalid operator on numeric field → F-T-05. ... ok
+test_F07_V3_invalid_operator_on_int_field_FT05 (tests.test_governance_engine.TestComponentStateStructuralValidation)
+F07: V3 repair — invalid operator on int field → F-T-05. ... ok
+test_F08_valid_component_state_predicates_pass_V1_V4 (tests.test_governance_engine.TestComponentStateStructuralValidation)
+F08: valid component_*_state predicates (== 'CAUTION', 'SAFE', 'EXCLUDED') pass V1–V4. ... ok
+test_A01_context_with_all_component_state_fields (tests.test_governance_engine.TestComponentStateTraceConstruction)
+A01: DecisionContext can be constructed with all five component_*_state fields. ... ok
+test_A02_component_t_state_excluded_accepted (tests.test_governance_engine.TestComponentStateTraceConstruction)
+A02: component_t_state='EXCLUDED' is accepted (t∉D is architectural; EXCLUDED valid in tests). ... ok
+test_A03_component_states_are_frozen (tests.test_governance_engine.TestComponentStateTraceConstruction)
+A03: DecisionContext is frozen — component state fields cannot be mutated. ... ok
+test_A04_schema_contains_all_component_state_fields (tests.test_governance_engine.TestComponentStateTraceConstruction)
+A04: DECISION_CONTEXT_SCHEMA includes all five component_*_state entries. ... ok
+test_A05_component_t_state_domain_excludes_CAUTION (tests.test_governance_engine.TestComponentStateTraceConstruction)
+A05: component_t_state domain is {'SAFE','EXCLUDED'} — g_t emits no CAUTION. ... ok
+test_A06_component_w_r_m_o_domains_include_CAUTION (tests.test_governance_engine.TestComponentStateTraceConstruction)
+A06: component_w/r/m/o_state domains all include CAUTION. ... ok
+test_E01_two_component_CAUTION_two_advisories (tests.test_governance_engine.TestConcurrentRuleActivation)
+E01: component_o_state and component_r_state both CAUTION → both rules fire. ... ok
+test_E02_three_component_CAUTION_three_advisories (tests.test_governance_engine.TestConcurrentRuleActivation)
+E02: component_o, component_r, component_w all CAUTION → all three fire. ... ok
+test_E03_R_CAUTION_001_and_002_concurrent (tests.test_governance_engine.TestConcurrentRuleActivation)
+E03: resolved_m='advisory' AND component_o_state='CAUTION' → both 001 and 002 fire. ... ok
+test_E04_all_advisories_are_Delay_in_CAUTION (tests.test_governance_engine.TestConcurrentRuleActivation)
+E04: all advisories from concurrent activation are Delay ∈ A_AI(CAUTION). ... ok
+test_T24_determinism_on_empty_result (tests.test_governance_engine.TestDeterminism)
+T24: deterministic no-fire result is identical across calls. ... ok
+test_T24_identical_input_produces_identical_output (tests.test_governance_engine.TestDeterminism)
+T24: given identical S, context, repository → identical AI(E) and trace fields. ... ok
+test_B01_EXCLUDED_does_not_satisfy_SAFE_predicate (tests.test_governance_engine.TestEXCLUDEDSemantics)
+B01: component_m_state='EXCLUDED' does not satisfy component_m_state=='SAFE'. ... ok
+test_B02_EXCLUDED_does_not_satisfy_CAUTION_predicate (tests.test_governance_engine.TestEXCLUDEDSemantics)
+B02: component_m_state='EXCLUDED' does not satisfy component_m_state=='CAUTION'. ... ok
+test_B03_EXCLUDED_satisfies_EXCLUDED_predicate (tests.test_governance_engine.TestEXCLUDEDSemantics)
+B03: component_m_state='EXCLUDED' satisfies component_m_state=='EXCLUDED'. ... ok
+test_B04_EXCLUDED_component_does_not_count_as_active_for_SAFE (tests.test_governance_engine.TestEXCLUDEDSemantics)
+B04: component_m_state='EXCLUDED' is not active — S=SAFE is still consistent. ... ok
+test_B05_V4_EXCLUDED_valid_for_wrmо_fields (tests.test_governance_engine.TestEXCLUDEDSemantics)
+B05: 'EXCLUDED' is in domain for component_w/r/m/o_state — V4 passes. ... ok
+test_T21_config_failure_trace (tests.test_governance_engine.TestFailureDistinction)
+T21: configuration failure → configuration_failure=True, evaluation_failure=False. ... ok
+test_T21_eval_failure_trace (tests.test_governance_engine.TestFailureDistinction)
+T21: evaluation failure → configuration_failure=False, evaluation_failure=True. ... ok
+test_T21_normal_no_fire_trace (tests.test_governance_engine.TestFailureDistinction)
+T21: normal no-fire → configuration_failure=False, evaluation_failure=False, fired_rule_ids=[]. ... ok
+test_T21_normal_success_trace (tests.test_governance_engine.TestFailureDistinction)
+T21: normal success → configuration_failure=False, evaluation_failure=False. ... ok
+test_trace_S_new_equals_state (tests.test_governance_engine.TestFidelityTraceIntegrity)
+S_new field equals the state field in all outcomes. ... ok
+test_trace_active_rule_conclusion_types_subset_A_AI (tests.test_governance_engine.TestFidelityTraceIntegrity)
+F1 precondition: ConclusionTypes(RS_used) ⊆ A_AI(S_new). ... ok
+test_trace_always_present (tests.test_governance_engine.TestFidelityTraceIntegrity)
+FidelityTrace is always returned — never None — for any episode outcome. ... ok
+test_trace_generated_advisory_types_subset_A_AI (tests.test_governance_engine.TestFidelityTraceIntegrity)
+F1 precondition: all generated_advisory_types ∈ A_AI(S). ... ok
+test_trace_rule_set_bound_for_state_equals_S_new (tests.test_governance_engine.TestFidelityTraceIntegrity)
+F3 precondition: rule_set_bound_for_state == S_new in valid SAFE/CAUTION episodes. ... ok
+test_A_AI_CAUTION_restricted (tests.test_governance_engine.TestGovernanceGateMapping)
+A_AI(CAUTION) == {Go, Delay}. ... ok
+test_A_AI_SAFE_full (tests.test_governance_engine.TestGovernanceGateMapping)
+A_AI(SAFE) == {Go, Delay, DepartureTime, Duration}. ... ok
+test_A_AI_UNSAFE_empty (tests.test_governance_engine.TestGovernanceGateMapping)
+A_AI(UNSAFE) == ∅. ... ok
+test_T01_SAFE_gate_enabled (tests.test_governance_engine.TestGovernanceGateMapping)
+T01: G(SAFE) == 1. ... ok
+test_T02_CAUTION_gate_enabled (tests.test_governance_engine.TestGovernanceGateMapping)
+T02: G(CAUTION) == 1. ... ok
+test_T03_UNSAFE_gate_disabled (tests.test_governance_engine.TestGovernanceGateMapping)
+T03: G(UNSAFE) == 0. ... ok
+test_containment_property (tests.test_governance_engine.TestGovernanceGateMapping)
+A_AI(SAFE) ⊃ A_AI(CAUTION) ⊃ A_AI(UNSAFE) = ∅. ... ok
+test_T25_Go_advisory_not_departure_approval (tests.test_governance_engine.TestHumanAuthorityBoundary)
+T25: Go advisory type does not encode departure approval. ... ok
+test_T25_UNSAFE_no_Do_Not_Go_advisory (tests.test_governance_engine.TestHumanAuthorityBoundary)
+T25: UNSAFE path emits no advisory — including no 'Do Not Go'. ... ok
+test_T25_advisory_class_no_authority_fields (tests.test_governance_engine.TestHumanAuthorityBoundary)
+T25: Advisory dataclass has no fields encoding human decision authority. ... ok
+test_T25_empty_advisory_not_prohibition (tests.test_governance_engine.TestHumanAuthorityBoundary)
+T25: an empty advisory list is not equivalent to a prohibition. ... ok
+test_no_g_functions_imported_in_governance_modules (tests.test_governance_engine.TestLayer2NotReimplemented)
+Governance modules do not import canonical scripts (g_t, g_o, etc.). ... ok
+test_is_none_FALSE_when_field_has_value (tests.test_governance_engine.TestNullOperators)
+is_none returns FALSE when the field value is not None. ... ok
+test_is_none_TRUE_when_field_is_None (tests.test_governance_engine.TestNullOperators)
+is_none returns TRUE when the field value is None. ... ok
+test_is_none_operator_in_rule_passes_V2 (tests.test_governance_engine.TestNullOperators)
+is_none operator with value=None passes V2 validation. ... ok
+test_is_not_none_FALSE_when_field_is_None (tests.test_governance_engine.TestNullOperators)
+is_not_none returns FALSE when the field value is None. ... ok
+test_is_not_none_TRUE_when_field_has_value (tests.test_governance_engine.TestNullOperators)
+is_not_none returns TRUE when the field value is not None. ... ok
+test_Go_admissible_in_CAUTION_A_AI (tests.test_governance_engine.TestOpenL3_3ResolutionB)
+Go ∈ A_AI(CAUTION): admissibility preserved without implying rule existence. ... ok
+test_no_CAUTION_Go_rule_in_canonical_repo (tests.test_governance_engine.TestOpenL3_3ResolutionB)
+No rule producing Go exists in RS_candidate(CAUTION). ... ok
+test_no_synthetic_Go_advisory_emitted (tests.test_governance_engine.TestOpenL3_3ResolutionB)
+Engine does not synthesize a Go advisory for CAUTION state merely because Go ∈ A_AI. ... ok
+test_T15_ERROR_distinct_from_FALSE_via_evaluate_predicate (tests.test_governance_engine.TestPredicateErrorSemantics)
+T15: evaluate_predicate returns ERROR ≠ FALSE when actual value is None. ... ok
+test_T15_ERROR_distinct_from_TRUE (tests.test_governance_engine.TestPredicateErrorSemantics)
+T15: ERROR ≠ TRUE — evaluate_predicate with type mismatch returns ERROR not TRUE. ... ok
+test_T16_predicate_ERROR_causes_episode_refusal (tests.test_governance_engine.TestPredicateErrorSemantics)
+T16: predicate ERROR → episode refuses to generate any advisory. ... ok
+test_T17_runtime_failure_evaluation_failure_true (tests.test_governance_engine.TestPredicateErrorSemantics)
+T17: runtime predicate ERROR → trace.evaluation_failure == True. ... ok
+test_T18_runtime_failure_AI_empty (tests.test_governance_engine.TestPredicateErrorSemantics)
+T18: runtime failure → AI(E) = ∅. ... ok
+test_T19_runtime_failure_does_not_mutate_S (tests.test_governance_engine.TestPredicateErrorSemantics)
+T19: runtime failure does not change S — trace.state equals input state. ... ok
+test_T20_no_partial_advisory_on_evaluation_failure (tests.test_governance_engine.TestPredicateErrorSemantics)
+T20: rule A → ERROR, rule B → TRUE: no advisory survives — AI(E) = ∅. ... ok
+test_failed_rule_ids_collected (tests.test_governance_engine.TestPredicateErrorSemantics)
+Model B: failed_rule_ids lists all rules that had ERROR predicates. ... ok
+test_numeric_conversion_failure_FT08 (tests.test_governance_engine.TestPredicateErrorSemantics)
+F-T-08: TypeError from incompatible types → NUMERIC_CONVERSION_FAILURE. ... ok
+test_I01_R_SAFE_001_remains_in_DEFERRED_RULES (tests.test_governance_engine.TestProtectedRulesAndRegistry)
+I01: R-SAFE-001 is still in DEFERRED_RULES (STATE_RESTATEMENT — not implemented). ... ok
+test_I02_R_SAFE_001_not_in_canonical_repository (tests.test_governance_engine.TestProtectedRulesAndRegistry)
+I02: R-SAFE-001 is not loaded into build_canonical_repository(). ... ok
+test_I03_R_CAUTION_002_in_canonical_repository (tests.test_governance_engine.TestProtectedRulesAndRegistry)
+I03: R-CAUTION-002 is now loaded (Batch 4B-2 implementation). ... ok
+test_I04_R_CAUTION_003_in_canonical_repository (tests.test_governance_engine.TestProtectedRulesAndRegistry)
+I04: R-CAUTION-003 is now loaded (Batch 4B-2 implementation). ... ok
+test_I05_R_CAUTION_004_in_canonical_repository (tests.test_governance_engine.TestProtectedRulesAndRegistry)
+I05: R-CAUTION-004 is now loaded (Batch 4B-2 implementation). ... ok
+test_I06_R_CAUTION_001_still_in_canonical_repository (tests.test_governance_engine.TestProtectedRulesAndRegistry)
+I06: R-CAUTION-001 remains loaded (unchanged from Batch 3). ... ok
+test_I07_R_SAFE_001_deferred_reason_references_STATE_RESTATEMENT (tests.test_governance_engine.TestProtectedRulesAndRegistry)
+I07: R-SAFE-001 deferred entry records STATE_RESTATEMENT reason. ... ok
+test_I08_no_Go_rule_under_CAUTION (tests.test_governance_engine.TestProtectedRulesAndRegistry)
+I08: GAP-03 preserved — no CAUTION rule produces Go in canonical repository. ... ok
+test_I09_new_rules_have_non_empty_provenance (tests.test_governance_engine.TestProtectedRulesAndRegistry)
+I09: R-CAUTION-002/003/004 each have non-empty provenance strings. ... ok
+test_empty_provenance_rejected (tests.test_governance_engine.TestRuleConstructorValidation)
+Rule constructor rejects empty provenance string. ... ok
+test_invalid_applicable_state_rejected (tests.test_governance_engine.TestRuleConstructorValidation)
+Rule constructor rejects applicable_state not in {SAFE, CAUTION}. ... ok
+test_invalid_conclusion_type_rejected (tests.test_governance_engine.TestRuleConstructorValidation)
+Rule constructor rejects conclusion_type not in R. ... ok
+test_non_tuple_conditions_rejected (tests.test_governance_engine.TestRuleConstructorValidation)
+Rule constructor rejects conditions that are not a tuple. ... ok
+test_T13_all_predicates_TRUE_rule_fires (tests.test_governance_engine.TestRuleFiringSemantics)
+T13: all predicates TRUE → rule fires, advisory emitted. ... ok
+test_T13_multiple_predicates_all_TRUE_fires (tests.test_governance_engine.TestRuleFiringSemantics)
+T13: conjunctive predicates — rule fires only when ALL are TRUE. ... ok
+test_T14_any_predicate_FALSE_normal_no_fire (tests.test_governance_engine.TestRuleFiringSemantics)
+T14: any predicate FALSE → normal no-fire (not evaluation failure). ... ok
+test_T14_second_predicate_FALSE_no_fire (tests.test_governance_engine.TestRuleFiringSemantics)
+T14: second predicate FALSE → no-fire even though first was TRUE. ... ok
+test_RS_UNSAFE_empty (tests.test_governance_engine.TestRuleSetSelection)
+RS(UNSAFE) = ∅ always. ... ok
+test_T05_SAFE_selects_only_SAFE_rules (tests.test_governance_engine.TestRuleSetSelection)
+T05: select_rule_set returns only SAFE rules for state=SAFE. ... ok
+test_T06_CAUTION_selects_only_CAUTION_rules (tests.test_governance_engine.TestRuleSetSelection)
+T06: select_rule_set returns only enabled CAUTION rules for state=CAUTION. ... ok
+test_T07_disabled_rules_excluded (tests.test_governance_engine.TestRuleSetSelection)
+T07: disabled rules are never included in RS(S). ... ok
+test_SAFE_episode_does_not_use_CAUTION_rules (tests.test_governance_engine.TestSAFEEpisode)
+SAFE episode does not include CAUTION rules in RS(SAFE). ... ok
+test_SAFE_episode_executes_correctly (tests.test_governance_engine.TestSAFEEpisode)
+SAFE episode uses only SAFE rules; Go advisories are admissible. ... ok
+test_C01_SAFE_all_active_SAFE_consistent (tests.test_governance_engine.TestStateTraceConsistency)
+C01: S=SAFE + all active (non-EXCLUDED) components SAFE → no configuration_failure. ... ok
+test_C02_CAUTION_one_CAUTION_consistent (tests.test_governance_engine.TestStateTraceConsistency)
+C02: S=CAUTION + at least one active component CAUTION → no configuration_failure. ... ok
+test_C03_SAFE_with_CAUTION_component_inconsistent (tests.test_governance_engine.TestStateTraceConsistency)
+C03: S=SAFE + any CAUTION component → configuration_failure=True, AI(E)=∅. ... ok
+test_C04_CAUTION_all_SAFE_no_CAUTION_inconsistent (tests.test_governance_engine.TestStateTraceConsistency)
+C04: S=CAUTION + no active CAUTION component → configuration_failure=True. ... ok
+test_C05_UNSAFE_skips_consistency_check (tests.test_governance_engine.TestStateTraceConsistency)
+C05: S=UNSAFE — gate-off occurs before consistency check; no configuration_failure. ... ok
+test_C06_all_EXCLUDED_SAFE_consistent (tests.test_governance_engine.TestStateTraceConsistency)
+C06: S=SAFE + all components EXCLUDED → consistent (all-excluded pins SAFE). ... ok
+test_C07_consistency_failure_type_is_STATE_TRACE_INCONSISTENCY (tests.test_governance_engine.TestStateTraceConsistency)
+C07: consistency violation → ConfigurationError with failure_type='STATE_TRACE_INCONSISTENCY'. ... ok
+test_C08_CAUTION_all_EXCLUDED_inconsistent (tests.test_governance_engine.TestStateTraceConsistency)
+C08: S=CAUTION + all components EXCLUDED (no active CAUTION) → configuration_failure. ... ok
+test_T09_V1_in_execute_episode (tests.test_governance_engine.TestStructuralValidation)
+T09: V1 failure propagates through execute_episode as configuration_failure. ... ok
+test_T09_V1_unknown_variable_FT11 (tests.test_governance_engine.TestStructuralValidation)
+T09: V1 — unknown variable in predicate → ConfigurationError F-T-11. ... ok
+test_T10_V2_null_operator_non_none_value_FT04 (tests.test_governance_engine.TestStructuralValidation)
+T10: V2 — is_none operator with non-None value → F-T-04. ... ok
+test_T10_V2_type_mismatch_FT04 (tests.test_governance_engine.TestStructuralValidation)
+T10: V2 — value type incompatible with declared field type → F-T-04. ... ok
+test_T11_V3_invalid_operator_FT05 (tests.test_governance_engine.TestStructuralValidation)
+T11: V3 — numeric ordering operator on string field → F-T-05. ... ok
+test_T12_V4_invalid_categorical_value_FT06 (tests.test_governance_engine.TestStructuralValidation)
+T12: V4 — categorical value outside declared domain → F-T-06. ... ok
+test_V1_before_V2_ordering (tests.test_governance_engine.TestStructuralValidation)
+V1 must run before V2 — unknown variable should raise F-T-11, not F-T-04. ... ok
+test_V4_kappa_out_of_domain (tests.test_governance_engine.TestStructuralValidation)
+V4 — resolved_r_kappa domain is {0,1}; value 5 is outside domain → F-T-06. ... ok
+test_T04_UNSAFE_no_engine_invocation (tests.test_governance_engine.TestUNSAFEShortCircuit)
+T04: UNSAFE returns AI(E)=∅ without invoking engine.reason(). ... ok
+test_UNSAFE_trace_fields (tests.test_governance_engine.TestUNSAFEShortCircuit)
+UNSAFE episode trace records correct governance values. ... ok
+
+----------------------------------------------------------------------
+Ran 139 tests in 0.078s
+
+OK

@@ -1,0 +1,2 @@
+85fcf114a3fb0c1394a6f2b5e79acf5099bd0fecf603c4e639fc8cd99686afb7  RM1-P1.4-T05-P1-S01-FINAL-researcher-acceptance-and-commit-record.md
+150696d583f792c9b2d34e1bc2e7de206bc2a04f5c89132924245b56414ee2b9  git-status-precommit.txt

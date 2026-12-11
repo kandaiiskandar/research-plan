@@ -1,0 +1,28 @@
+test_condition_denominator (test_v13.V13.test_condition_denominator) ... ok
+test_cp_monotone_sample (test_v13.V13.test_cp_monotone_sample) ... ok
+test_cp_zero_admissions (test_v13.V13.test_cp_zero_admissions) ... ok
+test_cp_zero_violations (test_v13.V13.test_cp_zero_violations) ... ok
+test_deterministic_generation (test_v13.V13.test_deterministic_generation) ... ok
+test_empty (test_v13.V13.test_empty) ... ok
+test_empty_claim_has_no_pass (test_v13.V13.test_empty_claim_has_no_pass) ... /home/claude/t04/run_v13_tests_historical/test_v13.py:39: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/claude/t04/run_v13_tests_historical/results_v13.json' mode='r' encoding='UTF-8'>
+  d=json.load(open(v.ROOT/'results_v13.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_m1c_no_pass (test_v13.V13.test_m1c_no_pass) ... /home/claude/t04/run_v13_tests_historical/test_v13.py:44: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/claude/t04/run_v13_tests_historical/results_v13.json' mode='r' encoding='UTF-8'>
+  d=json.load(open(v.ROOT/'results_v13.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_matching_input_score_shape (test_v13.V13.test_matching_input_score_shape) ... ok
+test_reject (test_v13.V13.test_reject) ... ok
+test_report_scopes (test_v13.V13.test_report_scopes) ... /home/claude/t04/run_v13_tests_historical/test_v13.py:34: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/claude/t04/run_v13_tests_historical/results_v13.json' mode='r' encoding='UTF-8'>
+  d=json.load(open(v.ROOT/'results_v13.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_runtime_no_oracle_in_public_input (test_v13.V13.test_runtime_no_oracle_in_public_input) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.077s
+
+OK
+
+[harness] wall_seconds=4.580 children_max_rss_kib=100556 user_s=0.97 sys_s=0.12 exit=0

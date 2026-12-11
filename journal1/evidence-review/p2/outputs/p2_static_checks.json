@@ -1,0 +1,66 @@
+{
+  "classifier_text_comparison_canonical_figures_vs_condition_comparison": {
+    "g_w": true,
+    "storm": true,
+    "g_r": true,
+    "g_t": true,
+    "g_m": true,
+    "g_o": true
+  },
+  "detail": {
+    "g_w": {
+      "canonical_figures": [
+        "g_w = np.where(d[\"wind\"] > W_UNSAFE, UNSAFE, np.where(d[\"wind\"] > W_CAUTION, CAUTION, SAFE))"
+      ],
+      "condition_comparison": [
+        "g_w = np.where(d[\"wind\"] > W_UNSAFE, UNSAFE, np.where(d[\"wind\"] > W_CAUTION, CAUTION, SAFE))"
+      ]
+    },
+    "storm": {
+      "canonical_figures": [
+        "storm = (d[\"precip\"] > R_UNSAFE) | d[\"wmo\"].isin([95, 96, 99])"
+      ],
+      "condition_comparison": [
+        "storm = (d[\"precip\"] > R_UNSAFE) | d[\"wmo\"].isin([95, 96, 99])"
+      ]
+    },
+    "g_r": {
+      "canonical_figures": [
+        "g_r = np.where(storm, UNSAFE, np.where(d[\"precip\"] > R_CAUTION, CAUTION, SAFE))"
+      ],
+      "condition_comparison": [
+        "g_r = np.where(storm, UNSAFE, np.where(d[\"precip\"] > R_CAUTION, CAUTION, SAFE))"
+      ]
+    },
+    "g_t": {
+      "canonical_figures": [
+        "g_t = _canonical_g_t(d[\"time\"], d[\"hour\"])"
+      ],
+      "condition_comparison": [
+        "g_t = _canonical_g_t(d[\"time\"], d[\"hour\"])"
+      ]
+    },
+    "g_m": {
+      "canonical_figures": [
+        "g_m = np.full(len(d), SAFE)"
+      ],
+      "condition_comparison": [
+        "g_m = np.full(len(d), SAFE)"
+      ]
+    },
+    "g_o": {
+      "canonical_figures": [
+        "g_o = np.where(d[\"wave\"] > hi, UNSAFE, np.where(d[\"wave\"] >= lo, CAUTION, SAFE))"
+      ],
+      "condition_comparison": [
+        "g_o = np.where(d[\"wave\"] > HI, UNSAFE, np.where(d[\"wave\"] >= LO, CAUTION, SAFE))"
+      ]
+    }
+  },
+  "condition_comparison_small_thresholds": [
+    "LO, HI = 1.0, 1.25"
+  ],
+  "canonical_figures_small_thresholds": [
+    "TH = {\"small\": (1.0, 1.25), \"medium\": (1.4, 2.8), \"big\": (1.5, 3.5)}"
+  ]
+}

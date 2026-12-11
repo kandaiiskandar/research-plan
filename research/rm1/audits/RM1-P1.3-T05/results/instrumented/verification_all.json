@@ -1,0 +1,292 @@
+{
+  "M1c|no_acquire": {
+    "grid_fit": {
+      "theta": 1000000000.0,
+      "passes": false,
+      "candidate_count": 32
+    },
+    "sgr_visited_verification": [
+      {
+        "iter": 1,
+        "threshold": -1e+100,
+        "admitted": 335,
+        "violations": 17,
+        "coverage": 0.3941176470588235
+      },
+      {
+        "iter": 2,
+        "threshold": 0.0942921113254708,
+        "admitted": 207,
+        "violations": 6,
+        "coverage": 0.24352941176470588
+      },
+      {
+        "iter": 3,
+        "threshold": 0.1947575792277372,
+        "admitted": 113,
+        "violations": 2,
+        "coverage": 0.13294117647058823
+      },
+      {
+        "iter": 4,
+        "threshold": 0.2867174890067079,
+        "admitted": 53,
+        "violations": 0,
+        "coverage": 0.06235294117647059
+      },
+      {
+        "iter": 5,
+        "threshold": 0.3669748990520788,
+        "admitted": 31,
+        "violations": 0,
+        "coverage": 0.036470588235294116
+      },
+      {
+        "iter": 6,
+        "threshold": 0.4154092829894943,
+        "admitted": 15,
+        "violations": 0,
+        "coverage": 0.01764705882352941
+      },
+      {
+        "iter": 7,
+        "threshold": 0.4533382958057308,
+        "admitted": 10,
+        "violations": 0,
+        "coverage": 0.011764705882352941
+      },
+      {
+        "iter": 8,
+        "threshold": 0.5078578506182704,
+        "admitted": 7,
+        "violations": 0,
+        "coverage": 0.00823529411764706
+      },
+      {
+        "iter": 9,
+        "threshold": 0.5215618426535328,
+        "admitted": 6,
+        "violations": 0,
+        "coverage": 0.007058823529411765
+      }
+    ]
+  },
+  "M1c|always_acquire": {
+    "grid_fit": {
+      "theta": 1000000000.0,
+      "passes": false,
+      "candidate_count": 32
+    },
+    "sgr_visited_verification": [
+      {
+        "iter": 1,
+        "threshold": -1e+100,
+        "admitted": 359,
+        "violations": 10,
+        "coverage": 0.4223529411764706
+      },
+      {
+        "iter": 2,
+        "threshold": 0.0979706121724119,
+        "admitted": 213,
+        "violations": 3,
+        "coverage": 0.25058823529411767
+      },
+      {
+        "iter": 3,
+        "threshold": 0.19876012872364804,
+        "admitted": 103,
+        "violations": 1,
+        "coverage": 0.12117647058823529
+      },
+      {
+        "iter": 4,
+        "threshold": 0.27185370871238335,
+        "admitted": 58,
+        "violations": 0,
+        "coverage": 0.06823529411764706
+      },
+      {
+        "iter": 5,
+        "threshold": 0.31629658699469354,
+        "admitted": 39,
+        "violations": 0,
+        "coverage": 0.04588235294117647
+      },
+      {
+        "iter": 6,
+        "threshold": 0.3669748990520788,
+        "admitted": 28,
+        "violations": 0,
+        "coverage": 0.03294117647058824
+      },
+      {
+        "iter": 7,
+        "threshold": 0.3940412158688993,
+        "admitted": 24,
+        "violations": 0,
+        "coverage": 0.02823529411764706
+      },
+      {
+        "iter": 8,
+        "threshold": 0.4355502352116243,
+        "admitted": 15,
+        "violations": 0,
+        "coverage": 0.01764705882352941
+      },
+      {
+        "iter": 9,
+        "threshold": 0.44090177645626916,
+        "admitted": 13,
+        "violations": 0,
+        "coverage": 0.015294117647058824
+      }
+    ]
+  },
+  "E2_cumulative|no_acquire": {
+    "grid_fit": {
+      "theta": 0.1053133560111746,
+      "passes": true,
+      "selected_calibration_upper": 0.049678442751097805,
+      "candidate_count": 32
+    },
+    "sgr_visited_verification": [
+      {
+        "iter": 1,
+        "threshold": 0.06052327890185785,
+        "admitted": 426,
+        "violations": 13,
+        "coverage": 0.5011764705882353
+      },
+      {
+        "iter": 2,
+        "threshold": 0.22293029944037115,
+        "admitted": 205,
+        "violations": 4,
+        "coverage": 0.2411764705882353
+      },
+      {
+        "iter": 3,
+        "threshold": 0.33311427172619235,
+        "admitted": 93,
+        "violations": 1,
+        "coverage": 0.10941176470588235
+      },
+      {
+        "iter": 4,
+        "threshold": 0.4081084074607406,
+        "admitted": 59,
+        "violations": 1,
+        "coverage": 0.06941176470588235
+      },
+      {
+        "iter": 5,
+        "threshold": 0.4972956346646801,
+        "admitted": 26,
+        "violations": 0,
+        "coverage": 0.03058823529411765
+      },
+      {
+        "iter": 6,
+        "threshold": 0.553583201633943,
+        "admitted": 17,
+        "violations": 0,
+        "coverage": 0.02
+      },
+      {
+        "iter": 7,
+        "threshold": 0.5873269351878847,
+        "admitted": 8,
+        "violations": 0,
+        "coverage": 0.009411764705882352
+      },
+      {
+        "iter": 8,
+        "threshold": 0.6685001128529338,
+        "admitted": 4,
+        "violations": 0,
+        "coverage": 0.004705882352941176
+      },
+      {
+        "iter": 9,
+        "threshold": 0.7109722392173813,
+        "admitted": 3,
+        "violations": 0,
+        "coverage": 0.0035294117647058825
+      }
+    ]
+  },
+  "E2_cumulative|always_acquire": {
+    "grid_fit": {
+      "theta": 0.002919113365002751,
+      "passes": true,
+      "selected_calibration_upper": 0.04266787395356915,
+      "candidate_count": 32
+    },
+    "sgr_visited_verification": [
+      {
+        "iter": 1,
+        "threshold": 0.08270399317660462,
+        "admitted": 422,
+        "violations": 9,
+        "coverage": 0.4964705882352941
+      },
+      {
+        "iter": 2,
+        "threshold": -1e+100,
+        "admitted": 580,
+        "violations": 15,
+        "coverage": 0.6823529411764706
+      },
+      {
+        "iter": 3,
+        "threshold": -1e+100,
+        "admitted": 580,
+        "violations": 15,
+        "coverage": 0.6823529411764706
+      },
+      {
+        "iter": 4,
+        "threshold": -1e+100,
+        "admitted": 580,
+        "violations": 15,
+        "coverage": 0.6823529411764706
+      },
+      {
+        "iter": 5,
+        "threshold": -1e+100,
+        "admitted": 580,
+        "violations": 15,
+        "coverage": 0.6823529411764706
+      },
+      {
+        "iter": 6,
+        "threshold": -1e+100,
+        "admitted": 580,
+        "violations": 15,
+        "coverage": 0.6823529411764706
+      },
+      {
+        "iter": 7,
+        "threshold": -1e+100,
+        "admitted": 580,
+        "violations": 15,
+        "coverage": 0.6823529411764706
+      },
+      {
+        "iter": 8,
+        "threshold": -1e+100,
+        "admitted": 580,
+        "violations": 15,
+        "coverage": 0.6823529411764706
+      },
+      {
+        "iter": 9,
+        "threshold": -1e+100,
+        "admitted": 580,
+        "violations": 15,
+        "coverage": 0.6823529411764706
+      }
+    ]
+  }
+}

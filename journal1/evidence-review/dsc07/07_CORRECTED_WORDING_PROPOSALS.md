@@ -1,0 +1,24 @@
+# DSC-07 corrected wording proposals
+
+These are proposals for future reporting language only. The original reports R2, R3 and R4 are unchanged, and no frozen file was edited. Every proposal carries the D-022 conditions: no claim of implemented operational totality, missing-input fail-safe or end-to-end governance; specification, historical classifier and Layer 3 prototype kept distinct; CLM-08 withheld. All scientific claims remain unapproved.
+
+| ID | Applies to | Current wording (short) | Proposed wording |
+|---|---|---|---|
+| W-01 | R3 l.12, l.168, l.195; FND-24 (DSC07-01) | "parity is exact: 62 of 62 boundary fixtures pass, and 164 of 164 …" | "All 62 synthetic fixtures pass: 35 are compared with the original functions and 27 with stated expectations. Separately, 164 of 164 PRIMARY records classify identically under the reconstruction and `condition_comparison.classify()`. Wind and rain CAUTION and the storm-code branch occur only in the synthetic fixtures." |
+| W-02 | R4 l.14, l.190 (DSC07-02) | "an audit-independent implementation that shares no dependency with the original" | "Path B is a standard-library re-implementation that uses the Step 3 rule transcription (`08_reconstruction_reference.py`). It is independent of the original code path, but not of that transcription." |
+| W-03 | R4 l.12 (DSC07-03, DSC07-04) | "34 of 34 … by two independent calculation paths, agreeing at integer-count level" | "34 of 34 reconciliation rows pass. 28 rows were computed by both paths and 6 by one path. Counts agree at integer level; percentages and sensitivity values agree to the 2 decimal places printed by the original scripts." |
+| W-04 | R4 l.12 | "Thirty-two rows are manuscript targets" | "30 rows carry numeric manuscript targets, 2 are supporting common-period rows, and 2 are all-hours figures not reported in the paper." |
+| W-05 | R4 l.121 (DSC07-05) | "80 rows in 08_…" | "82 rows: 78 configuration results (56 distinct parameter sets) and 4 envelope/grid summary rows." |
+| W-06 | R4 l.115 (DSC07-06) | "The threshold sits above the observed range" | "Window wind exceeds 21.6 kn once (maximum 21.80 kn) but is never the binding component. Delta_L2 is 531 hours at every W_C from 18 to 25 kn." |
+| W-07 | R3 Table C (DSC07-07) | category rows summing to 61, total 62 | Add the row "Parity summary (P-SUM) · 1 · 1", or footnote that the total includes it. |
+| W-08 | R3 l.94 (DSC07-08) | "120 dates × 24 hours" | "1,827 dates × 24 hours (fixture B-T9)". |
+| W-09 | R3 l.122 (DSC07-09) | "… on every scalar fixture" | "… on 33 of 36 scalar fixtures; the two g_t fail-safe fixtures and the g_m fixture are expectation-only." |
+| W-10 | R2 l.12, l.162, l.181 (DSC07-10) | "four manuscript counts" / "four of four" | "five manuscript counts" / "five of five". |
+| W-11 | R2 l.114 (DSC07-11) | "≤ 0.05 km" | "≤ 0.06 km (0.027 / 0.000 / 0.052 km)". |
+| W-12 | R2 l.188; R3 l.4, l.192; R4 l.4, l.208 (DSC07-12, -13, -19) | "byte-identical before and after" | "Listed hashes equal the files as committed in 8cea7c1 (byte stability). Run-time before/after comparisons are not preserved. The Step 2 manifest entry for audit_status.json does not match (DSC-06)." |
+| W-13 | R4 l.213 (DSC07-14) | "targets held in a separate comparison dict only" | "The comparison of manuscript targets was made by code that is not preserved; 07 is retained as an output only." |
+| W-14 | R4 l.42 (DSC07-16) | RESOLUTION coverage 2021-10-01T00:00 | "Source from 2021-10-01T00:00; usable from 2021-10-01T11:00." |
+| W-15 | R4 l.131, l.139–147 (DSC07-17) | common-period figures and the "two opposing effects" | "On the common 5,935 window hours, the PRIMARY wave product gives 383/5,935 = 6.4532%. This is an imported Step 4 result: Path A printed 6.45%, consistent only with 383. The +1.97 / −0.64 split is a descriptive, order-dependent decomposition; the product term is confounded with grid resolution and wind–wave co-location (7.20 vs 2.73 km) and is not a causal resolution effect." |
+| W-16 | R3 l.20; R4 l.170 (DSC07-18) | "never changes the departure recommendation" | "Both departure types remain admissible under CAUTION; only DepartureTime and Duration leave the admissible set. No advice is generated in the replay, and the Layer 3 prototype produces Delay only." |
+| W-17 | R4 l.102–103, l.129 (DSC07-21) | daylight-only denominators | "Daylight-only denominators: 5,536 = 0 + 55 + 3 × 1,827 and 3,594 = 0 + 33 + 3 × 1,187 window hours. The 05:00 slot is never daylight; 06:00 is daylight on 55 of 1,827 (33 of 1,187) days. All window CAUTION hours fall at 07:00–09:00." |
+| W-18 | Any RQ1 use of R3 formal content | "totality, containment, safety dominance" | Carry the P2 wording: classification totality over the observation space and the missing-input fail-safe are specified, and only the g_t fail-safe is implemented. The historical replay is complete-case. Safety dominance holds for the state supplied to Layer 3. |

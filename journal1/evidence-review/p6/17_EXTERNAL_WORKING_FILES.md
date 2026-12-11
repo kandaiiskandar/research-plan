@@ -1,0 +1,24 @@
+# 17 External working files (Option B and OI-1)
+
+All of these files are in the agent container, outside the repository and the device. None was uploaded to Drive, and no paper text is reproduced in this package.
+
+| Path | Bytes | SHA-256 | Purpose | Final status |
+|---|---|---|---|---|
+| `/tmp/p6_pdf/B1.txt` | 73133 | `297984ebf2102e81eaa76da9c69315891453fe1a10fbdfeec72e595c40d85de5` | pdftotext -layout extraction / page-numbered reading aid | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/tmp/p6_pdf/B2.txt` | 200103 | `96d149fa8c86c901cbf9954ad7d6218755f07d97ee6cb7bca710b6f754190c72` | pdftotext -layout extraction / page-numbered reading aid | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/tmp/p6_pdf/B3.txt` | 221735 | `696bfa39da70cbefdb1621f6e7f1b70932dab04474705138fc29715c6cce3ab2` | pdftotext -layout extraction / page-numbered reading aid | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/tmp/p6_pdf/B4.txt` | 73387 | `2c50c5a77631b4bfbd1114ba8cbc8ba9f1d152407a265e72909c1f36f3cff3de` | pdftotext -layout extraction / page-numbered reading aid | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/tmp/p6_pdf/B1.pg` | 74788 | `f2b9f126dda14ece5ecfa5dfea41388d391a8446ca7dceb8b06a9c1ba90d1ebd` | pdftotext -layout extraction / page-numbered reading aid | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/tmp/p6_pdf/B2.pg` | 207338 | `afda615e39e7d88711d6a1e73460414ad81aede6d9d98d92e0583073760f1b95` | pdftotext -layout extraction / page-numbered reading aid | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/tmp/p6_pdf/B3.pg` | 227613 | `6a21cc0e49e53e4eba1c9be36780a96ec9137f59c29bfab39a01dca7a57fc490` | pdftotext -layout extraction / page-numbered reading aid | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/tmp/p6_pdf/B4.pg` | 74973 | `26276ef6f073925c398fb402a2aec1920d6ee24678e41d0628fde4a4ef630b5c` | pdftotext -layout extraction / page-numbered reading aid | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/mnt/user-data/uploads/research-test-2/papers/sources/Implementing Artificial Intelligence in Safety-Critical Systems during Operation: Challenges and Extended Framework for a Quality Assurance Process.pdf` | 2639227 | `46606b1d975712522dd61ba619ffcab6c6f3c72e6bd011cba1ad062bfe8e2870` | staged copy of approved Option B PDF | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/mnt/user-data/uploads/research-test-2/papers/sources/Towards Guaranteed Safe AI- A Framework for Ensuring Robust and Reliable AI Systems.pdf` | 2086079 | `134b9166470b3789bc85e4fc33edb075ad47e7ea64ae2d76b506b455e48c54dd` | staged copy of approved Option B PDF | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/mnt/user-data/uploads/research-test-2/papers/sources/Architectural tactics to achieve quality attributes of machine-learning-enabled systems- a systematic literature review.pdf` | 2357072 | `c4b5ca8a19c79e1760d6e95f27fa732ca40643bea6f4f987a0e4fb8c7facb405` | staged copy of approved Option B PDF | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/mnt/user-data/uploads/research-test-2/papers/sources/Shielded Reinforcement Learning- A review of reactive methods for safe learning.pdf` | 604969 | `12da57ff23199c7ad866171666c3768982b1a817b8c6c9d6e41fa95167dd9c99` | staged copy of approved Option B PDF | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/mnt/user-data/uploads/research-test-2/notes/Architectural tactics to achieve quality attributes of machine-learning-enabled systems- a systematic literature review.md` | 21611 | `6fd9dd8b66e919cae2cf423b578ba2f55c8ea10497b3f62bfca6672b9b789d46` | staged copy of OI-1 notes file | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/mnt/user-data/uploads/research-test-2/notes/Implementing Artificial Intelligence in Safety-Critical Systems during Operation- Challenges and Extended Framework for a Quality Assurance Process.md` | 24006 | `ae52bb5b11a244fce477ef98017693e11151e7ee092a055a5d5e22b882873bfc` | staged copy of OI-1 notes file | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/mnt/user-data/uploads/research-test-2/notes/Shielded Reinforcement Learning- A review of reactive methods for safe learning.md` | 25551 | `7e3d6a6ccf2b2e1f4ab1bcb9a7f6a51b1ac5e5e9bb046b99e81c441fec155f0f` | staged copy of OI-1 notes file | RETAINED_UNCHANGED (outside repository; not uploaded) |
+| `/mnt/user-data/uploads/research-test-2/notes/Towards Guaranteed Safe AI- A Framework for Ensuring Robust and Reliable AI Systems.md` | 27453 | `9f67cd28b040506e13c22195fdd66e604394b02c891460e3abf9323c03ae2208` | staged copy of OI-1 notes file | RETAINED_UNCHANGED (outside repository; not uploaded) |
+
+The staged copies have the same SHA-256 values as the device originals recorded in `logs/integrity_before.tsv` (check X-copy).

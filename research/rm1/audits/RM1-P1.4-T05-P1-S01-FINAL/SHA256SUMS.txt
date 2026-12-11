@@ -1,0 +1,4 @@
+779fe72ae9d5de3facfa66ca1eecdef5a83efcd0824aabae1a856248240e2550  RM1-P1.4-T05-P1-S01-FINAL-repository-acceptance-record.md
+bdf1a7b607c5aa7bb828c42be28d33d5efba0304ef7d6319fee8fe7d9682f884  RM1-P1.4-T05-P1-S01-FINAL-scientific-acceptance-v1.0-snapshot.md
+cf53025ffcfa3ade7a519c790ece6f78a6cde6784b87ad7203712693b8edaf95  git-status-before.txt
+7373f15eeef7b8e426efc4c8b733337ad4ee3dc03d8b2f7b178bcfcf34710cf2  git-status-after.txt

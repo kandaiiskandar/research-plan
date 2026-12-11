@@ -1,0 +1,17 @@
+clause_id,clause,FORMALLY_SPECIFIED,EXECUTED_IN_REPLAY,TESTED_IN_LAYER3,CONNECTED_END_TO_END,evidence,limitation
+R1-01,Totality over ideal valid domains (Theorem C.1),YES,YES (complete-case rows only),n/a,NO,appendix-c C.1; P2 09; canonical_figures.py:141 max,holds over valid values; says nothing about missing inputs
+R1-02,"Operational totality over observations with D (Theorem C.1b), resolution map rho_{D,tau}",YES,"NOT IMPLEMENTED (dropna, canonical_figures.py:127)",NOT TESTED,NO,P2 06 FS-01..03; DSC-P2-01,formal only
+R1-03,"g_i(bottom) = UNSAFE for required w, r, o (Corollary C.1b.1)",YES,"NOT IMPLEMENTED (NaN would yield SAFE for w, r)",NOT TESTED,NO,P2 06 FS-01..03; DSC-P2-01 (High),no missing-input fail-safe claim permitted (D-022)
+R1-04,g_t(bottom) = UNSAFE (clock/solar fault),YES,IMPLEMENTED in canonical_gt (default UNSAFE),n/a,NO,P2 06 FS-07/FS-08,time component only
+R1-05,Range validation (invalid -> bottom),YES,NOT IMPLEMENTED,NOT TESTED,NO,P2 06 FS-05; DSC-P2-02,
+R1-06,Freshness map (stale -> bottom); age_i,YES (age_i unspecified),NOT IMPLEMENTED,NOT TESTED,NO,P2 06 FS-06; DSC-P2-02,no age_i value exists
+R1-07,"Declared exclusion D = {m}, g_m pinned SAFE (lower bound)",YES,IMPLEMENTED (constant SAFE),n/a,n/a,P2 06 FS-09; canonical_figures.py:140,all severities are lower bounds
+R1-08,Startup refusal when v unconfigured,YES,"NOT IMPLEMENTED (KeyError, not a refusal state)",NOT TESTED,NO,P2 06 FS-10; DSC-P2-03,
+R1-09,Three-state gate G(S) and masks A_AI(S) (C0-C3),YES,EXECUTED (condition_comparison.py masks; historical classification),YES (rule sets RS(S)),NO,P3 A02; P2 03; P2 08,
+R1-10,Strict containment A_AI(SAFE) > A_AI(CAUTION) > A_AI(UNSAFE) = empty (C.2),YES,YES (by mask definition),YES (rule sets),NO,P3 A02-sets; appendix-c C.2,true by definition
+R1-11,Safety Dominance AI(E) subset of A_AI(S) (C.3),YES (assumptions A1-A4),n/a (replay has no generator),"YES for caller-supplied S (139 tests; Batch 5 F1/F2 0 violations, synthetic)",NO,P2 08; batch5 fidelity-results.json; DSC-P2-04,conditional on supplied S; historical_replay.py:246 check is vacuous (DSC-P2-09)
+R1-12,Classifier -> Layer 3 interface (L2 -> L3),YES,NO,NO (Layer 3 trusts S),NO,P2 06 FS-11; DSC-P2-04,no integrated pipeline
+R1-13,Full admissible vocabulary reachable,YES (four types at SAFE),n/a,NO: only Delay generated; R-SAFE-001 DEFERRED; 244 Delay / 48 none of 292 synthetic,NO,batch5 rule-activation-summary.csv; P3 A14,DepartureTime/Duration need a forecast input
+R1-14,"Reasons/provenance annotations (fault, hazard, policy)",YES (C.2.0.8),NOT IMPLEMENTED,NOT TESTED,NO,CLAUDE.md provenance contract ('runtime capture is unimplemented'),
+R1-15,Hysteresis,optional precaution,documentary figures only (EXP-18),n/a,NO,empirical-verification.json,excluded from locked RQs
+R1-16,Measured test coverage / safety validation,n/a,n/a,NOT MEASURED,NO,P2 07/08,139 passing Layer 3 tests are not classifier tests and not safety validation

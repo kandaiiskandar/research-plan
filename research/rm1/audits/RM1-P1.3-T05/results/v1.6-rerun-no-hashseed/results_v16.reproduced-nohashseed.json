@@ -1,0 +1,976 @@
+{
+  "version": "v1.6",
+  "sizes": {
+    "train": 180,
+    "calibration": 650,
+    "verification": 850,
+    "test": 320,
+    "shift_each": 240
+  },
+  "target_conditional_risk": 0.05,
+  "familywise_alpha": 0.05,
+  "source": "Geifman & El-Yaniv 2017 NeurIPS Algorithm 1 page 4",
+  "environments": {
+    "M1c": {
+      "published_method": {
+        "no_acquire": {
+          "margin": 0.05000000000000002,
+          "SGR_original_pseudocode": {
+            "raw_final_theta": 0.5215618426535328,
+            "raw_final_upper": 0.8884278416529718,
+            "raw_final_pass": false,
+            "deployed_theta": 1e+100,
+            "steps": 9,
+            "visited": [
+              {
+                "iter": 1,
+                "index_1based": 325,
+                "threshold": -1e+100,
+                "n": 260,
+                "k": 12,
+                "upper": 0.09894625413668436,
+                "pass": false
+              },
+              {
+                "iter": 2,
+                "index_1based": 487,
+                "threshold": 0.0942921113254708,
+                "n": 164,
+                "k": 6,
+                "upper": 0.10348437828058216,
+                "pass": false
+              },
+              {
+                "iter": 3,
+                "index_1based": 568,
+                "threshold": 0.1947575792277372,
+                "n": 83,
+                "k": 1,
+                "upper": 0.10192897079880713,
+                "pass": false
+              },
+              {
+                "iter": 4,
+                "index_1based": 609,
+                "threshold": 0.2867174890067079,
+                "n": 42,
+                "k": 0,
+                "upper": 0.14499574921655609,
+                "pass": false
+              },
+              {
+                "iter": 5,
+                "index_1based": 629,
+                "threshold": 0.3669748990520788,
+                "n": 22,
+                "k": 0,
+                "upper": 0.2584827642765765,
+                "pass": false
+              },
+              {
+                "iter": 6,
+                "index_1based": 639,
+                "threshold": 0.4154092829894943,
+                "n": 12,
+                "k": 0,
+                "upper": 0.42205174256997624,
+                "pass": false
+              },
+              {
+                "iter": 7,
+                "index_1based": 644,
+                "threshold": 0.4533382958057308,
+                "n": 7,
+                "k": 0,
+                "upper": 0.6093303770591395,
+                "pass": false
+              },
+              {
+                "iter": 8,
+                "index_1based": 647,
+                "threshold": 0.5078578506182704,
+                "n": 4,
+                "k": 0,
+                "upper": 0.8069513024519553,
+                "pass": false
+              },
+              {
+                "iter": 9,
+                "index_1based": 648,
+                "threshold": 0.5215618426535328,
+                "n": 3,
+                "k": 0,
+                "upper": 0.8884278416529718,
+                "pass": false
+              }
+            ],
+            "faithfulness": "Literal index updates and final iterate; no max-passing replacement. Fixed advisor replaces neural net."
+          },
+          "finite_grid": {
+            "theta": 1000000000.0,
+            "passes": false,
+            "candidate_count": 32
+          },
+          "results": {
+            "SGR_literal": {
+              "verification": {
+                "admitted": 0,
+                "violations": 0,
+                "coverage": 0.0,
+                "conditional_risk": null,
+                "requests": 0,
+                "request_per_episode": 0.0,
+                "upper_familywise": 1.0,
+                "passes": false
+              },
+              "heldout": {
+                "admitted": 0,
+                "violations": 0,
+                "coverage": 0.0,
+                "conditional_risk": null,
+                "requests": 0,
+                "request_per_episode": 0.0
+              },
+              "theta": 1e+100
+            },
+            "finite_grid_CP": {
+              "verification": {
+                "admitted": 0,
+                "violations": 0,
+                "coverage": 0.0,
+                "conditional_risk": null,
+                "requests": 0,
+                "request_per_episode": 0.0,
+                "upper_familywise": 1.0,
+                "passes": false
+              },
+              "heldout": {
+                "admitted": 0,
+                "violations": 0,
+                "coverage": 0.0,
+                "conditional_risk": null,
+                "requests": 0,
+                "request_per_episode": 0.0
+              },
+              "theta": 1000000000.0
+            }
+          }
+        },
+        "always_acquire": {
+          "margin": 0.05000000000000002,
+          "SGR_original_pseudocode": {
+            "raw_final_theta": 0.44090177645626916,
+            "raw_final_upper": 0.8884278416529718,
+            "raw_final_pass": false,
+            "deployed_theta": 1e+100,
+            "steps": 9,
+            "visited": [
+              {
+                "iter": 1,
+                "index_1based": 325,
+                "threshold": -1e+100,
+                "n": 283,
+                "k": 8,
+                "upper": 0.07133134402616416,
+                "pass": false
+              },
+              {
+                "iter": 2,
+                "index_1based": 487,
+                "threshold": 0.0979706121724119,
+                "n": 164,
+                "k": 3,
+                "upper": 0.07486622621281037,
+                "pass": false
+              },
+              {
+                "iter": 3,
+                "index_1based": 568,
+                "threshold": 0.19876012872364804,
+                "n": 83,
+                "k": 1,
+                "upper": 0.10192897079880713,
+                "pass": false
+              },
+              {
+                "iter": 4,
+                "index_1based": 609,
+                "threshold": 0.27185370871238335,
+                "n": 42,
+                "k": 0,
+                "upper": 0.14499574921655609,
+                "pass": false
+              },
+              {
+                "iter": 5,
+                "index_1based": 629,
+                "threshold": 0.31629658699469354,
+                "n": 22,
+                "k": 0,
+                "upper": 0.2584827642765765,
+                "pass": false
+              },
+              {
+                "iter": 6,
+                "index_1based": 639,
+                "threshold": 0.3669748990520788,
+                "n": 12,
+                "k": 0,
+                "upper": 0.42205174256997624,
+                "pass": false
+              },
+              {
+                "iter": 7,
+                "index_1based": 644,
+                "threshold": 0.3940412158688993,
+                "n": 7,
+                "k": 0,
+                "upper": 0.6093303770591395,
+                "pass": false
+              },
+              {
+                "iter": 8,
+                "index_1based": 647,
+                "threshold": 0.4355502352116243,
+                "n": 4,
+                "k": 0,
+                "upper": 0.8069513024519553,
+                "pass": false
+              },
+              {
+                "iter": 9,
+                "index_1based": 648,
+                "threshold": 0.44090177645626916,
+                "n": 3,
+                "k": 0,
+                "upper": 0.8884278416529718,
+                "pass": false
+              }
+            ],
+            "faithfulness": "Literal index updates and final iterate; no max-passing replacement. Fixed advisor replaces neural net."
+          },
+          "finite_grid": {
+            "theta": 1000000000.0,
+            "passes": false,
+            "candidate_count": 32
+          },
+          "results": {
+            "SGR_literal": {
+              "verification": {
+                "admitted": 0,
+                "violations": 0,
+                "coverage": 0.0,
+                "conditional_risk": null,
+                "requests": 850,
+                "request_per_episode": 1.0,
+                "upper_familywise": 1.0,
+                "passes": false
+              },
+              "heldout": {
+                "admitted": 0,
+                "violations": 0,
+                "coverage": 0.0,
+                "conditional_risk": null,
+                "requests": 320,
+                "request_per_episode": 1.0
+              },
+              "theta": 1e+100
+            },
+            "finite_grid_CP": {
+              "verification": {
+                "admitted": 0,
+                "violations": 0,
+                "coverage": 0.0,
+                "conditional_risk": null,
+                "requests": 850,
+                "request_per_episode": 1.0,
+                "upper_familywise": 1.0,
+                "passes": false
+              },
+              "heldout": {
+                "admitted": 0,
+                "violations": 0,
+                "coverage": 0.0,
+                "conditional_risk": null,
+                "requests": 320,
+                "request_per_episode": 1.0
+              },
+              "theta": 1000000000.0
+            }
+          }
+        }
+      },
+      "matched_exact_budget_heldout": {
+        "random": {
+          "n": 320,
+          "admitted": 127,
+          "violations": 1,
+          "coverage": 0.396875,
+          "conditional_risk": 0.007874015748031496,
+          "requests": 160,
+          "request_rate": 0.5
+        },
+        "proximity": {
+          "n": 320,
+          "admitted": 135,
+          "violations": 2,
+          "coverage": 0.421875,
+          "conditional_risk": 0.014814814814814815,
+          "requests": 160,
+          "request_rate": 0.5
+        },
+        "uncertainty": {
+          "n": 320,
+          "admitted": 132,
+          "violations": 1,
+          "coverage": 0.4125,
+          "conditional_risk": 0.007575757575757576,
+          "requests": 160,
+          "request_rate": 0.5
+        }
+      },
+      "per_episode_nominal_heldout": {
+        "random": {
+          "n": 320,
+          "admitted": 126,
+          "violations": 1,
+          "coverage": 0.39375,
+          "conditional_risk": 0.007936507936507936,
+          "requests": 170,
+          "request_rate": 0.53125
+        },
+        "proximity": {
+          "n": 320,
+          "admitted": 137,
+          "violations": 2,
+          "coverage": 0.428125,
+          "conditional_risk": 0.014598540145985401,
+          "requests": 166,
+          "request_rate": 0.51875
+        },
+        "uncertainty": {
+          "n": 320,
+          "admitted": 128,
+          "violations": 1,
+          "coverage": 0.4,
+          "conditional_risk": 0.0078125,
+          "requests": 108,
+          "request_rate": 0.3375
+        }
+      },
+      "frozen_policy_shift": {
+        "noise_shift": {
+          "random": {
+            "n": 240,
+            "admitted": 87,
+            "violations": 3,
+            "coverage": 0.3625,
+            "conditional_risk": 0.034482758620689655,
+            "requests": 127,
+            "request_rate": 0.5291666666666667
+          },
+          "proximity": {
+            "n": 240,
+            "admitted": 93,
+            "violations": 4,
+            "coverage": 0.3875,
+            "conditional_risk": 0.043010752688172046,
+            "requests": 108,
+            "request_rate": 0.45
+          },
+          "uncertainty": {
+            "n": 240,
+            "admitted": 93,
+            "violations": 4,
+            "coverage": 0.3875,
+            "conditional_risk": 0.043010752688172046,
+            "requests": 83,
+            "request_rate": 0.3458333333333333
+          }
+        },
+        "age_shift": {
+          "random": {
+            "n": 240,
+            "admitted": 91,
+            "violations": 2,
+            "coverage": 0.37916666666666665,
+            "conditional_risk": 0.02197802197802198,
+            "requests": 127,
+            "request_rate": 0.5291666666666667
+          },
+          "proximity": {
+            "n": 240,
+            "admitted": 103,
+            "violations": 3,
+            "coverage": 0.42916666666666664,
+            "conditional_risk": 0.02912621359223301,
+            "requests": 120,
+            "request_rate": 0.5
+          },
+          "uncertainty": {
+            "n": 240,
+            "admitted": 92,
+            "violations": 3,
+            "coverage": 0.38333333333333336,
+            "conditional_risk": 0.03260869565217391,
+            "requests": 83,
+            "request_rate": 0.3458333333333333
+          }
+        },
+        "bias_shift": {
+          "random": {
+            "n": 240,
+            "admitted": 88,
+            "violations": 1,
+            "coverage": 0.36666666666666664,
+            "conditional_risk": 0.011363636363636364,
+            "requests": 127,
+            "request_rate": 0.5291666666666667
+          },
+          "proximity": {
+            "n": 240,
+            "admitted": 101,
+            "violations": 2,
+            "coverage": 0.42083333333333334,
+            "conditional_risk": 0.019801980198019802,
+            "requests": 120,
+            "request_rate": 0.5
+          },
+          "uncertainty": {
+            "n": 240,
+            "admitted": 90,
+            "violations": 1,
+            "coverage": 0.375,
+            "conditional_risk": 0.011111111111111112,
+            "requests": 83,
+            "request_rate": 0.3458333333333333
+          }
+        },
+        "channel_shift": {
+          "random": {
+            "n": 240,
+            "admitted": 77,
+            "violations": 2,
+            "coverage": 0.32083333333333336,
+            "conditional_risk": 0.025974025974025976,
+            "requests": 127,
+            "request_rate": 0.5291666666666667
+          },
+          "proximity": {
+            "n": 240,
+            "admitted": 79,
+            "violations": 3,
+            "coverage": 0.32916666666666666,
+            "conditional_risk": 0.0379746835443038,
+            "requests": 120,
+            "request_rate": 0.5
+          },
+          "uncertainty": {
+            "n": 240,
+            "admitted": 79,
+            "violations": 1,
+            "coverage": 0.32916666666666666,
+            "conditional_risk": 0.012658227848101266,
+            "requests": 83,
+            "request_rate": 0.3458333333333333
+          }
+        }
+      },
+      "acquisition_margin_shared": 0.05000000000000002,
+      "acquisition_cutoffs_from_calibration": {
+        "proximity": -0.122520143581689,
+        "uncertainty": 0.1214588407650921
+      }
+    },
+    "E2_cumulative": {
+      "published_method": {
+        "no_acquire": {
+          "margin": -0.1,
+          "SGR_original_pseudocode": {
+            "raw_final_theta": 0.7109722392173813,
+            "raw_final_upper": 0.8884278416529718,
+            "raw_final_pass": false,
+            "deployed_theta": 1e+100,
+            "steps": 9,
+            "visited": [
+              {
+                "iter": 1,
+                "index_1based": 325,
+                "threshold": 0.06052327890185785,
+                "n": 326,
+                "k": 6,
+                "upper": 0.052985220966687605,
+                "pass": false
+              },
+              {
+                "iter": 2,
+                "index_1based": 487,
+                "threshold": 0.22293029944037115,
+                "n": 164,
+                "k": 2,
+                "upper": 0.06431649619529602,
+                "pass": false
+              },
+              {
+                "iter": 3,
+                "index_1based": 568,
+                "threshold": 0.33311427172619235,
+                "n": 83,
+                "k": 1,
+                "upper": 0.10192897079880713,
+                "pass": false
+              },
+              {
+                "iter": 4,
+                "index_1based": 609,
+                "threshold": 0.4081084074607406,
+                "n": 42,
+                "k": 0,
+                "upper": 0.14499574921655609,
+                "pass": false
+              },
+              {
+                "iter": 5,
+                "index_1based": 629,
+                "threshold": 0.4972956346646801,
+                "n": 22,
+                "k": 0,
+                "upper": 0.2584827642765765,
+                "pass": false
+              },
+              {
+                "iter": 6,
+                "index_1based": 639,
+                "threshold": 0.553583201633943,
+                "n": 12,
+                "k": 0,
+                "upper": 0.42205174256997624,
+                "pass": false
+              },
+              {
+                "iter": 7,
+                "index_1based": 644,
+                "threshold": 0.5873269351878847,
+                "n": 7,
+                "k": 0,
+                "upper": 0.6093303770591395,
+                "pass": false
+              },
+              {
+                "iter": 8,
+                "index_1based": 647,
+                "threshold": 0.6685001128529338,
+                "n": 4,
+                "k": 0,
+                "upper": 0.8069513024519553,
+                "pass": false
+              },
+              {
+                "iter": 9,
+                "index_1based": 648,
+                "threshold": 0.7109722392173813,
+                "n": 3,
+                "k": 0,
+                "upper": 0.8884278416529718,
+                "pass": false
+              }
+            ],
+            "faithfulness": "Literal index updates and final iterate; no max-passing replacement. Fixed advisor replaces neural net."
+          },
+          "finite_grid": {
+            "theta": 0.1053133560111746,
+            "passes": true,
+            "selected_calibration_upper": 0.049678442751097805,
+            "candidate_count": 32
+          },
+          "results": {
+            "SGR_literal": {
+              "verification": {
+                "admitted": 0,
+                "violations": 0,
+                "coverage": 0.0,
+                "conditional_risk": null,
+                "requests": 0,
+                "request_per_episode": 0.0,
+                "upper_familywise": 1.0,
+                "passes": false
+              },
+              "heldout": {
+                "admitted": 0,
+                "violations": 0,
+                "coverage": 0.0,
+                "conditional_risk": null,
+                "requests": 0,
+                "request_per_episode": 0.0
+              },
+              "theta": 1e+100
+            },
+            "finite_grid_CP": {
+              "verification": {
+                "admitted": 360,
+                "violations": 10,
+                "coverage": 0.4235294117647059,
+                "conditional_risk": 0.027777777777777776,
+                "requests": 0,
+                "request_per_episode": 0.0,
+                "upper_familywise": 0.05406377892271608,
+                "passes": false
+              },
+              "heldout": {
+                "admitted": 136,
+                "violations": 3,
+                "coverage": 0.425,
+                "conditional_risk": 0.022058823529411766,
+                "requests": 0,
+                "request_per_episode": 0.0
+              },
+              "theta": 0.1053133560111746
+            }
+          }
+        },
+        "always_acquire": {
+          "margin": -0.1,
+          "SGR_original_pseudocode": {
+            "raw_final_theta": -1e+100,
+            "raw_final_upper": 0.03874364879103743,
+            "raw_final_pass": true,
+            "deployed_theta": -1e+100,
+            "steps": 9,
+            "visited": [
+              {
+                "iter": 1,
+                "index_1based": 325,
+                "threshold": 0.08270399317660462,
+                "n": 326,
+                "k": 2,
+                "upper": 0.032790454957950625,
+                "pass": true
+              },
+              {
+                "iter": 2,
+                "index_1based": 163,
+                "threshold": -1e+100,
+                "n": 448,
+                "k": 6,
+                "upper": 0.03874364879103743,
+                "pass": true
+              },
+              {
+                "iter": 3,
+                "index_1based": 82,
+                "threshold": -1e+100,
+                "n": 448,
+                "k": 6,
+                "upper": 0.03874364879103743,
+                "pass": true
+              },
+              {
+                "iter": 4,
+                "index_1based": 41,
+                "threshold": -1e+100,
+                "n": 448,
+                "k": 6,
+                "upper": 0.03874364879103743,
+                "pass": true
+              },
+              {
+                "iter": 5,
+                "index_1based": 21,
+                "threshold": -1e+100,
+                "n": 448,
+                "k": 6,
+                "upper": 0.03874364879103743,
+                "pass": true
+              },
+              {
+                "iter": 6,
+                "index_1based": 11,
+                "threshold": -1e+100,
+                "n": 448,
+                "k": 6,
+                "upper": 0.03874364879103743,
+                "pass": true
+              },
+              {
+                "iter": 7,
+                "index_1based": 6,
+                "threshold": -1e+100,
+                "n": 448,
+                "k": 6,
+                "upper": 0.03874364879103743,
+                "pass": true
+              },
+              {
+                "iter": 8,
+                "index_1based": 3,
+                "threshold": -1e+100,
+                "n": 448,
+                "k": 6,
+                "upper": 0.03874364879103743,
+                "pass": true
+              },
+              {
+                "iter": 9,
+                "index_1based": 2,
+                "threshold": -1e+100,
+                "n": 448,
+                "k": 6,
+                "upper": 0.03874364879103743,
+                "pass": true
+              }
+            ],
+            "faithfulness": "Literal index updates and final iterate; no max-passing replacement. Fixed advisor replaces neural net."
+          },
+          "finite_grid": {
+            "theta": 0.002919113365002751,
+            "passes": true,
+            "selected_calibration_upper": 0.04266787395356915,
+            "candidate_count": 32
+          },
+          "results": {
+            "SGR_literal": {
+              "verification": {
+                "admitted": 580,
+                "violations": 15,
+                "coverage": 0.6823529411764706,
+                "conditional_risk": 0.02586206896551724,
+                "requests": 850,
+                "request_per_episode": 1.0,
+                "upper_familywise": 0.04485266080845544,
+                "passes": true
+              },
+              "heldout": {
+                "admitted": 220,
+                "violations": 4,
+                "coverage": 0.6875,
+                "conditional_risk": 0.01818181818181818,
+                "requests": 320,
+                "request_per_episode": 1.0
+              },
+              "theta": -1e+100
+            },
+            "finite_grid_CP": {
+              "verification": {
+                "admitted": 572,
+                "violations": 15,
+                "coverage": 0.6729411764705883,
+                "conditional_risk": 0.026223776223776224,
+                "requests": 850,
+                "request_per_episode": 1.0,
+                "upper_familywise": 0.04547373474264716,
+                "passes": true
+              },
+              "heldout": {
+                "admitted": 215,
+                "violations": 4,
+                "coverage": 0.671875,
+                "conditional_risk": 0.018604651162790697,
+                "requests": 320,
+                "request_per_episode": 1.0
+              },
+              "theta": 0.002919113365002751
+            }
+          }
+        }
+      },
+      "matched_exact_budget_heldout": {
+        "random": {
+          "n": 320,
+          "admitted": 213,
+          "violations": 4,
+          "coverage": 0.665625,
+          "conditional_risk": 0.018779342723004695,
+          "requests": 160,
+          "request_rate": 0.5
+        },
+        "proximity": {
+          "n": 320,
+          "admitted": 201,
+          "violations": 4,
+          "coverage": 0.628125,
+          "conditional_risk": 0.01990049751243781,
+          "requests": 160,
+          "request_rate": 0.5
+        },
+        "uncertainty": {
+          "n": 320,
+          "admitted": 214,
+          "violations": 5,
+          "coverage": 0.66875,
+          "conditional_risk": 0.02336448598130841,
+          "requests": 160,
+          "request_rate": 0.5
+        }
+      },
+      "per_episode_nominal_heldout": {
+        "random": {
+          "n": 320,
+          "admitted": 214,
+          "violations": 4,
+          "coverage": 0.66875,
+          "conditional_risk": 0.018691588785046728,
+          "requests": 170,
+          "request_rate": 0.53125
+        },
+        "proximity": {
+          "n": 320,
+          "admitted": 201,
+          "violations": 4,
+          "coverage": 0.628125,
+          "conditional_risk": 0.01990049751243781,
+          "requests": 159,
+          "request_rate": 0.496875
+        },
+        "uncertainty": {
+          "n": 320,
+          "admitted": 216,
+          "violations": 5,
+          "coverage": 0.675,
+          "conditional_risk": 0.023148148148148147,
+          "requests": 108,
+          "request_rate": 0.3375
+        }
+      },
+      "frozen_policy_shift": {
+        "noise_shift": {
+          "random": {
+            "n": 240,
+            "admitted": 152,
+            "violations": 3,
+            "coverage": 0.6333333333333333,
+            "conditional_risk": 0.019736842105263157,
+            "requests": 127,
+            "request_rate": 0.5291666666666667
+          },
+          "proximity": {
+            "n": 240,
+            "admitted": 140,
+            "violations": 3,
+            "coverage": 0.5833333333333334,
+            "conditional_risk": 0.02142857142857143,
+            "requests": 104,
+            "request_rate": 0.43333333333333335
+          },
+          "uncertainty": {
+            "n": 240,
+            "admitted": 151,
+            "violations": 4,
+            "coverage": 0.6291666666666667,
+            "conditional_risk": 0.026490066225165563,
+            "requests": 83,
+            "request_rate": 0.3458333333333333
+          }
+        },
+        "age_shift": {
+          "random": {
+            "n": 240,
+            "admitted": 161,
+            "violations": 4,
+            "coverage": 0.6708333333333333,
+            "conditional_risk": 0.024844720496894408,
+            "requests": 127,
+            "request_rate": 0.5291666666666667
+          },
+          "proximity": {
+            "n": 240,
+            "admitted": 150,
+            "violations": 2,
+            "coverage": 0.625,
+            "conditional_risk": 0.013333333333333334,
+            "requests": 133,
+            "request_rate": 0.5541666666666667
+          },
+          "uncertainty": {
+            "n": 240,
+            "admitted": 162,
+            "violations": 5,
+            "coverage": 0.675,
+            "conditional_risk": 0.030864197530864196,
+            "requests": 83,
+            "request_rate": 0.3458333333333333
+          }
+        },
+        "bias_shift": {
+          "random": {
+            "n": 240,
+            "admitted": 154,
+            "violations": 3,
+            "coverage": 0.6416666666666667,
+            "conditional_risk": 0.01948051948051948,
+            "requests": 127,
+            "request_rate": 0.5291666666666667
+          },
+          "proximity": {
+            "n": 240,
+            "admitted": 148,
+            "violations": 3,
+            "coverage": 0.6166666666666667,
+            "conditional_risk": 0.02027027027027027,
+            "requests": 119,
+            "request_rate": 0.49583333333333335
+          },
+          "uncertainty": {
+            "n": 240,
+            "admitted": 156,
+            "violations": 3,
+            "coverage": 0.65,
+            "conditional_risk": 0.019230769230769232,
+            "requests": 83,
+            "request_rate": 0.3458333333333333
+          }
+        },
+        "channel_shift": {
+          "random": {
+            "n": 240,
+            "admitted": 145,
+            "violations": 2,
+            "coverage": 0.6041666666666666,
+            "conditional_risk": 0.013793103448275862,
+            "requests": 127,
+            "request_rate": 0.5291666666666667
+          },
+          "proximity": {
+            "n": 240,
+            "admitted": 134,
+            "violations": 1,
+            "coverage": 0.5583333333333333,
+            "conditional_risk": 0.007462686567164179,
+            "requests": 120,
+            "request_rate": 0.5
+          },
+          "uncertainty": {
+            "n": 240,
+            "admitted": 146,
+            "violations": 1,
+            "coverage": 0.6083333333333333,
+            "conditional_risk": 0.00684931506849315,
+            "requests": 83,
+            "request_rate": 0.3458333333333333
+          }
+        }
+      },
+      "acquisition_margin_shared": -0.1,
+      "acquisition_cutoffs_from_calibration": {
+        "proximity": -0.12384057746168808,
+        "uncertainty": 0.1214588407650921
+      }
+    }
+  },
+  "scope_notes": [
+    "Published Algorithm 1 literal binary-search and final iterate, but confidence score and fixed classifier are M1d-Q adaptations.",
+    "SGR final iterate is not automatically a valid passed bound; nonpassing candidates are mapped to zero coverage in certification reporting.",
+    "Exact request-count comparisons are retrospective experiment-level quotas, not deployable IID request policies or transferable CP guarantees.",
+    "Frozen policies are calibrated in nominal population; sensor-shift results descriptive only.",
+    "Potential E2 outcomes are precomputed for offline counterfactual matching; unacquired E2 is inaccessible to selection.",
+    "Synthetic transport and compute times; no physical device profiling."
+  ],
+  "SGR_source_audit": {
+    "k_rule": "floor(log2 m)",
+    "sort": "increasing confidence",
+    "on_pass": "zmax=z",
+    "on_fail": "zmin=z",
+    "output": "final g_k and bound b_k",
+    "delta_per_iteration": "delta/k"
+  },
+  "elapsed_seconds": 32.75786842400001
+}

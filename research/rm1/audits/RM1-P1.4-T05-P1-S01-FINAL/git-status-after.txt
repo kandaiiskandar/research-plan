@@ -1,0 +1,79 @@
+# git status --porcelain=v1 --untracked-files=all, recorded after S01-FINAL writes (before SHA256SUMS.txt)
+# branch j1/manuscript-v2-evidence-review HEAD ecd00c3dcdc85ec4bdbb0ca6cee16303117f9b4e
+A  "Claude outputs/RM1-P1.3-T01-computational-readiness.md"
+A  "Claude outputs/RM1-P1.3-T01-evidence-recovery-report.md"
+A  "Claude outputs/RM1-P1.3-T01-evidence-traceability.csv"
+A  "Claude outputs/RM1-P1.3-T01-experiment-inventory.csv"
+A  "Claude outputs/RM1-P1.3-T01-shared-state-proposal.md"
+A  "Claude outputs/RM1-P1.3-T01-unrecovered-assets.md"
+A  "Claude outputs/RM1-T00-repository-orientation.md"
+A  "papers/sources/Conformal Decision Theory- Safe Autonomous Decisions from Imperfect Predictions.pdf"
+A  "papers/sources/Conformal Risk Control for Non-Monotonic Losses.pdf"
+A  "papers/sources/Conformal Risk-Averse Decision Making with Action Conditional Guarantee.pdf"
+A  "papers/sources/Decision Theoretic Foundations for Conformal Prediction- Optimal Uncertainty Quantification for Risk-Averse Agents.pdf"
+A  "papers/sources/Learn then Test- Calibrating Predictive Algorithms to Achieve Risk Control.pdf"
+A  "papers/sources/Online Shielding for Reinforcement Learning.pdf"
+A  "papers/sources/Recommendation Systems with Distribution-Free Reliability Guarantees.pdf"
+A  "papers/sources/Robust Shielding for Safe Reinforcement Learning.pdf"
+A  "papers/sources/Safe Reinforcement Learning via Shielding under Partial Observability - arXiv preprint v2.pdf"
+A  "papers/sources/Safe Reinforcement Learning via Shielding.pdf"
+A  "papers/sources/Synthesizing Efficient and Permissive Programmatic Runtime Shields for Neural Policies.pdf"
+A  papers/sources/markdown/conformal-decision-theory--safe-autonomous-decisions-from-imperfect-predictions.md
+A  papers/sources/markdown/conformal-risk-averse-decision-making-with-action-conditional-guarantee.md
+A  papers/sources/markdown/conformal-risk-control-for-non-monotonic-losses.md
+A  papers/sources/markdown/decision-theoretic-foundations-for-conformal-prediction--optimal-uncertainty-qua.md
+A  papers/sources/markdown/efficient-dynamic-shielding-for-parametric-safety-specifications.md
+A  papers/sources/markdown/learn-then-test--calibrating-predictive-algorithms-to-achieve-risk-control.md
+A  papers/sources/markdown/online-shielding-for-reinforcement-learning.md
+A  papers/sources/markdown/recommendation-systems-with-distribution-free-reliability-guarantees.md
+A  papers/sources/markdown/robust-shielding-for-safe-reinforcement-learning.md
+A  papers/sources/markdown/safe-reinforcement-learning-via-shielding-under-partial-observability-arxiv-v2.md
+A  papers/sources/markdown/safe-reinforcement-learning-via-shielding.md
+A  papers/sources/markdown/synthesizing-efficient-and-permissive-programmatic-runtime-shields-for-neural-po.md
+?? "papers/sources/COIN- Uncertainty-Guarding Selective Question Answering for Foundation Models with Provable Risk Guarantees.pdf"
+?? "papers/sources/Fixed-Sequence Confidence-Interval Calibration for Finite-Sample Selective Risk Control.pdf"
+?? "papers/sources/LEC- Linear Expectation Constraints for Selection-Conditioned Risk Control in Selective Prediction and Routing Systems.pdf"
+?? papers/sources/markdown/coin--uncertainty-guarding-selective-question-answering-for-foundation-models-wi.md
+?? papers/sources/markdown/fixed-sequence-confidence-interval-calibration-for-finite-sample-selective-risk-.md
+?? papers/sources/markdown/lec--linear-expectation-constraints-for-selection-conditioned-risk-control-in-se.md
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01-FINAL/RM1-P1.4-T05-P1-S01-FINAL-repository-acceptance-record.md
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01-FINAL/RM1-P1.4-T05-P1-S01-FINAL-scientific-acceptance-v1.0-snapshot.md
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01-FINAL/git-status-after.tmp
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01-FINAL/git-status-before.txt
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/RM1-P1.4-T05-P1-S01-environment-manifest.json
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/RM1-P1.4-T05-P1-S01-execution-log.txt
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/RM1-P1.4-T05-P1-S01-independent-verification-report.md
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/RM1-P1.4-T05-P1-S01-lec-mathematical-audit.md
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/RM1-P1.4-T05-P1-S01-provenance-reconciliation.md
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/RM1-P1.4-T05-P1-S01-result-comparison.csv
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/RM1-P1.4-T05-P1-S01-source-correspondence.md
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/SHA256SUMS.txt
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/chatgpt-original/MANIFEST-CHECK.txt
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/chatgpt-original/RM1-P1-S01-verification-record.zip
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/chatgpt-original/extracted/P1-S01/README.md
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/chatgpt-original/extracted/P1-S01/SHA256SUMS.txt
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/chatgpt-original/extracted/P1-S01/execution.log
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/chatgpt-original/extracted/P1-S01/mapping_execution.log
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/chatgpt-original/extracted/P1-S01/mapping_results.json
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/chatgpt-original/extracted/P1-S01/mapping_snapshot.json
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/chatgpt-original/extracted/P1-S01/results.json
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/chatgpt-original/extracted/P1-S01/verify.py
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/chatgpt-original/extracted/P1-S01/verify_mapping.py
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/package-rerun/RERUN-DIFF.txt
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/package-rerun/execution.log
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/package-rerun/mapping.stderr
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/package-rerun/mapping_execution.log
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/package-rerun/mapping_results.json
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/package-rerun/results.json
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/package-rerun/verify.stderr
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/raw-outputs/claude_results.json
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/raw-outputs/comparison_summary.json
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/raw-outputs/lec_counterexamples_output.json
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/raw-outputs/lec_routing_check_output.json
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/scripts/lec_counterexamples.py
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/scripts/lec_routing_check.py
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/scripts/s01_compare.py
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/scripts/s01_independent_verify.py
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/source-notes/T02_s14_s19.txt
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/source-notes/T03_s17_s18.txt
+?? research/rm1/audits/RM1-P1.4-T05-P1-S01/claude-independent/source-notes/T04_s23.txt

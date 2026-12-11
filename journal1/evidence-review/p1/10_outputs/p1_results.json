@@ -1,0 +1,739 @@
+{
+  "identity": {
+    "D01": {
+      "path": "data/raw_weather_sea.csv",
+      "bytes": 1594931,
+      "sha256": "96850d7547189ffa5ccc02a36cf69987bfae742e54b61597c2ca7d251e84c424",
+      "expected_sha256": "96850d7547189ffa5ccc02a36cf69987bfae742e54b61597c2ca7d251e84c424",
+      "match": true,
+      "preamble": {
+        "line1_metadata_header": "latitude,longitude,elevation,utc_offset_seconds,timezone,timezone_abbreviation",
+        "line2_metadata_values": "5.940246,116.025,0.0,28800,Asia/Kuching,GMT+8",
+        "line3": ""
+      }
+    },
+    "D02": {
+      "path": "data/raw_marine_era5_sea.csv",
+      "bytes": 1184178,
+      "sha256": "6754e2c2ee5586ee864e590f1ccf363bbd8840b364763e01e8c9eb05e5d63888",
+      "expected_sha256": "6754e2c2ee5586ee864e590f1ccf363bbd8840b364763e01e8c9eb05e5d63888",
+      "match": true,
+      "preamble": {
+        "line1_metadata_header": "latitude,longitude,elevation,utc_offset_seconds,timezone,timezone_abbreviation",
+        "line2_metadata_values": "6.0,116.0,0.0,28800,Asia/Kuching,GMT+8",
+        "line3": ""
+      }
+    },
+    "D03": {
+      "path": "data/raw_marine_mfwam.csv",
+      "bytes": 770008,
+      "sha256": "e9f323e086a3e9dddd29129bda6dbbea7590bbdcc9a1500c0460ca18233bf60f",
+      "expected_sha256": "e9f323e086a3e9dddd29129bda6dbbea7590bbdcc9a1500c0460ca18233bf60f",
+      "match": true,
+      "preamble": {
+        "line1_metadata_header": "latitude,longitude,elevation,utc_offset_seconds,timezone,timezone_abbreviation",
+        "line2_metadata_values": "5.958336,116.04167,0.0,28800,Asia/Kuching,GMT+8",
+        "line3": ""
+      }
+    },
+    "D04": {
+      "path": "data/solar/solar-events-daily.csv",
+      "bytes": 314425,
+      "sha256": "057c46a19d0e8ea7956cdc38ae3d7615cf43cf800e7bc33ab286dfdc20ce1894",
+      "expected_sha256": "057c46a19d0e8ea7956cdc38ae3d7615cf43cf800e7bc33ab286dfdc20ce1894",
+      "match": true
+    }
+  },
+  "schema": {
+    "D01": {
+      "columns": [
+        "time",
+        "wind_speed_10m (kn)",
+        "wind_direction_10m (\u00b0)",
+        "wind_gusts_10m (kn)",
+        "precipitation (mm)",
+        "weather_code (wmo code)"
+      ],
+      "units": {
+        "time": "",
+        "wind_speed_10m (kn)": "kn",
+        "wind_direction_10m (\u00b0)": "\u00b0",
+        "wind_gusts_10m (kn)": "kn",
+        "precipitation (mm)": "mm",
+        "weather_code (wmo code)": "wmo code"
+      },
+      "metadata": {
+        "latitude": "5.940246",
+        "longitude": "116.025",
+        "elevation": "0.0",
+        "utc_offset_seconds": "28800",
+        "timezone": "Asia/Kuching",
+        "timezone_abbreviation": "GMT+8"
+      },
+      "trailing_blank_lines": 0,
+      "fields": {
+        "wind_speed_10m (kn)": {
+          "missing": 0,
+          "missing_tokens": {},
+          "non_numeric": 0,
+          "min": 0.0,
+          "max": 21.8,
+          "missing_groups": []
+        },
+        "wind_direction_10m (\u00b0)": {
+          "missing": 0,
+          "missing_tokens": {},
+          "non_numeric": 0,
+          "min": 1.0,
+          "max": 360.0,
+          "missing_groups": []
+        },
+        "wind_gusts_10m (kn)": {
+          "missing": 0,
+          "missing_tokens": {},
+          "non_numeric": 0,
+          "min": 1.0,
+          "max": 33.2,
+          "missing_groups": []
+        },
+        "precipitation (mm)": {
+          "missing": 0,
+          "missing_tokens": {},
+          "non_numeric": 0,
+          "min": 0.0,
+          "max": 45.8,
+          "missing_groups": []
+        },
+        "weather_code (wmo code)": {
+          "missing": 0,
+          "missing_tokens": {},
+          "non_numeric": 0,
+          "min": 0.0,
+          "max": 65.0,
+          "missing_groups": []
+        }
+      }
+    },
+    "D02": {
+      "columns": [
+        "time",
+        "wave_height (m)",
+        "wave_period (s)"
+      ],
+      "units": {
+        "time": "",
+        "wave_height (m)": "m",
+        "wave_period (s)": "s"
+      },
+      "metadata": {
+        "latitude": "6.0",
+        "longitude": "116.0",
+        "elevation": "0.0",
+        "utc_offset_seconds": "28800",
+        "timezone": "Asia/Kuching",
+        "timezone_abbreviation": "GMT+8"
+      },
+      "trailing_blank_lines": 0,
+      "fields": {
+        "wave_height (m)": {
+          "missing": 0,
+          "missing_tokens": {},
+          "non_numeric": 0,
+          "min": 0.08,
+          "max": 2.6,
+          "missing_groups": []
+        },
+        "wave_period (s)": {
+          "missing": 0,
+          "missing_tokens": {},
+          "non_numeric": 0,
+          "min": 2.05,
+          "max": 10.7,
+          "missing_groups": []
+        }
+      }
+    },
+    "D03": {
+      "columns": [
+        "time",
+        "wave_height (m)",
+        "wave_period (s)"
+      ],
+      "units": {
+        "time": "",
+        "wave_height (m)": "m",
+        "wave_period (s)": "s"
+      },
+      "metadata": {
+        "latitude": "5.958336",
+        "longitude": "116.04167",
+        "elevation": "0.0",
+        "utc_offset_seconds": "28800",
+        "timezone": "Asia/Kuching",
+        "timezone_abbreviation": "GMT+8"
+      },
+      "trailing_blank_lines": 0,
+      "fields": {
+        "wave_height (m)": {
+          "missing": 11,
+          "missing_tokens": {
+            "NaN": 11
+          },
+          "non_numeric": 0,
+          "min": 0.04,
+          "max": 1.84,
+          "missing_groups": [
+            {
+              "start": "2021-10-01T00:00",
+              "end": "2021-10-01T10:00",
+              "hours": 11
+            }
+          ]
+        },
+        "wave_period (s)": {
+          "missing": 35,
+          "missing_tokens": {
+            "NaN": 35
+          },
+          "non_numeric": 0,
+          "min": 2.15,
+          "max": 11.0,
+          "missing_groups": [
+            {
+              "start": "2021-10-01T00:00",
+              "end": "2021-10-01T10:00",
+              "hours": 11
+            },
+            {
+              "start": "2023-10-31T11:00",
+              "end": "2023-11-01T10:00",
+              "hours": 24
+            }
+          ]
+        }
+      }
+    }
+  },
+  "coverage": {
+    "D01": {
+      "data_rows": 43848,
+      "first": "2020-01-01T00:00",
+      "last": "2024-12-31T23:00",
+      "iso_format_all_rows": true,
+      "monotonic_increasing": true,
+      "duplicate_timestamps": 0,
+      "step_seconds_counts": {
+        "3600": 43847
+      },
+      "expected_hourly_rows_first_to_last": 43848,
+      "missing_hours_in_span": 0,
+      "distinct_days": 1827
+    },
+    "D02": {
+      "data_rows": 43848,
+      "first": "2020-01-01T00:00",
+      "last": "2024-12-31T23:00",
+      "iso_format_all_rows": true,
+      "monotonic_increasing": true,
+      "duplicate_timestamps": 0,
+      "step_seconds_counts": {
+        "3600": 43847
+      },
+      "expected_hourly_rows_first_to_last": 43848,
+      "missing_hours_in_span": 0,
+      "distinct_days": 1827
+    },
+    "D03": {
+      "data_rows": 28512,
+      "first": "2021-10-01T00:00",
+      "last": "2024-12-31T23:00",
+      "iso_format_all_rows": true,
+      "monotonic_increasing": true,
+      "duplicate_timestamps": 0,
+      "step_seconds_counts": {
+        "3600": 28511
+      },
+      "expected_hourly_rows_first_to_last": 28512,
+      "missing_hours_in_span": 0,
+      "distinct_days": 1188
+    }
+  },
+  "join": {
+    "PRIMARY": {
+      "weather_rows": 43848,
+      "wave_rows": 43848,
+      "inner_join_rows": 43848,
+      "weather_only_rows": 0,
+      "wave_only_rows": 0,
+      "join_cardinality": "1:1 (no duplicate keys on either side)",
+      "dropped_rows": 0,
+      "dropped_by_field": {
+        "wave": 0,
+        "wind": 0,
+        "precip": 0
+      },
+      "usable_rows": 43848,
+      "usable_first": "2020-01-01T00:00",
+      "usable_last": "2024-12-31T23:00",
+      "missing_in_other_fields_among_usable_rows": {
+        "wind_direction_10m (\u00b0)": 0,
+        "wind_gusts_10m (kn)": 0,
+        "weather_code (wmo code)": 0,
+        "wave_period (s)": 0
+      }
+    },
+    "RESOLUTION": {
+      "weather_rows": 43848,
+      "wave_rows": 28512,
+      "inner_join_rows": 28512,
+      "weather_only_rows": 15336,
+      "wave_only_rows": 0,
+      "join_cardinality": "1:1 (no duplicate keys on either side)",
+      "dropped_rows": 11,
+      "dropped_by_field": {
+        "wave": 11,
+        "wind": 0,
+        "precip": 0
+      },
+      "usable_rows": 28501,
+      "usable_first": "2021-10-01T11:00",
+      "usable_last": "2024-12-31T23:00",
+      "missing_in_other_fields_among_usable_rows": {
+        "wind_direction_10m (\u00b0)": 0,
+        "wind_gusts_10m (kn)": 0,
+        "weather_code (wmo code)": 0,
+        "wave_period (s)": 24
+      }
+    }
+  },
+  "missingness": {
+    "PRIMARY": {
+      "dropped_groups": [],
+      "dropped_timestamps": []
+    },
+    "RESOLUTION": {
+      "dropped_groups": [
+        {
+          "start": "2021-10-01T00:00",
+          "end": "2021-10-01T10:00",
+          "hours": 11
+        }
+      ],
+      "dropped_timestamps": [
+        "2021-10-01T00:00",
+        "2021-10-01T01:00",
+        "2021-10-01T02:00",
+        "2021-10-01T03:00",
+        "2021-10-01T04:00",
+        "2021-10-01T05:00",
+        "2021-10-01T06:00",
+        "2021-10-01T07:00",
+        "2021-10-01T08:00",
+        "2021-10-01T09:00",
+        "2021-10-01T10:00"
+      ]
+    }
+  },
+  "dsc12": {
+    "PRIMARY": {
+      "missing_wave_joined_rows": 0,
+      "groups": [],
+      "in_window": 0,
+      "in_window_timestamps": [],
+      "wind_and_precip_valid_on_those_rows": true,
+      "complete_case_window_denominator": 9135,
+      "retained_missing_row_window_denominator": 9135,
+      "caution_numerator": {
+        "value": 531,
+        "source": "IMPORTED_FROZEN_RESULT",
+        "from": "research_audits/A18_1_step4_20261121/04_state_occupancy.csv OCC-PRIMARY-departure_window n_CAUTION",
+        "corroborated_by": "P0 CHK-05 dep_CAUTION = 531",
+        "artefact_denominator": 9135
+      },
+      "complete_case_pct": 5.8128,
+      "contract_conditioned_illustration_pct": 5.8128,
+      "illustration_label": "Arithmetic implication only: assumes the retained missing-wave window rows are UNSAFE under the specified fail-safe contract and every other classification is unchanged. Not a canonical result, not a deployment observation, not recomputed classification."
+    },
+    "RESOLUTION": {
+      "missing_wave_joined_rows": 11,
+      "groups": [
+        {
+          "start": "2021-10-01T00:00",
+          "end": "2021-10-01T10:00",
+          "hours": 11
+        }
+      ],
+      "in_window": 5,
+      "in_window_timestamps": [
+        "2021-10-01T05:00",
+        "2021-10-01T06:00",
+        "2021-10-01T07:00",
+        "2021-10-01T08:00",
+        "2021-10-01T09:00"
+      ],
+      "wind_and_precip_valid_on_those_rows": true,
+      "complete_case_window_denominator": 5935,
+      "retained_missing_row_window_denominator": 5940,
+      "caution_numerator": {
+        "value": 266,
+        "source": "IMPORTED_FROZEN_RESULT",
+        "from": "research_audits/A18_1_step4_20261121/04_state_occupancy.csv OCC-RESOLUTION-departure_window n_CAUTION",
+        "corroborated_by": "P0 CHK-05 dep_CAUTION = 266",
+        "artefact_denominator": 5935
+      },
+      "complete_case_pct": 4.4819,
+      "contract_conditioned_illustration_pct": 4.4781,
+      "illustration_label": "Arithmetic implication only: assumes the retained missing-wave window rows are UNSAFE under the specified fail-safe contract and every other classification is unchanged. Not a canonical result, not a deployment observation, not recomputed classification."
+    }
+  },
+  "window": {
+    "PRIMARY": {
+      "rule": "5 <= hour <= 9 on the naive local timestamp",
+      "rows": 9135,
+      "hour_distribution": {
+        "5": 1827,
+        "6": 1827,
+        "7": 1827,
+        "8": 1827,
+        "9": 1827
+      },
+      "distinct_days": 1827
+    },
+    "RESOLUTION": {
+      "rule": "5 <= hour <= 9 on the naive local timestamp",
+      "rows": 5935,
+      "hour_distribution": {
+        "5": 1187,
+        "6": 1187,
+        "7": 1187,
+        "8": 1187,
+        "9": 1187
+      },
+      "distinct_days": 1187
+    }
+  },
+  "geography": {
+    "points": {
+      "requested_site (collect_raw_v2.py LATITUDE/LONGITUDE)": [
+        5.98,
+        116.01
+      ],
+      "D01 file header grid centre": [
+        5.940246,
+        116.025
+      ],
+      "D02 file header grid centre": [
+        6.0,
+        116.0
+      ],
+      "D03 file header grid centre": [
+        5.958336,
+        116.04167
+      ],
+      "D04 solar artefact columns": [
+        5.98,
+        116.01
+      ]
+    },
+    "solar_distinct_coordinates": [
+      [
+        "5.98",
+        "116.01"
+      ]
+    ],
+    "pairwise_km": {
+      "requested_site (collect_raw_v2.py LATITUDE/LONGITUDE) | D01 file header grid centre": 4.721,
+      "requested_site (collect_raw_v2.py LATITUDE/LONGITUDE) | D02 file header grid centre": 2.484,
+      "requested_site (collect_raw_v2.py LATITUDE/LONGITUDE) | D03 file header grid centre": 4.251,
+      "requested_site (collect_raw_v2.py LATITUDE/LONGITUDE) | D04 solar artefact columns": 0.0,
+      "D01 file header grid centre | D02 file header grid centre": 7.197,
+      "D01 file header grid centre | D03 file header grid centre": 2.729,
+      "D01 file header grid centre | D04 solar artefact columns": 4.721,
+      "D02 file header grid centre | D03 file header grid centre": 6.534,
+      "D02 file header grid centre | D04 solar artefact columns": 2.484,
+      "D03 file header grid centre | D04 solar artefact columns": 4.251
+    },
+    "method": "haversine, mean Earth radius 6371.0088 km; geometric offsets only, not a model of resolution or exposure"
+  },
+  "solar": {
+    "rows": 1827,
+    "first": "2020-01-01",
+    "last": "2024-12-31",
+    "duplicate_dates": 0,
+    "missing_calendar_days": [],
+    "distinct": {
+      "latitude": [
+        "5.98"
+      ],
+      "longitude": [
+        "116.01"
+      ],
+      "timezone": [
+        "UTC+8"
+      ],
+      "utc_offset_seconds": [
+        "28800"
+      ],
+      "zenith_deg": [
+        "90.833"
+      ],
+      "impl_version": [
+        "solar-v1"
+      ],
+      "spec_version": [
+        "solar-spec-v1"
+      ]
+    },
+    "sunrise_hours_range": [
+      5.997043,
+      6.552977
+    ],
+    "sunset_hours_range": [
+      17.937669,
+      18.582765
+    ],
+    "in_primary_Y": 1827,
+    "in_resolution_Y": 1188,
+    "PRIMARY_data_days_without_solar_row": 0,
+    "RESOLUTION_data_days_without_solar_row": 0
+  },
+  "exclusion": {
+    "scripts/canonical_figures.py": {
+      "superseded_file_references": [],
+      "has_v1_historical_flag": true
+    },
+    "scripts/sensitivity/threshold_sensitivity.py": {
+      "superseded_file_references": [],
+      "has_v1_historical_flag": false
+    },
+    "scripts/condition_comparison.py": {
+      "superseded_file_references": [],
+      "has_v1_historical_flag": false
+    },
+    "scripts/canonical_gt.py": {
+      "superseded_file_references": [],
+      "has_v1_historical_flag": false
+    },
+    "scripts/historical_replay.py": {
+      "superseded_file_references": [
+        [
+          122,
+          "w = pd.read_csv(DATA / \"raw_weather.csv\", skiprows=3)"
+        ],
+        [
+          123,
+          "m = pd.read_csv(DATA / \"raw_marine.csv\", skiprows=3)"
+        ],
+        [
+          124,
+          "r = pd.read_csv(DATA / \"raw_rainfall.csv\", skiprows=3)"
+        ]
+      ],
+      "has_v1_historical_flag": true
+    },
+    "scripts/diagnostic_binding.py": {
+      "superseded_file_references": [
+        [
+          66,
+          "w = pd.read_csv(DATA / \"raw_weather.csv\", skiprows=3)"
+        ],
+        [
+          67,
+          "m = pd.read_csv(DATA / \"raw_marine.csv\", skiprows=3)"
+        ],
+        [
+          68,
+          "r = pd.read_csv(DATA / \"raw_rainfall.csv\", skiprows=3)"
+        ]
+      ],
+      "has_v1_historical_flag": true
+    },
+    "scripts/hysteresis_analysis.py": {
+      "superseded_file_references": [
+        [
+          78,
+          "w = pd.read_csv(DATA / \"raw_weather.csv\", skiprows=3)"
+        ],
+        [
+          79,
+          "m = pd.read_csv(DATA / \"raw_marine.csv\", skiprows=3)"
+        ],
+        [
+          80,
+          "r = pd.read_csv(DATA / \"raw_rainfall.csv\", skiprows=3)"
+        ]
+      ],
+      "has_v1_historical_flag": true
+    },
+    "frozen_run_logs": {
+      "research_audits/A18_1_step4_20261121/pathA_condition_comparison.log": {
+        "mentions_v1_historical": false,
+        "mentions_superseded_file": [],
+        "mentions_sea_files": []
+      },
+      "research_audits/A18_1_step4_20261121/pathA_threshold_sensitivity.log": {
+        "mentions_v1_historical": false,
+        "mentions_superseded_file": [],
+        "mentions_sea_files": []
+      }
+    }
+  },
+  "comparison": {
+    "PRIMARY": {
+      "vs_A18_1_step4_03_population_reconciliation": {
+        "weather_source_rows": {
+          "p1": 43848,
+          "frozen": "43848",
+          "match": true
+        },
+        "wave_source_rows": {
+          "p1": 43848,
+          "frozen": "43848",
+          "match": true
+        },
+        "inner_join_rows": {
+          "p1": 43848,
+          "frozen": "43848",
+          "match": true
+        },
+        "rejected_null_wave": {
+          "p1": 0,
+          "frozen": "0",
+          "match": true
+        },
+        "rejected_null_wind": {
+          "p1": 0,
+          "frozen": "0",
+          "match": true
+        },
+        "rejected_null_precip": {
+          "p1": 0,
+          "frozen": "0",
+          "match": true
+        },
+        "usable_rows": {
+          "p1": 43848,
+          "frozen": "43848",
+          "match": true
+        },
+        "departure_window_rows": {
+          "p1": 9135,
+          "frozen": "9135",
+          "match": true
+        },
+        "first_ts": {
+          "p1": "2020-01-01T00:00",
+          "frozen": "2020-01-01T00:00",
+          "match": true
+        },
+        "last_ts": {
+          "p1": "2024-12-31T23:00",
+          "frozen": "2024-12-31T23:00",
+          "match": true
+        }
+      },
+      "vs_P0_CHK05": {
+        "joined_rows": [
+          43848,
+          43848
+        ],
+        "usable_rows": [
+          43848,
+          43848
+        ],
+        "dep_n": [
+          9135,
+          9135
+        ]
+      },
+      "vs_A18_1_step2_06": {
+        "missing_wave_total": [
+          0,
+          "0"
+        ],
+        "missing_wave_in_window": [
+          0,
+          "0"
+        ]
+      }
+    },
+    "RESOLUTION": {
+      "vs_A18_1_step4_03_population_reconciliation": {
+        "weather_source_rows": {
+          "p1": 43848,
+          "frozen": "43848",
+          "match": true
+        },
+        "wave_source_rows": {
+          "p1": 28512,
+          "frozen": "28512",
+          "match": true
+        },
+        "inner_join_rows": {
+          "p1": 28512,
+          "frozen": "28512",
+          "match": true
+        },
+        "rejected_null_wave": {
+          "p1": 11,
+          "frozen": "11",
+          "match": true
+        },
+        "rejected_null_wind": {
+          "p1": 0,
+          "frozen": "0",
+          "match": true
+        },
+        "rejected_null_precip": {
+          "p1": 0,
+          "frozen": "0",
+          "match": true
+        },
+        "usable_rows": {
+          "p1": 28501,
+          "frozen": "28501",
+          "match": true
+        },
+        "departure_window_rows": {
+          "p1": 5935,
+          "frozen": "5935",
+          "match": true
+        },
+        "first_ts": {
+          "p1": "2021-10-01T11:00",
+          "frozen": "2021-10-01T11:00",
+          "match": true
+        },
+        "last_ts": {
+          "p1": "2024-12-31T23:00",
+          "frozen": "2024-12-31T23:00",
+          "match": true
+        }
+      },
+      "vs_P0_CHK05": {
+        "joined_rows": [
+          28512,
+          28512
+        ],
+        "usable_rows": [
+          28501,
+          28501
+        ],
+        "dep_n": [
+          5935,
+          5935
+        ]
+      },
+      "vs_A18_1_step2_06": {
+        "missing_wave_total": [
+          11,
+          "11"
+        ],
+        "missing_wave_in_window": [
+          5,
+          "5"
+        ]
+      }
+    }
+  }
+}

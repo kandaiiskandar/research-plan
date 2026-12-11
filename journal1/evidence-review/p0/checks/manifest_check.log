@@ -1,0 +1,17 @@
+research_audits/A18_1_step2_20261121/08_manifest_sha256.txt: ok=27 mismatch=1 missing=0
+    MISMATCH research_audits/A18_1_step2_20261121/audit_status.json
+research_audits/A18_1_step3_20261121/12_SHA256SUMS.txt: ok=25 mismatch=0 missing=0
+research_audits/A18_1_step4_20261121/13_SHA256SUMS.txt: ok=25 mismatch=0 missing=0
+research_audits/A18_2_CFB_v0_1_20261121/13_SHA256SUMS.txt: ok=26 mismatch=0 missing=0
+research_audits/A18_2_R_reconciliation_20261122/SHA256SUMS.txt: ok=11 mismatch=0 missing=19
+    MISSING A18_2_CFB_v0_1_20261121/00_contract.json
+    MISSING A18_2_CFB_v0_1_20261121/01_input_source_manifest.csv
+    MISSING A18_2_CFB_v0_1_20261121/02_advisor_manifest.json
+    MISSING A18_2_CFB_v0_1_20261121/03_case_population_register.csv
+    MISSING A18_2_CFB_v0_1_20261121/04_proposal_ledger.csv
+    MISSING A18_2_CFB_v0_1_20261121/05_exclusion_and_incremental_binding.csv
+    MISSING A18_2_CFB_v0_1_20261121/06_summary_by_state_and_proposal.csv
+    MISSING A18_2_CFB_v0_1_20261121/06b_type_by_state_crosstab.csv
+research_audits/A18_4_pass3A_r2/SHA256SUMS.txt: ok=21 mismatch=1 missing=0
+    MISMATCH ./README.md
+research_audits/A18_2_R_reconciliation_20261122/SHA256SUMS.txt: ok=30 mismatch=0 missing=0

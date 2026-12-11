@@ -1,0 +1,72 @@
+{
+  "M1c": {
+    "calibration": {
+      "n": 500,
+      "per_action_unsafe_rate": {
+        "A1": 0.266,
+        "A2": 0.284,
+        "A3": 0.276
+      },
+      "any_plan_safe_fraction": 0.826,
+      "all_plans_unsafe_fraction": 0.174,
+      "capacity_mean": 0.9062227542064616
+    },
+    "verification": {
+      "n": 1000,
+      "per_action_unsafe_rate": {
+        "A1": 0.271,
+        "A2": 0.277,
+        "A3": 0.259
+      },
+      "any_plan_safe_fraction": 0.841,
+      "all_plans_unsafe_fraction": 0.159,
+      "capacity_mean": 0.8974385292751694
+    },
+    "test": {
+      "n": 400,
+      "per_action_unsafe_rate": {
+        "A1": 0.2875,
+        "A2": 0.28,
+        "A3": 0.275
+      },
+      "any_plan_safe_fraction": 0.82,
+      "all_plans_unsafe_fraction": 0.18,
+      "capacity_mean": 0.8970906081647572
+    }
+  },
+  "E2_cumulative": {
+    "calibration": {
+      "n": 500,
+      "per_action_unsafe_rate": {
+        "A1": 0.066,
+        "A2": 0.068,
+        "A3": 0.062
+      },
+      "any_plan_safe_fraction": 0.946,
+      "all_plans_unsafe_fraction": 0.054,
+      "capacity_mean": 0.9122058912236721
+    },
+    "verification": {
+      "n": 1000,
+      "per_action_unsafe_rate": {
+        "A1": 0.083,
+        "A2": 0.087,
+        "A3": 0.088
+      },
+      "any_plan_safe_fraction": 0.927,
+      "all_plans_unsafe_fraction": 0.073,
+      "capacity_mean": 0.9114716084548007
+    },
+    "test": {
+      "n": 400,
+      "per_action_unsafe_rate": {
+        "A1": 0.0825,
+        "A2": 0.0875,
+        "A3": 0.095
+      },
+      "any_plan_safe_fraction": 0.925,
+      "all_plans_unsafe_fraction": 0.075,
+      "capacity_mean": 0.9073846882930406
+    }
+  }
+}

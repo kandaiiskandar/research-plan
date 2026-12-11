@@ -1,0 +1,60 @@
+{
+ "PRIMARY": {
+  "joined_rows": 43848,
+  "usable_rows": 43848,
+  "dropped_after_join": 0,
+  "dep_n": 9135,
+  "dep_SAFE": 4687,
+  "dep_CAUTION": 531,
+  "dep_UNSAFE": 3917,
+  "delta_l2_pct": 5.8128,
+  "dep_caution_bind_g_w": 0,
+  "dep_caution_bind_g_r": 13,
+  "dep_caution_bind_g_o": 518,
+  "dep_caution_bind_g_t": 0,
+  "dep_caution_ties": 0,
+  "daylight_caution_n": 2091,
+  "daylight_caution_g_o_share_pct": 98.71,
+  "g_w_activations_all_hours": 2,
+  "g_w_activation_is_sole_max": 0,
+  "dep_daylight_n": 5536,
+  "dep_daylight_caution_pct": 9.5918,
+  "O_C_slope_pp_per_0.05m": -1.422,
+  "O_C_endpoints_pct": {
+   "0.8": 12.9392,
+   "1.25": 0.1423
+  }
+ },
+ "RESOLUTION": {
+  "joined_rows": 28512,
+  "usable_rows": 28501,
+  "dropped_after_join": 11,
+  "dep_n": 5935,
+  "dep_SAFE": 3231,
+  "dep_CAUTION": 266,
+  "dep_UNSAFE": 2438,
+  "delta_l2_pct": 4.4819,
+  "dep_caution_bind_g_w": 0,
+  "dep_caution_bind_g_r": 13,
+  "dep_caution_bind_g_o": 253,
+  "dep_caution_bind_g_t": 0,
+  "dep_caution_ties": 0,
+  "daylight_caution_n": 1110,
+  "daylight_caution_g_o_share_pct": 97.66,
+  "g_w_activations_all_hours": 1,
+  "g_w_activation_is_sole_max": 0,
+  "dep_daylight_n": 3594,
+  "dep_daylight_caution_pct": 7.4012,
+  "O_C_slope_pp_per_0.05m": -1.378,
+  "O_C_endpoints_pct": {
+   "0.8": 12.6201,
+   "1.25": 0.219
+  }
+ },
+ "inputs_sha256": {
+  "raw_weather_sea.csv": "96850d7547189ffa5ccc02a36cf69987bfae742e54b61597c2ca7d251e84c424",
+  "raw_marine_era5_sea.csv": "6754e2c2ee5586ee864e590f1ccf363bbd8840b364763e01e8c9eb05e5d63888",
+  "raw_marine_mfwam.csv": "e9f323e086a3e9dddd29129bda6dbbea7590bbdcc9a1500c0460ca18233bf60f",
+  "solar/solar-events-daily.csv": "057c46a19d0e8ea7956cdc38ae3d7615cf43cf800e7bc33ab286dfdc20ce1894"
+ }
+}

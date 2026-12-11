@@ -1,0 +1,33 @@
+config,vessel,configuration,quantity,numerator,denominator,percent_or_value,observed_or_structural,saved_row
+PRIMARY,small,"canonical (21.6/27, 10/20, 1.0/1.25)",CAUTION,531,9135,5.8128,OBSERVED,SENS-001
+PRIMARY,small,R_C sweep 5.0-19.9,CAUTION spread pp,,9135,0.4817,OBSERVED (near-null),SENS-002..006
+PRIMARY,small,W_C sweep 18-25,CAUTION,531,9135,unchanged,OBSERVED (null),SENS-007..011
+PRIMARY,small,"wave (0.75,1.25)",CAUTION,1347,9135,14.7455,OBSERVED,SENS-012
+PRIMARY,small,"wave (1.25,1.5)",CAUTION,232,9135,2.5397,OBSERVED,SENS-014
+PRIMARY,small,sourced envelope (10 cells),CAUTION,518-873,9135,5.6705-9.5567,OBSERVED,SENS-019..038
+PRIMARY,mixed,full grid (20 cells),CAUTION,101-873,9135,1.1056-9.5567,OBSERVED (low authority),SENS-019..038
+PRIMARY,medium,"(1.4, 2.8)",CAUTION,179,9135,1.9595,OBSERVED (ungrounded 2.8 m),SENS-016
+PRIMARY,big,"(1.5, 3.5)",CAUTION,115,9135,1.2589,OBSERVED,SENS-017
+PRIMARY,small,daylight-only denominator,CAUTION,531,5536,9.5918,OBSERVED (policy-conditional),SENS-018
+PRIMARY,small,binding g_o,binds final CAUTION,,531,,OBSERVED,research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv DEC-PRIMARY-g_o
+PRIMARY,small,binding g_r,binds final CAUTION,,531,,OBSERVED,research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv DEC-PRIMARY-g_r
+PRIMARY,small,binding g_w,binds final CAUTION,,531,,OBSERVED ZERO (data-specific),research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv DEC-PRIMARY-g_w
+PRIMARY,small,binding g_t,binds final CAUTION,,531,,STRUCTURAL ZERO (codomain),research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv DEC-PRIMARY-g_t
+PRIMARY,small,binding g_m,binds final CAUTION,,531,,STRUCTURAL ZERO (exclusion),research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv DEC-PRIMARY-g_m
+RESOLUTION,small,"canonical (21.6/27, 10/20, 1.0/1.25)",CAUTION,266,5935,4.4819,OBSERVED,SENS-041
+RESOLUTION,small,R_C sweep 5.0-19.9,CAUTION spread pp,,5935,0.7751,OBSERVED (near-null),SENS-042..046
+RESOLUTION,small,W_C sweep 18-25,CAUTION,266,5935,unchanged,OBSERVED (null),SENS-047..051
+RESOLUTION,small,"wave (0.75,1.25)",CAUTION,842,5935,14.1870,OBSERVED,SENS-052
+RESOLUTION,small,"wave (1.25,1.5)",CAUTION,99,5935,1.6681,OBSERVED,SENS-054
+RESOLUTION,small,sourced envelope (10 cells),CAUTION,253-394,5935,4.2628-6.6386,OBSERVED,SENS-059..078
+RESOLUTION,mixed,full grid (20 cells),CAUTION,9-394,5935,0.1516-6.6386,OBSERVED (low authority),SENS-059..078
+RESOLUTION,medium,"(1.4, 2.8)",CAUTION,39,5935,0.6571,OBSERVED (ungrounded 2.8 m),SENS-056
+RESOLUTION,big,"(1.5, 3.5)",CAUTION,22,5935,0.3707,OBSERVED,SENS-057
+RESOLUTION,small,daylight-only denominator,CAUTION,266,3594,7.4012,OBSERVED (policy-conditional),SENS-058
+RESOLUTION,small,binding g_o,binds final CAUTION,,266,,OBSERVED,research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv DEC-RESOLUTION-g_o
+RESOLUTION,small,binding g_r,binds final CAUTION,,266,,OBSERVED,research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv DEC-RESOLUTION-g_r
+RESOLUTION,small,binding g_w,binds final CAUTION,,266,,OBSERVED ZERO (data-specific),research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv DEC-RESOLUTION-g_w
+RESOLUTION,small,binding g_t,binds final CAUTION,,266,,STRUCTURAL ZERO (codomain),research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv DEC-RESOLUTION-g_t
+RESOLUTION,small,binding g_m,binds final CAUTION,,266,,STRUCTURAL ZERO (exclusion),research_audits/A18_1_step4_20261121/05_component_risk_decomposition.csv DEC-RESOLUTION-g_m
+PRIMARY,small,"common period (5,935 h)",CAUTION,383,5935,6.4532,IMPORTED_FROZEN_RESULT,SENS-081
+RESOLUTION,small,"common period (5,935 h)",CAUTION,266,5935,4.4819,OBSERVED,SENS-082
